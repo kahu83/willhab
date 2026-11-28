@@ -8119,5 +8119,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1519432810": {
+  "id": "1519432810",
+  "erfasst": "2026-11-28 21:07",
+  "geprueft": "2026-11-28 21:07",
+  "title": "e-moped",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-moped-1519432810/",
+  "price": 1200.0,
+  "entfernung_km": 138.4,
+  "ort": "Graz",
+  "zustand": "Neu",
+  "online_seit": "2026-11-28",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Maximus / Lofty",
+   "modell": "Lofty 14 Maximus (48V, 60Ah Li-Ion)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 2880,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Lofty 14 Maximus mit bürstenlosem 600-W-Motor laut Hersteller (Herkunft nicht Bosch); Akkuangabe 2880 Wh aus 48V/60Ah berechnet, Kilometerstand fehlt und die Spezifikationen der Händler widersprechen sich teils."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
