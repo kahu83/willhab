@@ -7892,5 +7892,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1787093007": {
+  "id": "1787093007",
+  "erfasst": "2026-11-28 20:02",
+  "geprueft": "2026-11-28 20:02",
+  "title": "E Mountainbike 29 zoll, Größe M",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-mountainbike-29-zoll-groesse-m-1787093007/",
+  "price": 870.0,
+  "entfernung_km": 54.1,
+  "ort": "Sankt Peter am Wimberg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-28",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Brose",
+  "vision": {
+   "marke": "Atala",
+   "modell": "unbekannt (vermutlich B-Cross-Serie, Variante nicht bestimmbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": 3629,
+   "schaeden": "Gebrauchsspuren, Verschmutzung und Abnutzung an Reifen/Antrieb sichtbar",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Motor laut Verkäufer Brose, auf den Fotos nicht bestätigt; Modell und Jahr nicht eindeutig erkennbar, Kilometerstand vom Display abgelesen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
