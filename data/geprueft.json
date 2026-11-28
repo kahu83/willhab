@@ -8081,5 +8081,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1661411916": {
+  "id": "1661411916",
+  "erfasst": "2026-11-28 20:39",
+  "geprueft": "2026-11-28 20:39",
+  "title": "Damenfahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/damenfahrrad-1661411916/",
+  "price": 480.0,
+  "entfernung_km": 36.8,
+  "ort": "Feldkirchen an der Donau",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-28",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2019,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Fischer",
+   "modell": "ETD 1806 Damen (Trapez 44 cm, 422 Wh)",
+   "modelljahr": 2019,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 422,
+   "uvp_eur": 1399,
+   "laufleistung_km": 2016,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Fischer Silent-Drive Hecknabenmotor (45 Nm, 250 W) mit 422-Wh-Akku; Modelljahr 2019 wahrscheinlich, aber nicht eindeutig belegt, und die UVP-Angaben schwanken zwischen 1399 und 1499 €."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
