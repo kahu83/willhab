@@ -7854,5 +7854,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1343501030": {
+  "id": "1343501030",
+  "erfasst": "2026-11-28 19:17",
+  "geprueft": "2026-11-28 19:17",
+  "title": "E-Bike Klapprad Fafrees F20",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-klapprad-fafrees-f20-1343501030/",
+  "price": 294.0,
+  "entfernung_km": 144.3,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-28",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Fafrees",
+   "modell": "F20 (Klapprad, 20\" Fatbike, Heckmotor, Tiefeinstieg)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 576,
+   "uvp_eur": 949,
+   "laufleistung_km": null,
+   "schaeden": "Keine eindeutigen Schäden erkennbar; leichte Gebrauchsspuren und Schmutz, Akkuzustand nicht prüfbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Marke und Modell nur aus Verkäufertext und Fotoform abgeleitet, Akkukapazität schwankt je nach Quelle zwischen 576 und 648 Wh, daher Akkuzustand vor Kauf prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
