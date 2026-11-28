@@ -8157,5 +8157,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "881851759": {
+  "id": "881851759",
+  "erfasst": "2026-11-28 21:52",
+  "geprueft": "2026-11-28 21:52",
+  "title": "Aairsk fat ebike 250 watt, tacho, chipkarte, ladegerät, blinker akku schwach statt 900. - nur",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/aairsk-fat-ebike-250-watt-tacho-chipkarte-ladegeraet-blinker-akku-schwach-statt-900-nur-881851759/",
+  "price": 250.0,
+  "entfernung_km": 106.6,
+  "ort": "Salzburg",
+  "zustand": "Defekt",
+  "online_seit": "2026-11-28",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
