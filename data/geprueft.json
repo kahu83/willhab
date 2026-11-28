@@ -8182,5 +8182,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1822237549": {
+  "id": "1822237549",
+  "erfasst": "2026-11-28 22:19",
+  "geprueft": "2026-11-28 22:19",
+  "title": "FISCHER FR18",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-fr18-1822237549/",
+  "price": 600.0,
+  "entfernung_km": 20.8,
+  "ort": "Mauthausen",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-28",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
