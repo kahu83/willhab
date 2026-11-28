@@ -7930,5 +7930,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1146800837": {
+  "id": "1146800837",
+  "erfasst": "2026-11-28 20:11",
+  "geprueft": "2026-11-28 20:11",
+  "title": "Akku NEU - Genesis E-Bike MTB 3,8, 29\" inkl. Transportabdeckung für Akufach",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/akku-neu-genesis-e-bike-mtb-3-8-29-inkl-transportabdeckung-fuer-akufach-1146800837/",
+  "price": 800.0,
+  "entfernung_km": 13.9,
+  "ort": "Enns",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-28",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": 2018,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
