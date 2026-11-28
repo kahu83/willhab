@@ -7816,5 +7816,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1674228762": {
+  "id": "1674228762",
+  "erfasst": "2026-11-28 19:07",
+  "geprueft": "2026-11-28 19:07",
+  "title": "E Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1674228762/",
+  "price": 500.0,
+  "entfernung_km": 107.7,
+  "ort": "Weißkirchen in der Steiermark",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-28",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Flyer",
+   "modell": "unbekannt",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "auf den Fotos keine groben Schäden erkennbar, Bildqualität gering",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Marke nur laut Verkäufer, Modell, Motor, Akku und Laufleistung sind auf den Fotos nicht erkennbar; vor dem Kauf Rahmennummer, Modell und km-Stand erfragen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
