@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-11-29 06:07
+Stand: 2026-11-29 12:11
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Stand: 2026-11-29 06:07
 | [1851677936](fahrraeder/1851677936.md) | Kettlebell 12 kg gummiert | 30 € | ? | verfuegbar | 22.11.2026 | 06.01.2027 | Fitnessgeräte › Hantel / Gewichte |
 | [2018317430](fahrraeder/2018317430.md) | Kettlebell Kugelhantel verstellbar bis 5 kg NEU | 15 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Fitnessgeräte › Hantel / Gewichte |
 | [845413132](fahrraeder/845413132.md) | (verkauft) Kuggelhantel | 10 € | ? | verkauft | 22.11.2026 | 06.01.2027 | Fitnessgeräte › Hantel / Gewichte |
-| [1234820432](fahrraeder/1234820432.md) | Verstellbare Kettlebell | 50 € | ? | verfuegbar | 18.11.2026 | 02.01.2027 | Fitnessgeräte › Hantel / Gewichte |
+| [1234820432](fahrraeder/1234820432.md) | Verstellbare Kettlebell | 45 € | ? | verfuegbar | 18.11.2026 | 02.01.2027 | Fitnessgeräte › Hantel / Gewichte |
 | [1579063708](fahrraeder/1579063708.md) | Mono-Split-Klimagerät_Lagerabverkauf AUX-C-Smart S | 599 € | ? | verfuegbar | 15.12.2025 | – | Klimageräte / Ventilatoren › Klimageräte |
 | [856901017](fahrraeder/856901017.md) | HEIKO Split Klimaanlage Aktion ! | 400 € | ? | verfuegbar | 11.10.2026 | 10.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [790634680](fahrraeder/790634680.md) | Bosch PowerTube 625 E-Bike-Akku | 250 € | ? | verfuegbar | 17.11.2026 | 01.01.2027 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
@@ -52,7 +52,7 @@ Stand: 2026-11-29 06:07
 | [1531352589](fahrraeder/1531352589.md) | Magura MT5 4-Kolben Scheibenbremsen Set - MTB / E- | 69 € | ? | verfuegbar | 24.10.2026 | 08.12.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
 | [1707675383](fahrraeder/1707675383.md) | Marzocchi Z2 | 100 € | ? | verfuegbar | 06.11.2026 | 21.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [2144651048](fahrraeder/2144651048.md) | RockShox 35 RL Federgabel - 29 Zoll / 150 mm | 90 € | ? | verfuegbar | 24.10.2026 | 08.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
-| [1438058829](fahrraeder/1438058829.md) | Knieschoner Fox Launch Pro D30 + Handschuhe | 55 € | ? | verfuegbar | 14.10.2026 | 28.11.2026 | Fahrradbekleidung › Fahrrad Protektoren |
+| [1438058829](fahrraeder/1438058829.md) | Knieschoner Fox Launch Pro D30 + Handschuhe | 55 € | ? | geloescht | 14.10.2026 | 28.11.2026 | Fahrradbekleidung › Fahrrad Protektoren |
 | [1527084079](fahrraeder/1527084079.md) | Race Face Protektorenshirt Flank Core D30 in M | 35 € | ? | verfuegbar | 17.10.2026 | 01.12.2026 | Fahrradbekleidung › Fahrrad Protektoren |
 | [948228340](fahrraeder/948228340.md) |  | ? | ? | geloescht | – | – |  |
 | [1672617097](fahrraeder/1672617097.md) | (verkauft) Wärmepume für Brauchwasser | 150 € | ? | verkauft | 12.10.2026 | 26.11.2026 | Heizung / Öfen / Klima › Heizkörper / Radiatoren |
@@ -106,7 +106,7 @@ Stand: 2026-11-29 06:07
 | [767746825](fahrraeder/767746825.md) | pv schienen | 8 € | ? | verfuegbar | 31.01.2024 | – | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1668369621](fahrraeder/1668369621.md) | Kabeldurchführung für welleternit für Photovoltaik | 2 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Heizung / Öfen / Klima › Heizgeräte / -kessel |
 | [984417322](fahrraeder/984417322.md) | Vestwoods VE51200W 10,24kWh Photovoltaik Speicher  | 1.738 € | ? | verfuegbar | 17.09.2024 | – | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
-| [1102842939](fahrraeder/1102842939.md) | Hayes Dominion A4 Vorderrad Scheibenbremse schwarz | 139 € | ? | verfuegbar | 22.10.2026 | 06.12.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
+| [1102842939](fahrraeder/1102842939.md) | Hayes Dominion A4 Vorderrad Scheibenbremse schwarz | 139 € | ? | geloescht | 22.10.2026 | 06.12.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
 | [1524316357](fahrraeder/1524316357.md) |  | ? | ? | geloescht | – | – |  |
 | [1198535571](fahrraeder/1198535571.md) | Audi A4 B7, B8, A6 4F, Mercedes W211, W212 Zubehör | 560 € | ? | verfuegbar | 27.02.2026 | – | Reifen / Felgen › Komplettradsätze |
 | [1966755018](fahrraeder/1966755018.md) | Mercedes benz w211 e270 cdi teile verkaufe preis i | 100 € | ? | verfuegbar | 28.10.2026 | 12.12.2026 | Karosserie › Zubehör / Einzelteile |
