@@ -8751,5 +8751,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1016447087": {
+  "id": "1016447087",
+  "erfasst": "2026-11-29 08:25",
+  "geprueft": "2026-11-29 08:25",
+  "title": "E-Bike KTM",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-1016447087/",
+  "price": 700.0,
+  "entfernung_km": 145.0,
+  "ort": "Wolfsberg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Macina Cross (Variante unbekannt)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": 1488,
+   "schaeden": "Verschmutzung am Motorbereich, Gebrauchsspuren an Pedalen und Rahmen, keine erkennbaren Unfallschäden",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Marke laut Verkäufer, Rahmenschriftzug nicht sichtbar; Bosch-Linie und Laufleistung (schräges Display-Foto) sind nur wahrscheinlich, Akkugröße nicht lesbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
