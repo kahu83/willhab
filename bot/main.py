@@ -324,11 +324,12 @@ def run_search():
         defect = a["id"] in defect_zustand or is_defect(d, d.get("zustand", ""))
         if defect and not BACKFILL:
             stats["defekt"] += 1
-            if y and y >= MIN_YEAR:
-                model_d = f"{vis.get('marke')} {vis.get('modell')}" if vis and vis.get("marke") else d["title"]
-                push(f"🔧 Defekt-Bike ab {MIN_YEAR}: Bj {y}",
-                     f"{model_d}\n{eur(d['price'])} · {d['km']} km entfernt · {d.get('location') or ''}\n"
-                     f"{(vis or {}).get('schaeden') or ''}\n{d['url']}".replace("\n\n", "\n"), url=d["url"], tags="wrench")
+            # Hannes 29.11.: push EVERY new defect/accident bike (no model-year limit), dedupe via state["seen"]
+            model_d = f"{vis.get('marke')} {vis.get('modell')}" if vis and vis.get("marke") else d["title"]
+            push(f"🔧 Defekt-E-Bike: {eur(d['price'])}" + (f" · Bj {y}" if y else ""),
+                 f"{model_d}\n{eur(d['price'])} · {d['km']} km entfernt · {d.get('location') or ''}\n"
+                 f"{(vis or {}).get('schaeden') or ''}\n{d['url']}".replace("\n\n", "\n"),
+                 url=d["url"], tags="wrench", prio="high" if y and y >= MIN_YEAR else "default")
             append_csv("defekt_unfall.csv",
                        ["erfasst", "id", "titel", "preis", "entfernung_km", "laufleistung_km", "ort", "zustand", "link"],
                        [now(), d["id"], d["title"], d["price"], d["km"], val.find_mileage(full) or "",
