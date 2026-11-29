@@ -8928,5 +8928,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1512408272": {
+  "id": "1512408272",
+  "erfasst": "2026-11-29 10:51",
+  "geprueft": "2026-11-29 10:51",
+  "title": "E- Mountain Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-mountain-bike-1512408272/",
+  "price": 400.0,
+  "entfernung_km": 151.4,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-10-28",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "E-Sonic",
+   "modell": "E|Sonic Limited Edition (Variante unbestimmt)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 468,
+   "uvp_eur": null,
+   "laufleistung_km": 884,
+   "schaeden": "Leichte Gebrauchsspuren (Rahmen-Aufkleber, Reifen), keine gravierenden Schäden erkennbar",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Hinterradmotor 250 W unbekannter Hersteller, Inserat widersprüchlich (37V vs. 36V), Modell und UVP nicht verifizierbar, Verkauf ohne Gewährleistung."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
