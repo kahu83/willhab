@@ -10532,5 +10532,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1716767923": {
+  "id": "1716767923",
+  "erfasst": "2026-11-29 20:32",
+  "geprueft": "2026-11-29 20:32",
+  "title": "E-Bike Duotts C29-K",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-duotts-c29-k-1716767923/",
+  "price": 900.0,
+  "entfernung_km": 106.6,
+  "ort": "Salzburg",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
