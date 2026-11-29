@@ -9687,5 +9687,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1228872146": {
+  "id": "1228872146",
+  "erfasst": "2026-11-29 14:38",
+  "geprueft": "2026-11-29 14:38",
+  "title": "persönliche Lieferung ganz Österreich möglich_Scott E-Bike_Bosch_400 WH_29 Zoll - 2,4\" extra Breite Reifen - Guter Zustand",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/persoenliche-lieferung-ganz-oesterreich-moeglich-scott-e-bike-bosch-400-wh-29-zoll-2-4-extra-breite-reifen-guter-zustand-1228872146/",
+  "price": 500.0,
+  "entfernung_km": 148.9,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Scott",
+   "modell": "E-Aspect (Variante/Ausstattung nicht eindeutig; 400-Wh-Version laut Inserat)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": null,
+   "akku_wh": 400,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Gebrauchsspuren und Verschmutzung an Rahmen und Schaltung, keine Defekte erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Die Angabe 400 Wh passt nicht zu den 2021er-Aspect-Modellen mit 625 Wh, daher ist das Modelljahr unklar; Bosch-Motor und Linie vor Kauf per Seriennummer und Display-Foto prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
