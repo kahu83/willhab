@@ -9662,5 +9662,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1391280220": {
+  "id": "1391280220",
+  "erfasst": "2026-11-29 14:02",
+  "geprueft": "2026-11-29 14:02",
+  "title": "KTM E-Bike / Trekkingbike - Als Bastlerfahrrad / Ersatzteilträger (ohne Akku)",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-trekkingbike-als-bastlerfahrrad-ersatzteiltraeger-ohne-akku-1391280220/",
+  "price": 60.0,
+  "entfernung_km": 161.7,
+  "ort": "Lang",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
