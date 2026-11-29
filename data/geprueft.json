@@ -8966,5 +8966,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1572842187": {
+  "id": "1572842187",
+  "erfasst": "2026-11-29 11:01",
+  "geprueft": "2026-11-29 11:01",
+  "title": "Kalkhoff E-Bike Agattu Impulse",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kalkhoff-e-bike-agattu-impulse-1572842187/",
+  "price": 350.0,
+  "entfernung_km": 126.5,
+  "ort": "Hohe Wand",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Kalkhoff",
+   "modell": "AGATTU IMPULSE 8 HS (Diamant/Wave unklar)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 612,
+   "uvp_eur": 2399,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutigen Schäden sichtbar, leichte Gebrauchsspuren",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Kalkhoff Agattu mit Derby Cycle Impulse 2.0 Mittelmotor (250 W, 70 Nm), 612 Wh Akku; Modelljahr vermutlich 2015/2016, UVP je nach Ausstattung 2.399 bis 2.599 €, kein Kilometerstand sichtbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
