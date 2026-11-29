@@ -10657,5 +10657,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1590449960": {
+  "id": "1590449960",
+  "erfasst": "2026-11-29 21:27",
+  "geprueft": "2026-11-29 21:27",
+  "title": "MTB-E-Bike Selbstumbau mit 500W",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mtb-e-bike-selbstumbau-mit-500w-1590449960/",
+  "price": 599.0,
+  "entfernung_km": 128.9,
+  "ort": "Gratkorn",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
