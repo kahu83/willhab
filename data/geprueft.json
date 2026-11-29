@@ -9004,5 +9004,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1257472229": {
+  "id": "1257472229",
+  "erfasst": "2026-11-29 11:10",
+  "geprueft": "2026-11-29 11:10",
+  "title": "E-Bike Jeep Cruise CR 7004 / NEU / ungefahren",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-jeep-cruise-cr-7004-neu-ungefahren-1257472229/",
+  "price": 1000.0,
+  "entfernung_km": 22.9,
+  "ort": "Linz",
+  "zustand": "Neu",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Jeep",
+   "modell": "Jeep Cruise E-Bike CR 7004 (grün/creme, Fatbike 26x4.0)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 374,
+   "uvp_eur": 3099,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Heckmotor Xiongda 250 W und 374 Wh integrierter Akku laut Spezifikation; Neupreis 3.099 € laut Spezifikation gegenüber 2.900 € im Inserat, Kilometerstand und Neuzustand auf den Fotos nicht überprüfbar, Preis von 1.000 € für ein Neurad ungewöhnlich niedrig."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
