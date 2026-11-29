@@ -8295,5 +8295,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1816292653": {
+  "id": "1816292653",
+  "erfasst": "2026-11-29 02:33",
+  "geprueft": "2026-11-29 02:33",
+  "title": "E-bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1816292653/",
+  "price": 850.0,
+  "entfernung_km": 151.3,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Velopro (laut Inserat; Rahmenschriftzug auf Fotos abweichend/unklar)",
+   "modell": "M9 Fatbike Retro, 250 W, 48 V 35 Ah Doppelakku",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 1680,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutig erkennbaren; Fotos unscharf",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Herstellerdatenblatt nennt 250 W und 48 V/35 Ah, widerspricht aber dem Inserat bei Bremsen und Radgröße; Rahmenschriftzug nicht eindeutig lesbar, daher Identität vor Kauf prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
