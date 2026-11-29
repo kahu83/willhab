@@ -8409,5 +8409,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "866561357": {
+  "id": "866561357",
+  "erfasst": "2026-11-29 06:17",
+  "geprueft": "2026-11-29 06:17",
+  "title": "E Bike Pegasus KTM Damenfahrad Bosch Motor Citybike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-pegasus-ktm-damenfahrad-bosch-motor-citybike-866561357/",
+  "price": 650.0,
+  "entfernung_km": 80.7,
+  "ort": "Tiefgraben",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Pegasus",
+   "modell": "unbekannt (Pegasus Damen-E-Bike, Tourina-/Solero-Serie vermutet, nicht eindeutig)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line",
+   "akku_wh": 400,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine klar erkennbaren Schäden, nur Gebrauchsspuren",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Die Verkäuferangabe 'baugleich wie KTM' ist nicht belegt, die Marke auf den Fotos ist Pegasus, und Motor, Akku sowie Kilometerstand sind auf den Fotos nicht verifizierbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
