@@ -9877,5 +9877,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": false
+ },
+ "1169337119": {
+  "id": "1169337119",
+  "erfasst": "2026-11-29 16:01",
+  "geprueft": "2026-11-29 16:01",
+  "title": "E-Bike Diagnose Tool",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-diagnose-tool-1169337119/",
+  "price": 50.0,
+  "entfernung_km": 161.6,
+  "ort": "Ilz",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "E-Bike Diagnose Tool (Software, Version unbekannt)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Kein Fahrrad, sondern Diagnosesoftware; Screenshot wirkt Bosch-ähnlich (Power Pack), Hersteller und Lizenzstatus sind aber unbelegt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
