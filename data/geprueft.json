@@ -9839,5 +9839,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1235083959": {
+  "id": "1235083959",
+  "erfasst": "2026-11-29 15:42",
+  "geprueft": "2026-11-29 15:42",
+  "title": "E Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1235083959/",
+  "price": 499.0,
+  "entfernung_km": 15.5,
+  "ort": "Ansfelden",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": null,
+   "modell": null,
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Keine Fotos sichtbar; Titel „E Bike“ und Beschreibung „wenige km“ enthalten weder Marke, Modell noch konkrete Kilometerangabe."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": false
  }
 }
