@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-11-28 23:44
+Stand: 2026-11-29 06:07
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Stand: 2026-11-28 23:44
 | [1061180634](fahrraeder/1061180634.md) | Fenster weis kf410 113,5x121,5 | 175 € | ? | verfuegbar | 24.11.2026 | 08.01.2027 | Fenster / Türen › Fenster |
 | [945861125](fahrraeder/945861125.md) | Werk- und Spanntisch zu verkaufen | 19 € | ? | verfuegbar | 24.11.2026 | 08.01.2027 | Werkstatt / Ausstattung › Werkbänke |
 | [1884752704](fahrraeder/1884752704.md) | KTM Macina Pro Cross 625 | 900 € | 14000 km | verfuegbar | 22.11.2026 | 06.01.2027 | Fahrräder › E-Bikes |
-| [879678562](fahrraeder/879678562.md) | PV Speicher 4480 wh Balkon Kraftwerk 2 Speicher | 400 € | ? | verfuegbar | 14.10.2026 | 28.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
+| [879678562](fahrraeder/879678562.md) | PV Speicher 4480 wh Balkon Kraftwerk 2 Speicher | 400 € | ? | geloescht | 14.10.2026 | 28.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [950132080](fahrraeder/950132080.md) | BLACK FRIDAY WEEKS - bis zu -40% Swingbell Pro20 - | 119 € | ? | verfuegbar | 10.11.2026 | – | Fitnessgeräte › Hantel / Gewichte |
 | [1851677936](fahrraeder/1851677936.md) | Kettlebell 12 kg gummiert | 30 € | ? | verfuegbar | 22.11.2026 | 06.01.2027 | Fitnessgeräte › Hantel / Gewichte |
 | [2018317430](fahrraeder/2018317430.md) | Kettlebell Kugelhantel verstellbar bis 5 kg NEU | 15 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Fitnessgeräte › Hantel / Gewichte |
