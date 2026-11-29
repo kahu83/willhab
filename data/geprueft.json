@@ -9725,5 +9725,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1226172983": {
+  "id": "1226172983",
+  "erfasst": "2026-11-29 14:57",
+  "geprueft": "2026-11-29 14:57",
+  "title": "E-Bike Rockrider 27,5\" weiß - 380Wh Akku - nur 5-6x gefahren - wie neu!",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-rockrider-27-5-weiss-380wh-akku-nur-5-6x-gefahren-wie-neu-1226172983/",
+  "price": 835.0,
+  "entfernung_km": 157.5,
+  "ort": "Wien",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Rockrider",
+   "modell": "E-ST 500 27.5",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 420,
+   "uvp_eur": 1749,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Motor laut Spezifikation Brose C Mittelmotor, Inserat nennt aber 380 Wh statt 420 Wh und keine Laufleistung. Akku-Angabe, Modelljahr und Ladegerät vor Kauf am Rad prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
