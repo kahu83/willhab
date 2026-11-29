@@ -10682,5 +10682,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1456645686": {
+  "id": "1456645686",
+  "erfasst": "2026-11-29 22:03",
+  "geprueft": "2026-11-29 22:03",
+  "title": "Bikee E-Bike (fahrbar ohne Treten)",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bikee-e-bike-fahrbar-ohne-treten-1456645686/",
+  "price": 500.0,
+  "entfernung_km": 143.1,
+  "ort": "Stubenberg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
