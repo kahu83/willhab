@@ -8561,5 +8561,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1061869518": {
+  "id": "1061869518",
+  "erfasst": "2026-11-29 07:57",
+  "geprueft": "2026-11-29 07:57",
+  "title": "E-Moped E- Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-moped-e-bike-1061869518/",
+  "price": 850.0,
+  "entfernung_km": 65.6,
+  "ort": "Pöggstall",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (E-Roller in Vespa-Optik mit Pedalen und Topcase)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Keine sichtbaren Schäden auf Fotos; Akku lässt sich laut Text nicht mehr voll laden (Tiefentladung durch lange Standzeit)",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Marke und Modell sind nicht erkennbar, und der Akku-Defekt sowie fehlende technische Angaben machen den Kauf ohne Prüfung der Papiere und des Typenschilds riskant."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
