@@ -10632,5 +10632,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1796774472": {
+  "id": "1796774472",
+  "erfasst": "2026-11-29 21:17",
+  "geprueft": "2026-11-29 21:17",
+  "title": "E-Bike KTM Macina Sport 10 CX5",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-macina-sport-10-cx5-1796774472/",
+  "price": 1050.0,
+  "entfernung_km": 71.3,
+  "ort": "Lohnsburg am Kobernaußerwald",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
