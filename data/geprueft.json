@@ -9333,5 +9333,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": false
+ },
+ "1771653257": {
+  "id": "1771653257",
+  "erfasst": "2026-11-29 12:57",
+  "geprueft": "2026-11-29 12:57",
+  "title": "Corratec E-Power 26 Zoll inkl. Rücktritt",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/corratec-e-power-26-zoll-inkl-ruecktritt-1771653257/",
+  "price": 900.0,
+  "entfernung_km": 24.4,
+  "ort": "Grünburg",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Corratec",
+   "modell": "E-Power 26 Coaster (vermutlich, Variante nicht eindeutig)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line",
+   "akku_wh": 400,
+   "uvp_eur": null,
+   "laufleistung_km": 1765,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Corratec-Tiefeinsteiger mit Bosch-Mittelmotor, Rücktritt laut Inserat; Modell und Motorvariante nicht eindeutig, Akkukapazität geschätzt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
