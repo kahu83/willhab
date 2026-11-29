@@ -8447,5 +8447,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1744147359": {
+  "id": "1744147359",
+  "erfasst": "2026-11-29 07:20",
+  "geprueft": "2026-11-29 07:20",
+  "title": "E-Bike Scott",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-scott-1744147359/",
+  "price": 1000.0,
+  "entfernung_km": 105.4,
+  "ort": "Salzburg",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Scott",
+   "modell": "Aspect eRIDE (Variante nicht eindeutig bestimmbar)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Hardtail mit Unterrohr-Akku, vermutlich Scott Aspect eRIDE mit Bosch-Antrieb; Variante, Akkugröße und Baujahr sind ohne Modellnummer oder Typenschild nicht sicher bestimmbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
