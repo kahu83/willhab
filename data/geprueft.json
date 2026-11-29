@@ -9447,5 +9447,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1504287388": {
+  "id": "1504287388",
+  "erfasst": "2026-11-29 13:16",
+  "geprueft": "2026-11-29 13:16",
+  "title": "Ungeöffnetes PROPHETE DICE 2.9 Elektrofahrrad 29\" - Rechnung & Garantie",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ungeoeffnetes-prophete-dice-2-9-elektrofahrrad-29-rechnung-garantie-1504287388/",
+  "price": 999.0,
+  "entfernung_km": 147.7,
+  "ort": "Wien",
+  "zustand": "Neu",
+  "online_seit": "2026-11-08",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
