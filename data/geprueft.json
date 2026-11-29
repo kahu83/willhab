@@ -10407,5 +10407,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1730346856": {
+  "id": "1730346856",
+  "erfasst": "2026-11-29 18:52",
+  "geprueft": "2026-11-29 18:52",
+  "title": "KTM Elopeak X10 E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-elopeak-x10-e-bike-1730346856/",
+  "price": 670.0,
+  "entfernung_km": 38.9,
+  "ort": "Amstetten",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
