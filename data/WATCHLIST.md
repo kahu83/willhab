@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-11-29 12:11
+Stand: 2026-11-29 14:58
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -65,7 +65,7 @@ Stand: 2026-11-29 12:11
 | [1544143603](fahrraeder/1544143603.md) | Race Face Getta Grip Fahrrad Griffe | 10 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1272049794](fahrraeder/1272049794.md) | Griffe RACEFACE Getta Grip 33 schwarz/ kashmoney 1 | 18 € | ? | verfuegbar | 18.10.2026 | 02.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1971233514](fahrraeder/1971233514.md) | Fahrrad Lenkergriff | 10 € | ? | verfuegbar | 28.10.2026 | 12.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
-| [1232918401](fahrraeder/1232918401.md) | Diamant E-Bike mit Bosch-Akku - für Bastler / Repa | 269 € | ? | verfuegbar | 01.11.2026 | 16.12.2026 | Fahrräder › E-Bikes |
+| [1232918401](fahrraeder/1232918401.md) | Diamant E-Bike mit Bosch-Akku - für Bastler / Repa | 269 € | ? | geloescht | 01.11.2026 | 16.12.2026 | Fahrräder › E-Bikes |
 | [1135300963](fahrraeder/1135300963.md) | Specialized Turbo Kenevo | 1.800 € | ? | verfuegbar | 28.10.2026 | 12.12.2026 | Fahrräder › E-Bikes |
 | [1777775774](fahrraeder/1777775774.md) | E Bike Schutz | 25 € | ? | verfuegbar | 29.10.2026 | 13.12.2026 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
 | [1185205700](fahrraeder/1185205700.md) | Kinder E-Bike Apache | 950 € | 1817 km | verfuegbar | 30.10.2026 | 14.12.2026 | Fahrräder › E-Bikes |
