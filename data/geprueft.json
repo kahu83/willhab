@@ -9763,5 +9763,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1766027948": {
+  "id": "1766027948",
+  "erfasst": "2026-11-29 15:06",
+  "geprueft": "2026-11-29 15:06",
+  "title": "E bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1766027948/",
+  "price": 500.0,
+  "entfernung_km": 82.3,
+  "ort": "Zwettl-Niederösterreich",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (grünes Fatbike mit Low-Step-Rahmen und Gepäckträger)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Marke, Modell und Motor sind auf den Fotos nicht erkennbar, Laufleistung fehlt und der Zustand beruht nur auf der Verkäuferangabe; vor dem Kauf Rahmennummer, Display-km und Motorlogo prüfen lassen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
