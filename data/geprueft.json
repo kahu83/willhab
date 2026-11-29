@@ -8333,5 +8333,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2113169706": {
+  "id": "2113169706",
+  "erfasst": "2026-11-29 04:49",
+  "geprueft": "2026-11-29 04:49",
+  "title": "E-Bike KTM",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-2113169706/",
+  "price": 130.0,
+  "entfernung_km": 80.2,
+  "ort": "Schärding",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "KTM",
+   "modell": "unbekannt (vermutlich City/Trekking-Tiefeinstieg, Variante nicht erkennbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Verschmutzung und Roststellen an Kette/Antrieb, Kratzer am Rahmen, Reifen laut Inserat ohne Luft; Motorgehäuse am Vorderrad sichtbar verschmutzt; Display-Foto fehlt, daher keine Kilometerangabe",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Ohne Akku, mit unbekanntem Vorderradmotor, ohne Garantie und ohne Rücknahme; Marke KTM ist nur aus dem Schriftzug belegt, Motorhersteller und Modell bleiben ungeklärt, daher Abholung nur nach Probefahrt bzw. Motorprüfung."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
