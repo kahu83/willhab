@@ -9801,5 +9801,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "966944256": {
+  "id": "966944256",
+  "erfasst": "2026-11-29 15:33",
+  "geprueft": "2026-11-29 15:33",
+  "title": "Piaggio Wi-Bike E-Bike mit Akku - ohne Ladegerät",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/piaggio-wi-bike-e-bike-mit-akku-ohne-ladegeraet-966944256/",
+  "price": 350.0,
+  "entfernung_km": 168.3,
+  "ort": "Villach",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Piaggio",
+   "modell": "Wi-Bike (Variante unklar, vermutlich Comfort-Serie)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 418,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Auf den Fotos keine sichtbaren Schäden erkennbar",
+   "sicherheit": "niedrig",
+   "quelle": "Spezifikation",
+   "notiz": "Piaggio-eigener 250-W-Mittelmotor und 418-Wh-Samsung-Akku; ohne Ladegerät sind Akku und Motor ungeprüft, und die Variante sowie das Baujahr sind nicht sicher bestimmbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
