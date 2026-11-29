@@ -8599,5 +8599,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1074716210": {
+  "id": "1074716210",
+  "erfasst": "2026-11-29 08:06",
+  "geprueft": "2026-11-29 08:06",
+  "title": "E-Fully Bike Raymon Fullray E-Nine 5.0 2021 Verkauf/ Tausch",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-fully-bike-raymon-fullray-e-nine-5-0-2021-verkauf-tausch-1074716210/",
+  "price": 1099.0,
+  "entfernung_km": 142.2,
+  "ort": "Wiener Neustadt",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Yamaha",
+  "defekt": false,
+  "jahr": 2021,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Raymon",
+   "modell": "Fullray E-Nine 5.0",
+   "modelljahr": 2021,
+   "motor_hersteller": "Yamaha",
+   "bosch_linie": null,
+   "akku_wh": 500,
+   "uvp_eur": 3199,
+   "laufleistung_km": null,
+   "schaeden": "Kratzer und Gebrauchsspuren am Rahmen (Motorbereich, Hinterbau), leichte Abnutzung an Bremsscheibe",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Yamaha-PW-Antrieb und 500-Wh-Akku laut Spezifikation bestätigt, Laufleistung und Akkuzustand nicht belegt; Motorgehäuse trägt die Aufschrift 'PW Series GT', die Spezifikationen nennen PW-ST."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
