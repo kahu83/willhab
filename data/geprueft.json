@@ -9548,5 +9548,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "866338496": {
+  "id": "866338496",
+  "erfasst": "2026-11-29 13:43",
+  "geprueft": "2026-11-29 13:43",
+  "title": "Lieferung persönlich ganz Ö - E-Bike Bosch Rob Fold Klapp Falt Rad - Top Zustand - 1100 KM - Winter Ready",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/lieferung-persoenlich-ganz-oe-e-bike-bosch-rob-fold-klapp-falt-rad-top-zustand-1100-km-winter-ready-866338496/",
+  "price": 1000.0,
+  "entfernung_km": 148.9,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Hercules",
+   "modell": "Rob Fold F7 (vermutlich, Variante nicht sicher)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line",
+   "akku_wh": 400,
+   "uvp_eur": null,
+   "laufleistung_km": 1100,
+   "schaeden": "Keine klaren Schäden erkennbar, leichte Gebrauchsspuren",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Motor und Akku passen zur Rob-Fold-Spezifikation, aber Verkäuferangaben zu 45 Nm, Felgenbremse und Schaltung weichen ab und Modelljahr ist unklar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
