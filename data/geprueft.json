@@ -10557,5 +10557,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1630048841": {
+  "id": "1630048841",
+  "erfasst": "2026-11-29 20:50",
+  "geprueft": "2026-11-29 20:50",
+  "title": "E-bike Damenrad Gazelle",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-damenrad-gazelle-1630048841/",
+  "price": 300.0,
+  "entfernung_km": 68.1,
+  "ort": "Irdning-Donnersbachtal",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
