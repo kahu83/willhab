@@ -8257,5 +8257,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1098731086": {
+  "id": "1098731086",
+  "erfasst": "2026-11-29 02:15",
+  "geprueft": "2026-11-29 02:15",
+  "title": "Elektrofahrrad/ E-bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektrofahrrad-e-bike-1098731086/",
+  "price": 400.0,
+  "entfernung_km": 106.6,
+  "ort": "Salzburg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-22",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "DYU",
+   "modell": "D3F (14\" Faltrad, Ausstattung laut Foto nicht eindeutig von D3Plus unterscheidbar)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 360,
+   "uvp_eur": 629,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Schwarzes DYU-14-Zoll-Faltrad mit Hinterradnabenmotor (240 W) und 360-Wh-Akku; Modell auf Fotos plausibel D3F, Kilometerstand fehlt, daher Akku und Zustand vor Kauf prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
