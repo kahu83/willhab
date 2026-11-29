@@ -8789,5 +8789,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1821259117": {
+  "id": "1821259117",
+  "erfasst": "2026-11-29 09:20",
+  "geprueft": "2026-11-29 09:20",
+  "title": "Merida Espresso Urban 900 e-bike XL neuer Motor",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/merida-espresso-urban-900-e-bike-xl-neuer-motor-1821259117/",
+  "price": 1000.0,
+  "entfernung_km": 144.8,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Shimano",
+  "defekt": false,
+  "jahr": 2018,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Merida",
+   "modell": "eSPRESSO Urban 900 EQ (Shimano XT Ausstattung)",
+   "modelljahr": 2018,
+   "motor_hersteller": "Shimano",
+   "bosch_linie": null,
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Kleine Kratzer bzw. Abriebspuren am Rahmenrohr (Foto), Rest nicht erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Shimano E8000/E8010 laut Spezifikation und Verkäufertext; Kilometerstand, neuer Motor und Rahmenschriftzug sind auf den Fotos nicht belegbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
