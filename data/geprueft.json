@@ -9143,5 +9143,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1769714762": {
+  "id": "1769714762",
+  "erfasst": "2026-11-29 11:38",
+  "geprueft": "2026-11-29 11:38",
+  "title": "Fischer E-Bike City, CITA 4.1i",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-e-bike-city-cita-4-1i-1769714762/",
+  "price": 750.0,
+  "entfernung_km": 61.5,
+  "ort": "Raab",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2022,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Fischer",
+   "modell": "CITA 4.1i (City E-Bike, Tiefeinstieg, 41 cm Rahmen, Nexus 7-Gang, 504 Wh)",
+   "modelljahr": 2022,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 504,
+   "uvp_eur": 2229,
+   "laufleistung_km": 50,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Motor laut Spezifikation Bafang M200 (65 Nm), nicht auf Fotos erkennbar; Preis von 750 € ist ca. ein Drittel der UVP, daher Vorsicht und Dokumente prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
