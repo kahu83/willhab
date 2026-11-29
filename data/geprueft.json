@@ -9257,5 +9257,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1592048963": {
+  "id": "1592048963",
+  "erfasst": "2026-11-29 12:38",
+  "geprueft": "2026-11-29 12:38",
+  "title": "E Bike Carver Tour E LTD",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-carver-tour-e-ltd-1592048963/",
+  "price": 700.0,
+  "entfernung_km": 157.5,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Carver",
+   "modell": "Tour E LTD (Bosch Active Line, 400 Wh, 28 Zoll, Herrenrahmen 60 cm)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line",
+   "akku_wh": 400,
+   "uvp_eur": null,
+   "laufleistung_km": 609,
+   "schaeden": "keine eindeutigen Schäden auf den Fotos erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modelljahr unklar, Farbe und Preis widersprechen sich zwischen Fotos, Titel und Text; Laufleistung 609 km laut Display."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
