@@ -8371,5 +8371,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2093801209": {
+  "id": "2093801209",
+  "erfasst": "2026-11-29 05:07",
+  "geprueft": "2026-11-29 05:07",
+  "title": "E- bike E-fahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-e-fahrrad-2093801209/",
+  "price": 850.0,
+  "entfernung_km": 149.9,
+  "ort": "Wien",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-11-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (Tiefeinsteiger, Petrol, Rahmenakku)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Marke, Modell und Motor sind auf den Fotos nicht erkennbar und die Suche lieferte kein passendes Modell; Kilometerstand und Akkudaten fehlen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
