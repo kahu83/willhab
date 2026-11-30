@@ -13076,5 +13076,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "849303620": {
+  "id": "849303620",
+  "erfasst": "2026-11-30 20:18",
+  "geprueft": "2026-11-30 20:18",
+  "title": "FISCHER City E-Bike Cita ER 1804 28 Zoll 3 Gang + extra Akku",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-city-e-bike-cita-er-1804-28-zoll-3-gang-extra-akku-849303620/",
+  "price": 999.0,
+  "entfernung_km": 162.8,
+  "ort": "Treffen am Ossiacher See",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
