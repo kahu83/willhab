@@ -12423,5 +12423,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "903827748": {
+  "id": "903827748",
+  "erfasst": "2026-11-30 15:27",
+  "geprueft": "2026-11-30 15:27",
+  "title": "E-bike Conway 440 km",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-conway-440-km-903827748/",
+  "price": 850.0,
+  "entfernung_km": 135.0,
+  "ort": "Graz",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Conway",
+   "modell": "E-Mountain Race (laut Verkäufer, Rahmengröße S, 29 Zoll)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": 439,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Modell und Laufleistung (laut Verkäufer 438,8 km) sind nicht durch Spezifikation oder Fotos belegt; Motor und Schaltung sind auf den Fotos teilweise erkennbar, Display und Akku-Wh nicht."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
