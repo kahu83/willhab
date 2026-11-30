@@ -10971,5 +10971,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1881157194": {
+  "id": "1881157194",
+  "erfasst": "2026-11-30 03:21",
+  "geprueft": "2026-11-30 03:21",
+  "title": "Damenfahrrad E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/damenfahrrad-e-bike-1881157194/",
+  "price": 400.0,
+  "entfernung_km": 42.9,
+  "ort": "Aschach an der Donau",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt (Schriftzug wirkt wie Bisacco, nicht eindeutig lesbar)",
+   "modell": "unbekannt, Damenrad 28 Zoll mit Yose-Power-Hinterradumbau",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine klar sichtbaren Schäden, nur Gebrauchsspuren",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Vermutlich Yose-Power-Hinterradnabenmotor (36V, 250W laut Spezifikation) als Nachrüstsatz; Rahmenmarke und Modell nicht sicher, Kilometerstand und Akkukapazität nicht erkennbar, Privatverkauf ohne Gewährleistung."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
