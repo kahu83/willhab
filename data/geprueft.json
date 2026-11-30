@@ -13226,5 +13226,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1536107936": {
+  "id": "1536107936",
+  "erfasst": "2026-11-30 21:49",
+  "geprueft": "2026-11-30 21:49",
+  "title": "Neuwertige E-Bike Für Damen und Herren Passt. Nur 258 km gefahren Alle Unterlage dabei Ladegerät und Batterie Schlüssel Rechnung.",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/neuwertige-e-bike-fuer-damen-und-herren-passt-nur-258-km-gefahren-alle-unterlage-dabei-ladegeraet-und-batterie-schluessel-rechnung-1536107936/",
+  "price": 1200.0,
+  "entfernung_km": 130.3,
+  "ort": "Berndorf",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
