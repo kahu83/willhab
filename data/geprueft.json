@@ -11905,5 +11905,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1186462037": {
+  "id": "1186462037",
+  "erfasst": "2026-11-30 10:56",
+  "geprueft": "2026-11-30 10:56",
+  "title": "E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1186462037/",
+  "price": 800.0,
+  "entfernung_km": 103.0,
+  "ort": "Inzersdorf-Getzersdorf",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Silbergraues Tiefeinsteiger-E-Bike mit Intuvia-ähnlichem Display (TURBO/SPEED/TOUR/ECO, ODO), aber ohne lesbaren Schriftzug, Motorlogo oder Akkuangabe, daher Marke, Modell und Motor nicht bestimmbar; für eine sichere Bewertung Fotos von Rahmenschriftzug, Motor, Akkuschild und ODO-Anzeige sowie die Rahmennummer anfordern."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
