@@ -11867,5 +11867,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1812090161": {
+  "id": "1812090161",
+  "erfasst": "2026-11-30 10:19",
+  "geprueft": "2026-11-30 10:19",
+  "title": "Hercules Roberta R7 E Bike für Damen",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hercules-roberta-r7-e-bike-fuer-damen-1812090161/",
+  "price": 850.0,
+  "entfernung_km": 144.5,
+  "ort": "Guntramsdorf",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr 2015 vor 2019",
+  "defekt": false,
+  "jahr": 2015,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Hercules",
+   "modell": "Robert/a R7 Damen (Roberta R7 ACT+)",
+   "modelljahr": 2015,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line Plus",
+   "akku_wh": 500,
+   "uvp_eur": 2399,
+   "laufleistung_km": 4145,
+   "schaeden": "Keine eindeutigen Schäden auf den Fotos erkennbar; Gebrauchsspuren und Staub an Foto 3",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell laut Händlerangaben Active Line Plus (25/50 Nm), der Akku mit 500 Wh ist nicht belegt (Serie laut Händlern 400 Wh), Laufleistung nur aus dem Verkäufertext."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
