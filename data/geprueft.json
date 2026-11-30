@@ -12625,5 +12625,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2052809179": {
+  "id": "2052809179",
+  "erfasst": "2026-11-30 16:23",
+  "geprueft": "2026-11-30 16:23",
+  "title": "KTM Macina - Trekking E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-trekking-e-bike-2052809179/",
+  "price": 799.99,
+  "entfernung_km": 143.6,
+  "ort": "Lieboch",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr 2016 vor 2019",
+  "defekt": false,
+  "jahr": 2016,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Macina Dual 24 A5 (Trekking, Herren, RH 46)",
+   "modelljahr": 2016,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line",
+   "akku_wh": 500,
+   "uvp_eur": 2699,
+   "laufleistung_km": 4939,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Motor, Akku und Display sind auf den Fotos sichtbar; Modelljahr 2016 ist wahrscheinlich, aber 2017 wird für eine ähnliche Variante ebenfalls genannt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
