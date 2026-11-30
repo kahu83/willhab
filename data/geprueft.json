@@ -13101,5 +13101,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1709537592": {
+  "id": "1709537592",
+  "erfasst": "2026-11-30 20:45",
+  "geprueft": "2026-11-30 20:45",
+  "title": "KTM Cross Life Crossbike Trekking ADD-e",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-cross-life-crossbike-trekking-add-e-1709537592/",
+  "price": 380.0,
+  "entfernung_km": 169.3,
+  "ort": "Stoob",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
