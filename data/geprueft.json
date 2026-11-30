@@ -12031,5 +12031,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1090004364": {
+  "id": "1090004364",
+  "erfasst": "2026-11-30 12:32",
+  "geprueft": "2026-11-30 12:32",
+  "title": "E- Fahrrad Volta VB7, 26\" Originalverpackt / Lieferfahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-fahrrad-volta-vb7-26-originalverpackt-lieferfahrrad-1090004364/",
+  "price": 1000.0,
+  "entfernung_km": 150.5,
+  "ort": "Wien",
+  "zustand": "Neu",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": 2022,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Volta",
+   "modell": "VB7 26\" (lila, 7-Gang, Tiefeinsteiger)",
+   "modelljahr": 2022,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 888,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Keine klaren Schäden auf den Fotos sichtbar; Rad ist montiert und genutzt, nicht originalverpackt wie beschrieben",
+   "sicherheit": "niedrig",
+   "quelle": "Spezifikation",
+   "notiz": "Volta VB7 mit 250-W-Motor (Hersteller unbekannt) und 48 V/18,5 Ah; Angaben Neu/Originalverpackt passen nicht zu den Fotos, Privatverkauf ohne Gewährleistung und Kilometerstand."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
