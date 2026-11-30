@@ -12587,5 +12587,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1689611992": {
+  "id": "1689611992",
+  "erfasst": "2026-11-30 16:13",
+  "geprueft": "2026-11-30 16:13",
+  "title": "E-Fatbike im Moto-Stil, schwarz, NEU",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-fatbike-im-moto-stil-schwarz-neu-1689611992/",
+  "price": 950.0,
+  "entfernung_km": 152.9,
+  "ort": "Wien",
+  "zustand": "Neu",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Aairsk",
+   "modell": "X5 (20\" Retro-Fatbike, 250 W, 48 V / 15 Ah)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 720,
+   "uvp_eur": 1099,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Aairsk X5 mit 250-W-Heckradnabenmotor und 48 V/15 Ah laut Händlerspezifikation; Motorangaben bei anderen Anbietern widersprüchlich (bis 750 W Nenn), Modelljahr und offizielle UVP nicht belegt, Kilometerstand fehlt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
