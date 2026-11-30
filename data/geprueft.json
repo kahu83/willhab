@@ -13000,5 +13000,43 @@
   "zustand_notizen": [],
   "rabatt_pct": 53,
   "thumb": true
+ },
+ "2104539780": {
+  "id": "2104539780",
+  "erfasst": "2026-11-30 19:32",
+  "geprueft": "2026-11-30 19:32",
+  "title": "2× e-MTB Fantic Integra 630wh/90NM",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-e-mtb-fantic-integra-630wh-90nm-2104539780/",
+  "price": 1200.0,
+  "entfernung_km": 94.0,
+  "ort": "St. Pölten",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Fantic",
+   "modell": "Integra XF2 (Hardtail, Größe M, 630Wh)",
+   "modelljahr": null,
+   "motor_hersteller": "Brose",
+   "bosch_linie": null,
+   "akku_wh": 630,
+   "uvp_eur": 3890,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Inserat nennt zwei Räder (XF1 Fully 1700 € und XF2 1200 €), Gesamtpreis 1200 € widerspricht den Einzelpreisen; Km-Angabe 3700 unklar (pro Rad oder gesamt)."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
