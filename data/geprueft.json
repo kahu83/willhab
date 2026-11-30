@@ -10933,5 +10933,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2031446162": {
+  "id": "2031446162",
+  "erfasst": "2026-11-30 02:09",
+  "geprueft": "2026-11-30 02:09",
+  "title": "Scott e ride strike 920 XL",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/scott-e-ride-strike-920-xl-2031446162/",
+  "price": 1200.0,
+  "entfernung_km": 99.6,
+  "ort": "Braunau am Inn",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-23",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Scott",
+   "modell": "Strike eRIDE 920 (Größe XL)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": 34000,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modelljahr und Akkugröße (500 oder 625 Wh) sind ohne Display-Foto nicht bestimmbar, die UVP schwankt je nach Baujahr zwischen etwa 4.500 und 5.400 €, und der Kilometerstand von 34.000 km ist unbelegt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
