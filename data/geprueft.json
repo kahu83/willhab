@@ -12069,5 +12069,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1331814959": {
+  "id": "1331814959",
+  "erfasst": "2026-11-30 12:42",
+  "geprueft": "2026-11-30 12:42",
+  "title": "leikefitness Fahrradtrainer",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/leikefitness-fahrradtrainer-1331814959/",
+  "price": 160.0,
+  "entfernung_km": 148.9,
+  "ort": "Wien",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "leikefitness",
+   "modell": "LEIKE X Bike (X-Bike klappbarer Magnet-Heimtrainer, Modell nicht eindeutig bestätigt)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Kein E-Bike, sondern ein batteriebetriebener Magnet-Heimtrainer ohne Motor und Akku; Modell per Foto wahrscheinlich LEIKE X Bike, Modelljahr und UVP nicht ermittelbar, Verkäufer schließt Garantie und Rücknahme aus."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
