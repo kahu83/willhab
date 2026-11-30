@@ -11766,5 +11766,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1413665278": {
+  "id": "1413665278",
+  "erfasst": "2026-11-30 09:52",
+  "geprueft": "2026-11-30 09:52",
+  "title": "ICH WEISS, ES IST ZU GÜNSTIG: E-RAD VON KTM",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ich-weiss-es-ist-zu-guenstig-e-rad-von-ktm-1413665278/",
+  "price": 390.0,
+  "entfernung_km": 140.0,
+  "ort": "St. Andrä-Wördern",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Life Space (E-Bike-Variante unklar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Modell und Motor nicht eindeutig identifizierbar; Suchergebnis betrifft wahrscheinlich das unmotorisierte Life Space, Kilometerstand fehlt, daher Vorsicht und Nachfrage beim Verkäufer nach Motorhersteller, Akkukapazität und Kilometerstand."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
