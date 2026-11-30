@@ -11829,5 +11829,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1285472532": {
+  "id": "1285472532",
+  "erfasst": "2026-11-30 10:10",
+  "geprueft": "2026-11-30 10:10",
+  "title": "E-Bike in sehr gutem Zustand - 2 Akkus, 2 Packtaschen & Korb",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-in-sehr-gutem-zustand-2-akkus-2-packtaschen-korb-1285472532/",
+  "price": 400.0,
+  "entfernung_km": 141.9,
+  "ort": "Wien",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2012,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Giant",
+   "modell": "Twist Esprit Double W",
+   "modelljahr": 2012,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 576,
+   "uvp_eur": 2299,
+   "laufleistung_km": null,
+   "schaeden": "Keine klar erkennbaren Schäden auf den Fotos; Akkuzustand nicht prüfbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Giant SyncDrive Frontnabenmotor 250 W; Modelljahr und Akkukapazität (2x234 Wh vs. 576 Wh) sind widersprüchlich, UVP ist ein Testpreis von 2011 und es fehlt ein Kilometerstand."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
