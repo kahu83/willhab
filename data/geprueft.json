@@ -11728,5 +11728,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2008108943": {
+  "id": "2008108943",
+  "erfasst": "2026-11-30 09:24",
+  "geprueft": "2026-11-30 09:24",
+  "title": "ALU-SPORTFAHRRAD",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/alu-sportfahrrad-2008108943/",
+  "price": 149.0,
+  "entfernung_km": 116.9,
+  "ort": "Reichenau an der Rax",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Prophete (Rahmenschriftzug: ALU-REX)",
+   "modell": "Alu-Rex Trekking (Damenrahmen, 21-Gang, Nabendynamo)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Keine eindeutigen Schäden auf den Fotos erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Kein E-Bike, sondern mechanisches Trekkingrad mit Nabendynamo; Marke laut Verkäufer Prophet, Schriftzug lesbar als ALU-REX, Modelljahr und Kilometerstand fehlen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
