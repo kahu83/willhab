@@ -12246,5 +12246,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1920412328": {
+  "id": "1920412328",
+  "erfasst": "2026-11-30 14:22",
+  "geprueft": "2026-11-30 14:22",
+  "title": "KTM Macina Touring E Bike I Gr 46 I Bosch 500 Wh",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-touring-e-bike-i-gr-46-i-bosch-500-wh-1920412328/",
+  "price": 1090.0,
+  "entfernung_km": 88.0,
+  "ort": "Ober-Grafendorf",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Macina Tour P510 (vermutlich, Rahmen „Touring“, 9-Gang, Rahmengröße 46)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line",
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": 4900,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell anhand Fotos und Spezifikation vermutlich Macina Tour P510; Modelljahr und Kilometerstand sind nicht durch Fotos belegt, der UVP von 3000 € stammt nur aus dem Verkäufertext."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
