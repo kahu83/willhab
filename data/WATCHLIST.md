@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-11-30 06:10
+Stand: 2026-11-30 12:14
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -28,7 +28,7 @@ Stand: 2026-11-30 06:10
 | [848646332](fahrraeder/848646332.md) | PV Speicher Taico LiFePO4 20,48kWh Batterie Module | 2.500 € | ? | verfuegbar | 08.11.2026 | 23.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1114186968](fahrraeder/1114186968.md) | BYD Lithium Battery 2,5kWh | 80 € | ? | verfuegbar | 28.10.2026 | 12.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1109403283](fahrraeder/1109403283.md) | Photovoltaik Module | 5 € | ? | verfuegbar | 28.10.2026 | 12.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
-| [1405300460](fahrraeder/1405300460.md) | PV Anlage | 100 € | ? | verfuegbar | 31.10.2026 | 15.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
+| [1405300460](fahrraeder/1405300460.md) | PV Anlage | 100 € | ? | geloescht | 31.10.2026 | 15.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1153408103](fahrraeder/1153408103.md) | Zendure 800 pro + hyper 2000 | 1.200 € | ? | verfuegbar | 16.11.2026 | 31.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1564217628](fahrraeder/1564217628.md) | Alu Leiter 2x 19 Sprossen | 350 € | ? | verfuegbar | 16.10.2026 | 30.11.2026 | Werkstatt / Ausstattung › Leitern |
 | [1240313294](fahrraeder/1240313294.md) | Rankgitter / Gurkengitter verzinkt (140 x 75 cm) - | 17 € | ? | verfuegbar | 05.11.2026 | 20.12.2026 | Pflanzzubehör › Spaliere / Rankgitter |
@@ -112,3 +112,4 @@ Stand: 2026-11-30 06:10
 | [1966755018](fahrraeder/1966755018.md) | Mercedes benz w211 e270 cdi teile verkaufe preis i | 100 € | ? | verfuegbar | 28.10.2026 | 12.12.2026 | Karosserie › Zubehör / Einzelteile |
 | [1012290827](fahrraeder/1012290827.md) | Segelyacht V-Cat38 | 16.900 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Segelboote / Segelyachten › Segelyachten |
 | [188691416](fahrraeder/188691416.md) | Passgenauer Laderaumboden für Kleintransporter ab  | 70 € | ? | verfuegbar | 11.01.2017 | – | Transport / Trägersysteme › Kofferraumzubehör |
+| [1661872190](fahrraeder/1661872190.md) | Schindelhauer "Hannah" E-Bike (Größe S) - Bosch Mo | 750 € | 173 km | verfuegbar | 30.11.2026 | 14.01.2027 | Fahrräder › E-Bikes |

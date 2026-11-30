@@ -12006,5 +12006,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1748265288": {
+  "id": "1748265288",
+  "erfasst": "2026-11-30 12:08",
+  "geprueft": "2026-11-30 12:08",
+  "title": "Ampler Stout 2022 - sportliches E-Bike - gepflegt & günstig",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ampler-stout-2022-sportliches-e-bike-gepflegt-guenstig-1748265288/",
+  "price": 700.0,
+  "entfernung_km": 145.3,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": true,
+  "jahr": 2022,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
