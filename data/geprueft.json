@@ -12385,5 +12385,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2015250480": {
+  "id": "2015250480",
+  "erfasst": "2026-11-30 15:18",
+  "geprueft": "2026-11-30 15:18",
+  "title": "Lastendreirad, Ökomobil, Schrottrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/lastendreirad-oekomobil-schrottrad-2015250480/",
+  "price": 300.0,
+  "entfernung_km": 140.5,
+  "ort": "Graz",
+  "zustand": "Defekt",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (Elektro-Lastendreirad, Ökomobil)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Vorderrad fehlt, Motor und Akkus fehlen, Rahmen verschmutzt, Korrosionsspuren, Defekt laut Verkäufer",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Defektes 48-V-Elektro-Lastendreirad ohne Marken- oder Modellerkennung, Vorderrad, Motor und Akkus fehlen, Verkauf als Schrott oder Ersatzteilspender."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
