@@ -11500,5 +11500,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1033702072": {
+  "id": "1033702072",
+  "erfasst": "2026-11-30 08:28",
+  "geprueft": "2026-11-30 08:28",
+  "title": "E-Bike BIKETRONIC Perfomance 36 Volt,500 Watt mit 2 Akkus.26 Zoll, RH 44,24 Gänge. Generalüberholt mit Service! Topzustand!",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-biketronic-perfomance-36-volt-500-watt-mit-2-akkus-26-zoll-rh-44-24-gaenge-generalueberholt-mit-service-topzustand-1033702072/",
+  "price": 380.0,
+  "entfernung_km": 74.2,
+  "ort": "Rappottenstein",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": 2018,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Biketronic",
+   "modell": "Performance (Variante unbekannt, 26 Zoll, RH 44)",
+   "modelljahr": 2018,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Keine eindeutigen Schäden auf den Fotos erkennbar; Gebrauchsspuren nicht sicher beurteilbar",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Marke über Rahmenschriftzug bestätigt, Modell und Motor nicht per Spezifikation belegt; Modelljahr aus 8-Jahres-Angabe abgeleitet, Akku-Angabe 500 W vermutlich Motorleistung."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
