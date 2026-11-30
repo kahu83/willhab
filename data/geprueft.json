@@ -13038,5 +13038,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1664079653": {
+  "id": "1664079653",
+  "erfasst": "2026-11-30 19:59",
+  "geprueft": "2026-11-30 19:59",
+  "title": "BURCHDA 2026 NEW U8 City Electric Bicycle 48V31.5AH Lithium Battery Ebike 20 Inch 4.0 Fat Tire E-Bike Electric Bike for Adults",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/burchda-2026-new-u8-city-electric-bicycle-48v31-5ah-lithium-battery-ebike-20-inch-4-0-fat-tire-e-bike-electric-bike-for-adults-1664079653/",
+  "price": 1150.0,
+  "entfernung_km": 146.6,
+  "ort": "Wien",
+  "zustand": "Neu",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2024,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "BURCHDA",
+   "modell": "U8 City E-Bike 48V 31.5Ah (Step-Through)",
+   "modelljahr": 2024,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 1512,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Der Titel nennt Modelljahr 2026, der Hersteller bewirbt das U8 aber seit 2024; Motor laut Spezifikation 500 W Nenn-/1000 W Spitzenleistung statt der Verkäuferangabe 200–250 W, und die Fotos sind Katalogbilder."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
