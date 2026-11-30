@@ -12170,5 +12170,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1602555691": {
+  "id": "1602555691",
+  "erfasst": "2026-11-30 13:55",
+  "geprueft": "2026-11-30 13:55",
+  "title": "Elektro-Klapprad Doc Green Explor",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektro-klapprad-doc-green-explor-1602555691/",
+  "price": 320.0,
+  "entfernung_km": 149.9,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Doc Green",
+   "modell": "Explorer X-EB 100",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 280,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "leichte Gebrauchsspuren, Schmutz an Rädern/Kette/Rahmen; Akku-Zustand nicht beurteilbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell aus Optik und Spezifikation abgeleitet, Motorhersteller und Baujahr nicht belegt, Funktion und Akku vor Kauf prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
