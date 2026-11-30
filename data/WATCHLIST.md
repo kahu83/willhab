@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-11-30 00:02
+Stand: 2026-11-30 06:10
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -73,7 +73,7 @@ Stand: 2026-11-30 00:02
 | [1143798288](fahrraeder/1143798288.md) | (verkauft) Akku 750 Power Tube von Bosch | 240 € | ? | verkauft | 13.10.2026 | 27.11.2026 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
 | [1884412009](fahrraeder/1884412009.md) | Specialized Woman's Turbo Levo Short Travel FSR CE | 1.100 € | ? | verfuegbar | 25.10.2026 | 09.12.2026 | Fahrräder › E-Bikes |
 | [993291035](fahrraeder/993291035.md) | KTM Macina Kapoho 7973 - 750 Wh | Jahresservice ne | 1.890 € | 5100 km | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrräder › E-Bikes |
-| [1594663858](fahrraeder/1594663858.md) | E Bike Batterie, Akku, Bosch Power Tube 625 | 210 € | ? | verfuegbar | 15.10.2026 | 29.11.2026 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
+| [1594663858](fahrraeder/1594663858.md) | E Bike Batterie, Akku, Bosch Power Tube 625 | 210 € | ? | geloescht | 15.10.2026 | 29.11.2026 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
 | [1512313825](fahrraeder/1512313825.md) | Continental Mtb Reifen Xynotal | 25 € | ? | geloescht | 12.10.2026 | 26.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
 | [1993844725](fahrraeder/1993844725.md) | Neu Husqvarna BLi10 Akku, 2100 mAh, 36 V, wiederau | 60 € | ? | verfuegbar | 18.10.2026 | 02.12.2026 | Rasen- / Wiesenmäher › Rasenmähroboter |
 | [1026015672](fahrraeder/1026015672.md) | Specialized Laufradsatz 29 Boost | 140 € | ? | geloescht | 12.10.2026 | 26.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
