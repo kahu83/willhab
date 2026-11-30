@@ -12724,5 +12724,43 @@
   "zustand_notizen": [],
   "rabatt_pct": -102,
   "thumb": true
+ },
+ "1506574094": {
+  "id": "1506574094",
+  "erfasst": "2026-11-30 17:17",
+  "geprueft": "2026-11-30 17:17",
+  "title": "Flyer e-bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/flyer-e-bike-1506574094/",
+  "price": 499.0,
+  "entfernung_km": 15.5,
+  "ort": "Ansfelden",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Flyer",
+   "modell": "unbekannt (Flyer Tiefeinsteiger, Modell auf Fotos nicht erkennbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Marke Flyer am Rahmen erkennbar, aber Modell, Motor, Akku und Kilometerstand fehlen; Angabe „wenige km“ ist nicht überprüfbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
