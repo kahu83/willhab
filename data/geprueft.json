@@ -11209,5 +11209,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "841878783": {
+  "id": "841878783",
+  "erfasst": "2026-11-30 06:47",
+  "geprueft": "2026-11-30 06:47",
+  "title": "City E Bike Rössler",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/city-e-bike-roessler-841878783/",
+  "price": 450.0,
+  "entfernung_km": 140.6,
+  "ort": "Saalfelden am Steinernen Meer",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Bafang",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Rössler",
+   "modell": "City E Bike Rössler (vermutlich Alu-Advanced-Reihe, Variante nicht bestätigt)",
+   "modelljahr": null,
+   "motor_hersteller": "Bafang",
+   "bosch_linie": null,
+   "akku_wh": 468,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine klar erkennbaren Schäden, nur Gebrauchsspuren",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Die Motorangabe Bafang stammt aus Spezifikationen vergleichbarer Rössler-Modelle, nicht aus den Fotos; Modell, Jahr und Kilometerstand bitte vor dem Kauf am Rad prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
