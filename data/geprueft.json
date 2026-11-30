@@ -11133,5 +11133,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1831399722": {
+  "id": "1831399722",
+  "erfasst": "2026-11-30 06:28",
+  "geprueft": "2026-11-30 06:28",
+  "title": "Fahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fahrrad-1831399722/",
+  "price": 450.0,
+  "entfernung_km": 141.8,
+  "ort": "Kappel am Krappfeld",
+  "zustand": "Neu",
+  "online_seit": "2026-11-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Electra",
+   "modell": "Loft 7D Step-Thru (Seafoam, Shimano Tourney 7-Gang, Rücktrittslos, Felgenbremse; Modell nach Fotos vermutet)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Kein E-Bike, sondern ein Electra Loft 7D Step-Thru ohne Motor und Akku; Herstellerpreis laut Händler 649 US-Dollar (2024), Modelljahr auf Fotos nicht erkennbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
