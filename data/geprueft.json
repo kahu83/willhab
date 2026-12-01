@@ -14209,5 +14209,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "812346827": {
+  "id": "812346827",
+  "erfasst": "2026-12-01 09:10",
+  "geprueft": "2026-12-01 09:10",
+  "title": "KTM Macina Cross",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-812346827/",
+  "price": 1099.0,
+  "entfernung_km": 33.3,
+  "ort": "Gunskirchen",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Macina Cross (Variante nicht eindeutig erkennbar)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": 1994,
+   "schaeden": "keine klaren Schäden erkennbar; leichte Gebrauchsspuren und Verschmutzung",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Vermutlich Macina Cross mit Bosch Performance Line CX; Akkukapazität (500 oder 750 Wh) und Modelljahr sind ohne Rahmennummer oder Typenschild nicht eindeutig, die Laufleistung stammt nur aus dem Verkäufertext."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
