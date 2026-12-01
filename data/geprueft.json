@@ -14838,5 +14838,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1199636734": {
+  "id": "1199636734",
+  "erfasst": "2026-12-01 16:07",
+  "geprueft": "2026-12-01 16:07",
+  "title": "E-Bike Kilimanjaro Nova Cross (Größe M / 45 cm) inkl. Korb & Schloss - wie neu",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-kilimanjaro-nova-cross-groesse-m-45-cm-inkl-korb-schloss-wie-neu-1199636734/",
+  "price": 1000.0,
+  "entfernung_km": 147.4,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Kilimanjaro",
+   "modell": "Nova Cross (Rahmengröße M / 45 cm)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line",
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Keine klar erkennbaren Schäden auf den Fotos; Gebrauchsspuren möglich",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Bosch Performance Line und 500-Wh-Akku stammen aus einer Anzeige für eine andere Rahmengröße und sind nicht auf den Fotos verifiziert; Kilometerstand fehlt und sollte vor Kauf erfragt werden."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
