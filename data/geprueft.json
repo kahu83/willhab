@@ -14310,5 +14310,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1864269716": {
+  "id": "1864269716",
+  "erfasst": "2026-12-01 10:50",
+  "geprueft": "2026-12-01 10:50",
+  "title": "Selten gebrauchtes \"Leader\" Motion E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/selten-gebrauchtes-leader-motion-e-bike-1864269716/",
+  "price": 320.0,
+  "entfernung_km": 158.3,
+  "ort": "Lurnfeld",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": 2016,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
