@@ -13867,5 +13867,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2020396159": {
+  "id": "2020396159",
+  "erfasst": "2026-12-01 07:46",
+  "geprueft": "2026-12-01 07:46",
+  "title": "Elektro Fahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektro-fahrrad-2020396159/",
+  "price": 1000.0,
+  "entfernung_km": 154.4,
+  "ort": "Wien",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (faltbares Fat-Bike, Schriftzug am Vorbau evtl. 'C3', nicht eindeutig lesbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": 1400,
+   "laufleistung_km": 170,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Marke und Modell nicht eindeutig erkennbar; Laufleistung (170 km) und NP (1.400 €) stammen nur aus dem Verkäufertext und sind nicht verifiziert."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
