@@ -15091,5 +15091,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1769924767": {
+  "id": "1769924767",
+  "erfasst": "2026-12-01 18:06",
+  "geprueft": "2026-12-01 18:06",
+  "title": "E-Bike mit reparaturbedürftigen Akku",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-mit-reparaturbeduerftigen-akku-1769924767/",
+  "price": 200.0,
+  "entfernung_km": 159.7,
+  "ort": "Ebergassing",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Akku laut Verkäufer reparaturbedürftig; auf den Fotos keine sichtbaren Schäden",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Marke und Modell sind auf den Fotos nicht erkennbar; der defekte Akku ist ein Sicherheitsrisiko und sollte vor einem Kauf nicht geladen werden."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
