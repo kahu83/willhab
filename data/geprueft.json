@@ -15015,5 +15015,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1383552255": {
+  "id": "1383552255",
+  "erfasst": "2026-12-01 17:11",
+  "geprueft": "2026-12-01 17:11",
+  "title": "Falt Ebike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/falt-ebike-1383552255/",
+  "price": 845.0,
+  "entfernung_km": 76.4,
+  "ort": "Mettmach",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2021,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Jeep",
+   "modell": "Fold E-Bike FR 7000 (Faltrad, 7-Gang, schwarz; Variante unsicher, auch FR 7020 möglich)",
+   "modelljahr": 2021,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 374,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Heckmotor von Xiongda (250 W, 40 Nm) mit integriertem 36-V-Akku und Shimano 7-Gang; Modell anhand der Fotos nicht eindeutig, Typenschild prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
