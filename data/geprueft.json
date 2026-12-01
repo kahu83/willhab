@@ -14373,5 +14373,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1679271854": {
+  "id": "1679271854",
+  "erfasst": "2026-12-01 12:45",
+  "geprueft": "2026-12-01 12:45",
+  "title": "E- Bike MV Agusta AMO R ( Neu)",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-mv-agusta-amo-r-neu-1679271854/",
+  "price": 850.0,
+  "entfernung_km": 149.8,
+  "ort": "Greinbach",
+  "zustand": "Neu",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "MV Agusta",
+   "modell": "AMO R (Single Speed, Größe M)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 248,
+   "uvp_eur": 2990,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Mahle X35 Nabenmotor mit 248-Wh-Panasonic-Akku; Foto zeigt eher Kette statt Riemen und Verkaufspreis von 850 € passt nicht zu 'Neu', daher Rechnung und Seriennummer prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
