@@ -15458,5 +15458,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1881021947": {
+  "id": "1881021947",
+  "erfasst": "2026-12-01 21:47",
+  "geprueft": "2026-12-01 21:47",
+  "title": "E-Hardtail Jeep MHR 7000",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-hardtail-jeep-mhr-7000-1881021947/",
+  "price": 1100.0,
+  "entfernung_km": 99.7,
+  "ort": "St. Veit an der Gölsen",
+  "zustand": "Neu",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Jeep",
+   "modell": "MHR 7000 (Hardtail E-MTB, 27,5\", Shimano Altus 7/8-Gang)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 374,
+   "uvp_eur": 1549,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Xiongda-250-W-Heckmotor und 374-Wh-Akku laut Hersteller; Jahr unklar (2021/2022 in Quellen), Verkäufertext mit 'Neu' sehr knapp, Preis 1.100 € liegt rund 29 % unter Aldi-Angebot von 1.549 €."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
