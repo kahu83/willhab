@@ -13528,5 +13528,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2126443403": {
+  "id": "2126443403",
+  "erfasst": "2026-12-01 06:23",
+  "geprueft": "2026-12-01 06:23",
+  "title": "Klapp E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/klapp-e-bike-2126443403/",
+  "price": 999.0,
+  "entfernung_km": 148.4,
+  "ort": "Hausmannstätten",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "LLOBE",
+   "modell": "EasyStar Gala (20\" Falt-E-Bike, 7-Gang Shimano, 36V/10Ah)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 360,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine groben Schäden sichtbar; leichte Gebrauchsspuren, Kabelbinder am Vorderrad",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Modell anhand Rahmenschriftzug erkannt; 250-W-Hinterradnabenmotor und 360-Wh-Akku laut Herstellerangaben, Kilometerstand und UVP nicht ermittelbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
