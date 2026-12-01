@@ -14499,5 +14499,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2029948413": {
+  "id": "2029948413",
+  "erfasst": "2026-12-01 14:07",
+  "geprueft": "2026-12-01 14:07",
+  "title": "E-Bike für Erwachsene/ Kinder + GPS-Fahrradcomputer + Hecktasche",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-fuer-erwachsene-kinder-gps-fahrradcomputer-hecktasche-2029948413/",
+  "price": 897.0,
+  "entfernung_km": 157.5,
+  "ort": "Wien",
+  "zustand": "Neu",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "HillMiles (vermutlich)",
+   "modell": "MilePort 1",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 468,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell laut Händlerlisting vermutlich HillMiles MilePort 1 (36V 13Ah, 7-Gang Shimano, 250W); Rahmenschriftzug auf Fotos kaum lesbar, Verkauf ohne Garantie, Preis liegt deutlich über dem Händlerlisting."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
