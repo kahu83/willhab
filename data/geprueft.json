@@ -14876,5 +14876,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1837256168": {
+  "id": "1837256168",
+  "erfasst": "2026-12-01 16:16",
+  "geprueft": "2026-12-01 16:16",
+  "title": "Puch Damen E-Retrobike 28\" Apfel",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/puch-damen-e-retrobike-28-apfel-1837256168/",
+  "price": 800.0,
+  "entfernung_km": 105.2,
+  "ort": "Sankt Barbara im Mürztal",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
