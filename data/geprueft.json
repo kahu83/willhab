@@ -13427,5 +13427,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1808089309": {
+  "id": "1808089309",
+  "erfasst": "2026-12-01 05:22",
+  "geprueft": "2026-12-01 05:22",
+  "title": "Jeep e-bike anthrazit gelb",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jeep-e-bike-anthrazit-gelb-1808089309/",
+  "price": 899.0,
+  "entfernung_km": 49.8,
+  "ort": "Gresten-Land",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2021,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Jeep",
+   "modell": "TLR 7021 (Trekking, Tiefeinsteiger, vermutlich)",
+   "modelljahr": 2021,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 374,
+   "uvp_eur": 1999,
+   "laufleistung_km": null,
+   "schaeden": "Keine eindeutigen Schäden auf den Fotos erkennbar; Zustand vor Ort prüfen",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell laut Foto-Merkmalen (Tiefeinstieg, Rohrakku) wahrscheinlich TLR 7021, Motor ist Xiongda-Heckmotor 250 W, UVP aus einem Artikel zur Modellreihe übernommen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
