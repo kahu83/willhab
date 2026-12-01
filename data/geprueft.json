@@ -15230,5 +15230,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1908736424": {
+  "id": "1908736424",
+  "erfasst": "2026-12-01 20:06",
+  "geprueft": "2026-12-01 20:06",
+  "title": "E-Bike Ghost Hybride Kato 6 AL",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ghost-hybride-kato-6-al-1908736424/",
+  "price": 650.0,
+  "entfernung_km": 140.6,
+  "ort": "Graz",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Shimano",
+  "defekt": false,
+  "jahr": 2017,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Ghost",
+   "modell": "Hybride Kato 6 AL 27.5 (Hardtail, Shimano Steps E8000)",
+   "modelljahr": 2017,
+   "motor_hersteller": "Shimano",
+   "bosch_linie": null,
+   "akku_wh": 500,
+   "uvp_eur": 3299,
+   "laufleistung_km": 22500,
+   "schaeden": "Kratzer und Gebrauchsspuren am Rahmen (Unterrohr/Kettenstrebe), laut Verkäufer Kratzer vorhanden",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Fotos zeigen ein Hardtail, daher Kato 6 AL 27.5 statt Fully-Variante; Motor Shimano Steps E8000 mit 500-Wh-Akku, Laufleistung 22.500 km laut Verkäufer, ohne Garantie."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
