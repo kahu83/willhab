@@ -14411,5 +14411,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1858597445": {
+  "id": "1858597445",
+  "erfasst": "2026-12-01 13:21",
+  "geprueft": "2026-12-01 13:21",
+  "title": "Merida Elektro Trekking Fahrrrad 2x Akku 500wh Service Neu,",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/merida-elektro-trekking-fahrrrad-2x-akku-500wh-service-neu-1858597445/",
+  "price": 999.0,
+  "entfernung_km": 66.1,
+  "ort": "Kollerschlag",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
