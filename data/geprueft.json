@@ -13715,5 +13715,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "973997491": {
+  "id": "973997491",
+  "erfasst": "2026-12-01 07:00",
+  "geprueft": "2026-12-01 07:00",
+  "title": "Dreirad mit E-Antrieb",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/dreirad-mit-e-antrieb-973997491/",
+  "price": 1000.0,
+  "entfernung_km": 163.5,
+  "ort": "Lebring-Sankt Margarethen",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Schachner",
+   "modell": "unbekannt (Dreirad mit E-Antrieb, Schachner MM15 oder SBS24 vermutet)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Keine klaren Schäden sichtbar; Motoreinheit, Sitz und Teile liegen ausgebaut im Einkaufswagen",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Schachner-Dreirad mit vermutlich Schachner-Mittelmotor und unbekanntem Akku; Modell, Baujahr und Kilometerstand fehlen, daher vor Kauf Probefahrt und Akku-Prüfung verlangen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
