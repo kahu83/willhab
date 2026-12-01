@@ -15344,5 +15344,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1962475992": {
+  "id": "1962475992",
+  "erfasst": "2026-12-01 21:20",
+  "geprueft": "2026-12-01 21:20",
+  "title": "E-Faltbike 20 \"",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-faltbike-20-1962475992/",
+  "price": 690.0,
+  "entfernung_km": 141.1,
+  "ort": "Sankt Ruprecht an der Raab",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "HillMiles",
+   "modell": "MilePort 1 (Faltrad, 20\" x 3.0\" Fatbike, 7-Gang)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 468,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Die Fotos zeigen einen HillMiles MilePort 1 mit 250W-Bürstenlosmotor und 36V/13Ah-Akku laut Herstellerangaben, ohne Kilometerstand, Baujahr oder UVP; die Angabe „Neuwertig“ ist plausibel, aber nicht belegt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
