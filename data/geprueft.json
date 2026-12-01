@@ -15622,5 +15622,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2006747088": {
+  "id": "2006747088",
+  "erfasst": "2026-12-02 00:22",
+  "geprueft": "2026-12-02 00:22",
+  "title": "E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-2006747088/",
+  "price": 1200.0,
+  "entfernung_km": 168.3,
+  "ort": "Villach",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": 2021,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Haibike",
+   "modell": "AllMtn 6 (vermutet, nicht sicher)",
+   "modelljahr": 2021,
+   "motor_hersteller": "Yamaha",
+   "bosch_linie": null,
+   "akku_wh": 600,
+   "uvp_eur": 5699,
+   "laufleistung_km": 13100,
+   "schaeden": "Keine eindeutigen Schäden auf den Fotos erkennbar; Gebrauchsspuren möglich",
+   "sicherheit": "niedrig",
+   "quelle": "Spezifikation",
+   "notiz": "Modell und Motor sind anhand der Farbvariante vermutet, nicht auf den Fotos verifiziert; Preis und Kilometerstand vor Kauf prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
