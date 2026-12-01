@@ -13829,5 +13829,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1179165470": {
+  "id": "1179165470",
+  "erfasst": "2026-12-01 07:37",
+  "geprueft": "2026-12-01 07:37",
+  "title": "Kalkhoff Tasman Tour Pedelec E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kalkhoff-tasman-tour-pedelec-e-bike-1179165470/",
+  "price": 375.0,
+  "entfernung_km": 142.8,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Kalkhoff",
+   "modell": "Tasman Tour (Variante unklar, Verkäufer nennt 7-Gang Nexus)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine klar erkennbaren Schäden, nur normale Gebrauchsspuren",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Motor vermutlich Impulse-Mittelmotor (250 W), Modell- und Akkuvariante sowie Kilometerstand sind ohne Typenschild oder Display-Foto nicht verifizierbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
