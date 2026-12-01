@@ -13465,5 +13465,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2085068155": {
+  "id": "2085068155",
+  "erfasst": "2026-12-01 05:50",
+  "geprueft": "2026-12-01 05:50",
+  "title": "Faltbares E-Bike Didi City",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/faltbares-e-bike-didi-city-2085068155/",
+  "price": 449.0,
+  "entfernung_km": 149.9,
+  "ort": "Sankt Josef (Weststeiermark)",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Didi Thurau Edition",
+   "modell": "Didi City Automatik (Mini E-Faltrad, DTE-DICsc-3608-LI)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 281,
+   "uvp_eur": 1099,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Didi City mit Heckmotor (Kettenantrieb) laut Herstellerangabe 250 W statt der im Inserat genannten 350 W, Modelljahr und Kilometerstand sind nicht ersichtlich."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
