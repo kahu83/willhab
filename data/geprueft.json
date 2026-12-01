@@ -15167,5 +15167,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1542841516": {
+  "id": "1542841516",
+  "erfasst": "2026-12-01 18:54",
+  "geprueft": "2026-12-01 18:54",
+  "title": "E-Bike Fatbike TP26 - 48V - 26 Zoll - Top Zustan",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-fatbike-tp26-48v-26-zoll-top-zustan-1542841516/",
+  "price": 850.0,
+  "entfernung_km": 147.9,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": true,
+  "jahr": 2026,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
