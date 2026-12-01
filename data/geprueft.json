@@ -13905,5 +13905,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1130504373": {
+  "id": "1130504373",
+  "erfasst": "2026-12-01 07:55",
+  "geprueft": "2026-12-01 07:55",
+  "title": "Altes Elektro Rad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/altes-elektro-rad-1130504373/",
+  "price": 70.0,
+  "entfernung_km": 99.1,
+  "ort": "Krems an der Donau",
+  "zustand": "Defekt",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "EMYLITE",
+   "modell": "unbekannt",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Hinterreifen platt, Lenkergriff mit Klebeband fixiert, abgenutzter Bremshebel, loser Reflektor, Antrieb laut Verkäufer defekt, Akku stark gealtert (10-15 km Reichweite)",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Vermutlich Nabenmotor-E-Bike eines unbekannten Herstellers, etwa 20 Jahre alt, mit defektem Antrieb und schwachem Akku; nur für Bastler geeignet."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
