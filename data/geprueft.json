@@ -15192,5 +15192,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1556032524": {
+  "id": "1556032524",
+  "erfasst": "2026-12-01 19:03",
+  "geprueft": "2026-12-01 19:03",
+  "title": "Mountainbike HT XT/ SLX Ausstattung",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mountainbike-ht-xt-slx-ausstattung-1556032524/",
+  "price": 350.0,
+  "entfernung_km": 108.6,
+  "ort": "Salzburg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (Aluminium-Hardtail MTB, 26 Zoll, Shimano XT/SLX, RockShox-Gabel)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Vorderreifen laut Verkäufer verschlissen; Lockout-Zug der Gabel entfernt (Funktion inaktiv); übliche Gebrauchsspuren",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Kein E-Bike, sondern ein Muskelkraft-Hardtail ohne Motor und Akku; Rahmenmarke und Modell sind auf den Fotos nicht lesbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
