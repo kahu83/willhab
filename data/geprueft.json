@@ -15306,5 +15306,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "903649621": {
+  "id": "903649621",
+  "erfasst": "2026-12-01 20:52",
+  "geprueft": "2026-12-01 20:52",
+  "title": "KTM ebike elopeak macina bosch R28 RH51cm",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-ebike-elopeak-macina-bosch-r28-rh51cm-903649621/",
+  "price": 600.0,
+  "entfernung_km": 13.3,
+  "ort": "Adlwang",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Macina Trekking (Variante unbekannt; Titel nennt zusätzlich „elopeak“, unklar)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line Plus",
+   "akku_wh": 400,
+   "uvp_eur": null,
+   "laufleistung_km": 4600,
+   "schaeden": "Keine klar erkennbaren Schäden auf den Fotos; Rahmenunterseite und Antriebsbereich nicht vollständig sichtbar",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Marke KTM und Bosch-Mittelmotor sind wahrscheinlich, die genaue Variante, das Modelljahr und der Kilometerstand sind nicht belegt; Titel „elopeak“ passt nicht zur Marke."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
