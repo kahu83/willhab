@@ -14762,5 +14762,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2134779260": {
+  "id": "2134779260",
+  "erfasst": "2026-12-01 15:30",
+  "geprueft": "2026-12-01 15:30",
+  "title": "Elektrofahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektrofahrrad-2134779260/",
+  "price": 150.0,
+  "entfernung_km": 146.2,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (Tiefeinstieg-Citybike, Modell nicht erkennbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Akku laut Verkäufer defekt; Lackkratzer und Gebrauchsspuren, Verschmutzung an Lenker und Griffen",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Marke, Motor und Modell sind auf den Fotos nicht erkennbar, der Akku ist defekt und das Rad ist ungeprüft, daher ist die Sicherheit niedrig."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
