@@ -14699,5 +14699,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1128286035": {
+  "id": "1128286035",
+  "erfasst": "2026-12-01 15:11",
+  "geprueft": "2026-12-01 15:11",
+  "title": "SuperSoco CU ECO",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/supersoco-cu-eco-1128286035/",
+  "price": 550.0,
+  "entfernung_km": 80.7,
+  "ort": "Tiefgraben",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "SuperSoco",
+   "modell": "CU Eco",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 960,
+   "uvp_eur": 1999,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren Schäden, Boden verschmutzt",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Laut Fotos und Spezifikation ein 600W-Radnabenmotor-E-Roller mit 48V/20Ah-Akku, kein E-Bike; UVP 1.999 € ist ein Händler-Listenpreis."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
