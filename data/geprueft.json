@@ -13753,5 +13753,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "930618861": {
+  "id": "930618861",
+  "erfasst": "2026-12-01 07:18",
+  "geprueft": "2026-12-01 07:18",
+  "title": "Fix preis ! 1500W Leistung 25-55kmh ! Duotts S26 Dual Motor 2x 750W/130NM 2x2 Antrieb AWD. E-Fatbike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fix-preis-1500w-leistung-25-55kmh-duotts-s26-dual-motor-2x-750w-130nm-2x2-antrieb-awd-e-fatbike-930618861/",
+  "price": 1100.0,
+  "entfernung_km": 26.9,
+  "ort": "Wels",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2025,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Duotts",
+   "modell": "DUOTTS S26 Dual Motor (International, 2×750W, AWD)",
+   "modelljahr": 2025,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 960,
+   "uvp_eur": 1949,
+   "laufleistung_km": 630,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Duotts S26 mit zwei 750W-Nabenmotoren und 48V 20Ah Samsung-Akku; Kaufdatum 6/2025 widerspricht der Angabe von zwei Jahren Besitz, Laufleistung im Text schwankt zwischen 500–600 km und 630 km, und es fehlt ein Display-Foto."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
