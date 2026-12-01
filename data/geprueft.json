@@ -15129,5 +15129,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1497473665": {
+  "id": "1497473665",
+  "erfasst": "2026-12-01 18:20",
+  "geprueft": "2026-12-01 18:20",
+  "title": "*Wie Neu* Xiaomi Mi E Bike Klapprad Klapp Fahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/-wie-neu-xiaomi-mi-e-bike-klapprad-klapp-fahrrad-1497473665/",
+  "price": 500.0,
+  "entfernung_km": 142.3,
+  "ort": "Eggendorf",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Xiaomi",
+   "modell": "QiCycle EF1 (Mi Smart Folding E-Bike)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 209,
+   "uvp_eur": 999,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Die Fotos zeigen ein schwarzes Xiaomi-Faltrad (QiCycle EF1) mit 250-W-Nabenmotor und 208,8-Wh-Akku; die Laufleistung ist nicht erkennbar, der Verkäufer nennt unter 10 km, und die UVP stammt aus einem Händler-Screenshot."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
