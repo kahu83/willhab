@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-11-30 18:09
+Stand: 2026-12-01 06:13
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Stand: 2026-11-30 18:09
 | [1884752704](fahrraeder/1884752704.md) | KTM Macina Pro Cross 625 | 900 € | 14000 km | verfuegbar | 22.11.2026 | 06.01.2027 | Fahrräder › E-Bikes |
 | [879678562](fahrraeder/879678562.md) | PV Speicher 4480 wh Balkon Kraftwerk 2 Speicher | 400 € | ? | geloescht | 14.10.2026 | 28.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [950132080](fahrraeder/950132080.md) | BLACK FRIDAY WEEKS - bis zu -40% Swingbell Pro20 - | 119 € | ? | verfuegbar | 10.11.2026 | – | Fitnessgeräte › Hantel / Gewichte |
-| [1851677936](fahrraeder/1851677936.md) | Kettlebell 12 kg gummiert | 30 € | ? | verfuegbar | 22.11.2026 | 06.01.2027 | Fitnessgeräte › Hantel / Gewichte |
+| [1851677936](fahrraeder/1851677936.md) | Kettlebell 12 kg gummiert | 30 € | ? | geloescht | 22.11.2026 | 06.01.2027 | Fitnessgeräte › Hantel / Gewichte |
 | [2018317430](fahrraeder/2018317430.md) | Kettlebell Kugelhantel verstellbar bis 5 kg NEU | 15 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Fitnessgeräte › Hantel / Gewichte |
 | [845413132](fahrraeder/845413132.md) | (verkauft) Kuggelhantel | 10 € | ? | verkauft | 22.11.2026 | 06.01.2027 | Fitnessgeräte › Hantel / Gewichte |
 | [1234820432](fahrraeder/1234820432.md) | Verstellbare Kettlebell | 45 € | ? | verfuegbar | 18.11.2026 | 02.01.2027 | Fitnessgeräte › Hantel / Gewichte |
@@ -21,7 +21,7 @@ Stand: 2026-11-30 18:09
 | [790634680](fahrraeder/790634680.md) | Bosch PowerTube 625 E-Bike-Akku | 250 € | ? | verfuegbar | 17.11.2026 | 01.01.2027 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
 | [2070478762](fahrraeder/2070478762.md) | (verkauft) Victron Energy MultiPlus-II 48/5000/70 | 549 € | ? | verkauft | 17.10.2026 | 01.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1065755357](fahrraeder/1065755357.md) | Solarkabel H1Z2Z2-K 4mm für Photovoltaik Anlagen n | 1 € | ? | verfuegbar | 12.11.2026 | 27.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
-| [1956516279](fahrraeder/1956516279.md) | Neue Lifepo4 16,3kWh 52V LiFePO4 - Batterie - inkl | 1.550 € | ? | verfuegbar | 01.10.2026 | 30.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
+| [1956516279](fahrraeder/1956516279.md) | Neue Lifepo4 16,3kWh 52V LiFePO4 - Batterie - inkl | 1.550 € | ? | geloescht | 01.10.2026 | 30.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1942696663](fahrraeder/1942696663.md) | Victron SmartSolar MPPT 250/100-Tr VE. Can - NEU / | 450 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1212347001](fahrraeder/1212347001.md) | Adapterwinkel M10 | 2 € | ? | verfuegbar | 15.11.2026 | 30.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1083134844](fahrraeder/1083134844.md) | Wechselrichter und 70 Stk PV-Module | 1.400 € | ? | geloescht | 13.10.2026 | 27.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
@@ -30,7 +30,7 @@ Stand: 2026-11-30 18:09
 | [1109403283](fahrraeder/1109403283.md) | Photovoltaik Module | 5 € | ? | verfuegbar | 28.10.2026 | 12.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1405300460](fahrraeder/1405300460.md) | PV Anlage | 100 € | ? | geloescht | 31.10.2026 | 15.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1153408103](fahrraeder/1153408103.md) | Zendure 800 pro + hyper 2000 | 1.200 € | ? | verfuegbar | 16.11.2026 | 31.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
-| [1564217628](fahrraeder/1564217628.md) | Alu Leiter 2x 19 Sprossen | 350 € | ? | verfuegbar | 16.10.2026 | 30.11.2026 | Werkstatt / Ausstattung › Leitern |
+| [1564217628](fahrraeder/1564217628.md) | Alu Leiter 2x 19 Sprossen | 350 € | ? | geloescht | 16.10.2026 | 30.11.2026 | Werkstatt / Ausstattung › Leitern |
 | [1240313294](fahrraeder/1240313294.md) | Rankgitter / Gurkengitter verzinkt (140 x 75 cm) - | 17 € | ? | verfuegbar | 05.11.2026 | 20.12.2026 | Pflanzzubehör › Spaliere / Rankgitter |
 | [1067758416](fahrraeder/1067758416.md) | Husquarna Rasentrimmer Heckenschere Akku 115iL + 1 | 150 € | ? | verfuegbar | 09.11.2026 | 24.12.2026 | Gartengeräte › Heckenscheren |
 | [1038578560](fahrraeder/1038578560.md) | Gartenhäcksler | 30 € | ? | verfuegbar | 10.11.2026 | 25.12.2026 | Gartengeräte › Häcksler |
@@ -84,7 +84,7 @@ Stand: 2026-11-30 18:09
 | [1371378135](fahrraeder/1371378135.md) |  | ? | ? | geloescht | – | – |  |
 | [1726155840](fahrraeder/1726155840.md) | Rock Shox ZEB Mud Guard | 10 € | ? | verfuegbar | 18.10.2026 | 02.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1988075212](fahrraeder/1988075212.md) | Trek Rail 7 E-Bike Enduro / Freeride 29" L - Top Z | 2.000 € | ? | verfuegbar | 17.10.2026 | 01.12.2026 | Fahrräder › E-Bikes |
-| [793646708](fahrraeder/793646708.md) | SCOTT Axis eRIDE 20 - E-Bike | Baujahr 2020 | 625W | 950 € | 11476 km | verfuegbar | 16.10.2026 | 30.11.2026 | Fahrräder › E-Bikes |
+| [793646708](fahrraeder/793646708.md) | SCOTT Axis eRIDE 20 - E-Bike | Baujahr 2020 | 625W | 950 € | 11476 km | geloescht | 16.10.2026 | 30.11.2026 | Fahrräder › E-Bikes |
 | [1481121810](fahrraeder/1481121810.md) | FORMULA CURA 4 Scheibenbremsen Paar | 179 € | ? | geloescht | 11.10.2026 | 25.11.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
 | [1302204579](fahrraeder/1302204579.md) | (verkauft) Mountainbike Fully Ktm | 1.950 € | 2000 km | verkauft | 06.10.2026 | 20.11.2026 | Fahrräder › Mountainbikes |
 | [1893915289](fahrraeder/1893915289.md) | (verkauft) KTM E-Bike Macina Sport | 950 € | ? | verkauft | 11.10.2026 | 25.11.2026 | Fahrräder › E-Bikes |
@@ -113,3 +113,4 @@ Stand: 2026-11-30 18:09
 | [1012290827](fahrraeder/1012290827.md) | Segelyacht V-Cat38 | 16.900 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Segelboote / Segelyachten › Segelyachten |
 | [188691416](fahrraeder/188691416.md) | Passgenauer Laderaumboden für Kleintransporter ab  | 70 € | ? | verfuegbar | 11.01.2017 | – | Transport / Trägersysteme › Kofferraumzubehör |
 | [1661872190](fahrraeder/1661872190.md) | Schindelhauer "Hannah" E-Bike (Größe S) - Bosch Mo | 750 € | 173 km | verfuegbar | 30.11.2026 | 14.01.2027 | Fahrräder › E-Bikes |
+| [1460483372](fahrraeder/1460483372.md) | Verkaufe neuwertiges KTM E-Bike größe 46 | 695 € | ? | verfuegbar | 30.11.2026 | 14.01.2027 | Fahrräder › E-Bikes |
