@@ -13791,5 +13791,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1705910713": {
+  "id": "1705910713",
+  "erfasst": "2026-12-01 07:27",
+  "geprueft": "2026-12-01 07:27",
+  "title": "E - Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1705910713/",
+  "price": 1150.0,
+  "entfernung_km": 89.5,
+  "ort": "Haus",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Yamaha",
+  "defekt": false,
+  "jahr": 2019,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Haibike",
+   "modell": "SDURO HardSeven 5.0 (Größe L, 29 Zoll laut Verkäufer)",
+   "modelljahr": 2019,
+   "motor_hersteller": "Yamaha",
+   "bosch_linie": null,
+   "akku_wh": 500,
+   "uvp_eur": 2699,
+   "laufleistung_km": 4090,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Yamaha PW-SE Motor und 500-Wh-Akku laut Spezifikation; Modelljahr 2019 nur anhand der Farben geschätzt, und der Verkäufer nennt 29 Zoll, die Spezifikation 27,5 Zoll."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
