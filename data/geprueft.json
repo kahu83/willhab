@@ -15572,5 +15572,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1236842284": {
+  "id": "1236842284",
+  "erfasst": "2026-12-01 22:51",
+  "geprueft": "2026-12-01 22:51",
+  "title": "Giant Prime+ Hybrid E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/giant-prime-hybrid-e-bike-1236842284/",
+  "price": 850.0,
+  "entfernung_km": 138.8,
+  "ort": "Leobersdorf",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
