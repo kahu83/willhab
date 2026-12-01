@@ -14537,5 +14537,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1650039639": {
+  "id": "1650039639",
+  "erfasst": "2026-12-01 14:25",
+  "geprueft": "2026-12-01 14:25",
+  "title": "LOFTY Coach 16 Elektroroller - 78Ah Lithium-Akku + viel Zubehör",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/lofty-coach-16-elektroroller-78ah-lithium-akku-viel-zubehoer-1650039639/",
+  "price": 1000.0,
+  "entfernung_km": 146.1,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "LOFTY",
+   "modell": "Coach 16 (48V/78Ah Lithium-Ionen-Akku, rot)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 3744,
+   "uvp_eur": 1950,
+   "laufleistung_km": null,
+   "schaeden": "Akkukabel beschädigt (laut Verkäufer, Reparatur ca. 20 €); kleine beschädigte Stelle an der Kunststoffverkleidung (laut Verkäufer)",
+   "sicherheit": "niedrig",
+   "quelle": "Spezifikation",
+   "notiz": "Motorleistung widersprüchlich (300 bis 600 W je nach Händler); UVP 1950 € gilt für die 73-Ah-Variante inkl. Akku, die 78-Ah-Variante ist nicht gelistet; Akkukabel vor dem Laden reparieren lassen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
