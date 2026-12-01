@@ -14335,5 +14335,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1286396217": {
+  "id": "1286396217",
+  "erfasst": "2026-12-01 12:36",
+  "geprueft": "2026-12-01 12:36",
+  "title": "Centurion Fahrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/centurion-fahrad-1286396217/",
+  "price": 400.0,
+  "entfernung_km": 73.7,
+  "ort": "Mank",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Centurion (laut Titel, auf Fotos nicht eindeutig lesbar)",
+   "modell": "unbekannt",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Keine klar erkennbaren Schäden; Verschmutzung sichtbar",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Auf den Fotos ist kein Motor oder Akku zu sehen, es handelt sich vermutlich um ein normales Mountainbike und nicht um ein E-Bike wie im Inserat behauptet."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
