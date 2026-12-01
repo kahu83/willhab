@@ -14977,5 +14977,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1565201449": {
+  "id": "1565201449",
+  "erfasst": "2026-12-01 16:53",
+  "geprueft": "2026-12-01 16:53",
+  "title": "E-Citybike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-citybike-1565201449/",
+  "price": 400.0,
+  "entfernung_km": 158.1,
+  "ort": "Hengsberg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (E-Citybike, Tiefeinstieg, 7-Gang-Nabe)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 360,
+   "uvp_eur": null,
+   "laufleistung_km": 845,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Marke und Modell sind auf den Fotos nicht erkennbar, Motor und Kilometerstand konnten nicht bestätigt werden; Akku 36 V/10 Ah laut Text, Display ist kein Bosch."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
