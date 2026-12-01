@@ -14737,5 +14737,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1152222101": {
+  "id": "1152222101",
+  "erfasst": "2026-12-01 15:20",
+  "geprueft": "2026-12-01 15:20",
+  "title": "Orbea Vibe H30 EQ E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/orbea-vibe-h30-eq-e-bike-1152222101/",
+  "price": 950.0,
+  "entfernung_km": 15.7,
+  "ort": "St. Valentin",
+  "zustand": "Defekt",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
