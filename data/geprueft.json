@@ -14285,5 +14285,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "901193392": {
+  "id": "901193392",
+  "erfasst": "2026-12-01 10:41",
+  "geprueft": "2026-12-01 10:41",
+  "title": "Mando Footloose - seltener Design-Faltrad E-Bike, iF Design Award 2013, kaum benutzt",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mando-footloose-seltener-design-faltrad-e-bike-if-design-award-2013-kaum-benutzt-901193392/",
+  "price": 749.0,
+  "entfernung_km": 133.3,
+  "ort": "Gablitz",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": 2013,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
