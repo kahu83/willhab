@@ -14247,5 +14247,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1559276006": {
+  "id": "1559276006",
+  "erfasst": "2026-12-01 10:23",
+  "geprueft": "2026-12-01 10:23",
+  "title": "E-BIKE KALKHOFF AGATTU, 690 KM Gesamt-Laufleistung, Größe S/45 CM, Shimano Motor, Akkukapazität 625 Ah, Shimano NEXUS Nabenschaltung-7 Gänge",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-kalkhoff-agattu-690-km-gesamt-laufleistung-groesse-s-45-cm-shimano-motor-akkukapazitaet-625-ah-shimano-nexus-nabenschaltung-7-gaenge-1559276006/",
+  "price": 749.0,
+  "entfernung_km": 96.1,
+  "ort": "Vitis",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Shimano",
+  "defekt": false,
+  "jahr": 2020,
+  "jahr_quelle": "Text (Hinweis)",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Kalkhoff",
+   "modell": "Agattu 1 (Shimano-Variante, Variante/Ausstattung unbestätigt)",
+   "modelljahr": null,
+   "motor_hersteller": "Shimano",
+   "bosch_linie": null,
+   "akku_wh": 621,
+   "uvp_eur": null,
+   "laufleistung_km": 690,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Shimano-Motor und 625 Ah (vermutlich Wh, Shimano-Standard 621 Wh) laut Verkäufer, Motortyp auf Fotos nicht eindeutig belegt; Laufleistung 690 km durch Display-Foto bestätigt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
