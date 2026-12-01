@@ -15268,5 +15268,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "803486170": {
+  "id": "803486170",
+  "erfasst": "2026-12-01 20:16",
+  "geprueft": "2026-12-01 20:16",
+  "title": "MTB Fully für Bastler! Defekt!",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mtb-fully-fuer-bastler-defekt-803486170/",
+  "price": 400.0,
+  "entfernung_km": 159.7,
+  "ort": "Wolfau",
+  "zustand": "Defekt",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (29\"-Fully, Shimano 27-Gang laut Text)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": 1000,
+   "schaeden": "Keine eindeutigen Schäden auf Fotos erkennbar; Defekt laut Text: Anzeige und Unterstützung fallen aus",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Modell und Motor sind aus Fotos nicht eindeutig bestimmbar; Laufleistung ist laut Text nur ungefähr (etwa 1000 km)."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
