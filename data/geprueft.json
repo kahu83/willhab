@@ -14800,5 +14800,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1814710558": {
+  "id": "1814710558",
+  "erfasst": "2026-12-01 15:39",
+  "geprueft": "2026-12-01 15:39",
+  "title": "Rockrider E-Expl 140",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/rockrider-e-expl-140-1814710558/",
+  "price": 1050.0,
+  "entfernung_km": 142.1,
+  "ort": "Theresienfeld",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2025,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Rockrider (Decathlon)",
+   "modell": "Rockrider E-EXPL 140 (29\" Hardtail, Alurahmen, Vision M120)",
+   "modelljahr": 2025,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 499,
+   "uvp_eur": 1499,
+   "laufleistung_km": 75,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Vision-M120-Mittelmotor (Decathlon, kein Bosch), 499-Wh-Akku; Laufleistung 75 km nur laut Text, Modelljahr in Quellen 2025 oder 2026 uneinheitlich."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
