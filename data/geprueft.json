@@ -15534,5 +15534,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "990494142": {
+  "id": "990494142",
+  "erfasst": "2026-12-01 22:33",
+  "geprueft": "2026-12-01 22:33",
+  "title": "Verkaufe Mein Kukrin dgt",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-mein-kukrin-dgt-990494142/",
+  "price": 320.0,
+  "entfernung_km": 137.9,
+  "ort": "Graz",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Kukirin",
+   "modell": "G2 DGT (Verifizierung nötig, evtl. G2 Pro DGT)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 748,
+   "uvp_eur": 999,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell nicht eindeutig auf den Fotos lesbar; die Angaben stammen aus der G2-DGT-Spezifikation (500 W, 48 V/15,6 Ah) und die UVP ist eine Referenz aus dem Hersteller-Shop."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
