@@ -17829,5 +17829,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1862742532": {
+  "id": "1862742532",
+  "erfasst": "2026-12-02 17:21",
+  "geprueft": "2026-12-02 17:21",
+  "title": "Ebike für foodora / wolt",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ebike-fuer-foodora-wolt-1862742532/",
+  "price": 750.0,
+  "entfernung_km": 142.9,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (E-Mountainbike, schwarz/rot)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutigen Schäden erkennbar, Boden verschmutzt",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Marke, Modell, Motor und Kilometerstand sind weder auf den Fotos noch im Text erkennbar; vor dem Kauf Rahmennummer, Akkuangaben und Display-Kilometerstand beim Verkäufer erfragen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
