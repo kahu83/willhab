@@ -18043,5 +18043,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1935423470": {
+  "id": "1935423470",
+  "erfasst": "2026-12-02 18:57",
+  "geprueft": "2026-12-02 18:57",
+  "title": "Ebike Hallvard E-bike 28 Zoll Damenfahrrad mit Kindersitz",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ebike-hallvard-e-bike-28-zoll-damenfahrrad-mit-kindersitz-1935423470/",
+  "price": 370.0,
+  "entfernung_km": 148.9,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
