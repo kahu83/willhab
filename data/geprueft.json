@@ -18393,5 +18393,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1218155432": {
+  "id": "1218155432",
+  "erfasst": "2026-12-03 00:09",
+  "geprueft": "2026-12-03 00:09",
+  "title": "Elektro Fahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektro-fahrrad-1218155432/",
+  "price": 250.0,
+  "entfernung_km": 22.9,
+  "ort": "Linz",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "BH",
+   "modell": "Evo Volt Lite (vermutlich, Variante unsicher)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 316,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Gebrauchsspuren und Verschmutzung an Rahmen und Reifen, keine größeren Schäden sichtbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell anhand Rahmenform und ECO-Logo vermutet; Antrieb ist ein 250-W-gedrosselter BH-Heckmotor, Kilometerstand fehlt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
