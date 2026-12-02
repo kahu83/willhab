@@ -16380,5 +16380,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1334648030": {
+  "id": "1334648030",
+  "erfasst": "2026-12-02 08:31",
+  "geprueft": "2026-12-02 08:31",
+  "title": "Raymon Hardray, E Bike, 3100km, Yamahamotor,500WAkku",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/raymon-hardray-e-bike-3100km-yamahamotor-500wakku-1334648030/",
+  "price": 1100.0,
+  "entfernung_km": 163.2,
+  "ort": "Klagenfurt am Wörthersee",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
