@@ -17450,5 +17450,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1934178369": {
+  "id": "1934178369",
+  "erfasst": "2026-12-02 14:08",
+  "geprueft": "2026-12-02 14:08",
+  "title": "E-Bike Kalkhoff",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-kalkhoff-1934178369/",
+  "price": 650.0,
+  "entfernung_km": 26.9,
+  "ort": "Wels",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr 2015 vor 2019",
+  "defekt": false,
+  "jahr": 2015,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
