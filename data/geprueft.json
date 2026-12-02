@@ -17867,5 +17867,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "833055058": {
+  "id": "833055058",
+  "erfasst": "2026-12-02 17:30",
+  "geprueft": "2026-12-02 17:30",
+  "title": "DIAMANT Retro E-Bike | Bosch 400 Wh | unter 2.000 km | sehr gepflegt",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/diamant-retro-e-bike-bosch-400-wh-unter-2-000-km-sehr-gepflegt-833055058/",
+  "price": 940.0,
+  "entfernung_km": 141.8,
+  "ort": "Maishofen",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr 2017 vor 2019",
+  "defekt": false,
+  "jahr": 2017,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
