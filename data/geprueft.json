@@ -16708,5 +16708,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1871309194": {
+  "id": "1871309194",
+  "erfasst": "2026-12-02 09:45",
+  "geprueft": "2026-12-02 09:45",
+  "title": "Flyer Uproc 4 (Panasonic Motor mit 2 Gang Getriebe) oder Gravel Ktm Macina Lfc (e-Gravel Bike schwarz matt) mit Bosch CX",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/flyer-uproc-4-panasonic-motor-mit-2-gang-getriebe-oder-gravel-ktm-macina-lfc-e-gravel-bike-schwarz-matt-mit-bosch-cx-1871309194/",
+  "price": 800.0,
+  "entfernung_km": 43.8,
+  "ort": "St. Georgen am Ybbsfelde",
+  "zustand": "Defekt",
+  "online_seit": "2026-10-24",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Flyer",
+   "modell": "Uproc4 (Variante unklar, Fox-Ausstattung auf Fotos)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 432,
+   "uvp_eur": 4399,
+   "laufleistung_km": null,
+   "schaeden": "Motor laut Händler defekt, Display/Akku/EDC-Steuergerät fehlen, Rad teilweise zerlegt, Gabel-Aufkleber beschädigt",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Inserat enthält zusätzlich ein KTM Macina Flite LFC (Bosch CX, 2.222 €); Fotos zeigen Fox-Fahrwerk, das nicht zur Uproc4-4.10-Spezifikation passt, daher Variante und Modelljahr unsicher."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
