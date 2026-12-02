@@ -15761,5 +15761,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1994226346": {
+  "id": "1994226346",
+  "erfasst": "2026-12-02 06:30",
+  "geprueft": "2026-12-02 06:30",
+  "title": "Crussis Cross Low 17 Zoll",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/crussis-cross-low-17-zoll-1994226346/",
+  "price": 920.0,
+  "entfernung_km": 52.0,
+  "ort": "Regau",
+  "zustand": "Neu",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Bafang",
+  "defekt": false,
+  "jahr": 2023,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Crussis",
+   "modell": "e-Cross low 1.8 (17)",
+   "modelljahr": 2023,
+   "motor_hersteller": "Bafang",
+   "bosch_linie": null,
+   "akku_wh": 468,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Verschmutzung und Gebrauchsspuren, keine klaren Schäden erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Variante anhand Rahmen und Akkubauweise vermutet; Verkäuferangabe 'neu unbenützt' widerspricht den Fotos, der UVP von 1699 € ist nicht verifiziert."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
