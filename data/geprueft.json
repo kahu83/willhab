@@ -18293,5 +18293,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1762786883": {
+  "id": "1762786883",
+  "erfasst": "2026-12-02 22:17",
+  "geprueft": "2026-12-02 22:17",
+  "title": "Fahrrad E-Bike Elektrofahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fahrrad-e-bike-elektrofahrrad-1762786883/",
+  "price": 800.0,
+  "entfernung_km": 163.2,
+  "ort": "Klagenfurt am Wörthersee",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
