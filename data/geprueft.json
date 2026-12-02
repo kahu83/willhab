@@ -15660,5 +15660,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2056854468": {
+  "id": "2056854468",
+  "erfasst": "2026-12-02 04:54",
+  "geprueft": "2026-12-02 04:54",
+  "title": "E-BIKE 28 ZOLL E-CITY Mountainbike 7 GANG",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-28-zoll-e-city-mountainbike-7-gang-2056854468/",
+  "price": 320.0,
+  "entfernung_km": 22.3,
+  "ort": "Marchtrenk",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (Inserat: E-City 28 Zoll, 7-Gang)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Gebrauchsspuren am linken Griff und an den Lenkerenden sichtbar; keine größeren Rahmenschäden erkennbar",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Weder Marke noch Motor oder Akku sind auf den Fotos erkennbar, und der Titel (E-City/Mountainbike) widerspricht dem gezeigten Cityrad, daher sind Angaben nur mit Typenschild und Akkuprüfung möglich."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
