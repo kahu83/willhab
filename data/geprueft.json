@@ -17475,5 +17475,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1096700600": {
+  "id": "1096700600",
+  "erfasst": "2026-12-02 14:27",
+  "geprueft": "2026-12-02 14:27",
+  "title": "Bogist m1 lite",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bogist-m1-lite-1096700600/",
+  "price": 150.0,
+  "entfernung_km": 157.6,
+  "ort": "Gerasdorf bei Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Bogist",
+   "modell": "M1 Lite",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 285,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutigen Schäden erkennbar, leichte Gebrauchsspuren am Fußbrett",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Die Akkuangabe 285 Wh stammt vom baugleich wirkenden Megawheels M1 Lite und ist für das Bogist-Modell nicht bestätigt; der Motor ist ein 250-W-Nabenmotor (Nennleistung) ohne erkennbaren Herstellerhinweis."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
