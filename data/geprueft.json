@@ -16102,5 +16102,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1154539890": {
+  "id": "1154539890",
+  "erfasst": "2026-12-02 07:35",
+  "geprueft": "2026-12-02 07:35",
+  "title": "MS Energy E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ms-energy-e-bike-1154539890/",
+  "price": 650.0,
+  "entfernung_km": 121.8,
+  "ort": "Schottwien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "MS Energy",
+   "modell": "MS Energy eBike i10 (faltbar, 20\"), Ausstattung laut Verkäufer: Schwarz/Grau",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 281,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine klar erkennbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell wahrscheinlich i10, Motorposition widersprüchlich (Heck- vs. Mittelmotor laut Quellen), Kilometerstand und UVP nicht ermittelbar; Festpreis 650 € vor Kauf prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
