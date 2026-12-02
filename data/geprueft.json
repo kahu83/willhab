@@ -17412,5 +17412,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2037262460": {
+  "id": "2037262460",
+  "erfasst": "2026-12-02 13:59",
+  "geprueft": "2026-12-02 13:59",
+  "title": "E Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-2037262460/",
+  "price": 0.0,
+  "entfernung_km": 47.9,
+  "ort": "Atzbach",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Preis über 1200 €",
+  "defekt": true,
+  "jahr": 2017,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Scott",
+   "modell": "E-Silence (Variante unklar, vermutlich Evo oder 20)",
+   "modelljahr": 2017,
+   "motor_hersteller": "Brose",
+   "bosch_linie": null,
+   "akku_wh": 508,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Display defekt (laut Verkäufer), sonst keine klar erkennbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Brose-Antrieb und 508-Wh-Unterrohrakku sprechen für E-Silence 2017, Variante und Kilometerstand sind aber nicht sicher bestimmbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
