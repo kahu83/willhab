@@ -17298,5 +17298,43 @@
   "zustand_notizen": [],
   "rabatt_pct": -14,
   "thumb": true
+ },
+ "852775200": {
+  "id": "852775200",
+  "erfasst": "2026-12-02 13:22",
+  "geprueft": "2026-12-02 13:22",
+  "title": "KTM E-Bike Pedelec bionix erace",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-pedelec-bionix-erace-852775200/",
+  "price": 650.0,
+  "entfernung_km": 142.7,
+  "ort": "Mödling",
+  "zustand": "Defekt",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": true,
+  "jahr": 2013,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "KTM",
+   "modell": "eRace 26 (KTM Edition 2013, BionX Hinterradnabenmotor 250W)",
+   "modelljahr": 2013,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 423,
+   "uvp_eur": 2699,
+   "laufleistung_km": null,
+   "schaeden": "Akku laut Verkäufer defekt; auf den Fotos keine sichtbaren Schäden erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Das Rad ist laut Verkäufer wegen des defekten Akkus oder Antriebs nicht fahrbereit, Modelljahr und Akkugröße stammen aus der Spezifikation und sind nicht am Rad verifiziert."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
