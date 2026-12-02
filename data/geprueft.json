@@ -17199,5 +17199,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "816073685": {
+  "id": "816073685",
+  "erfasst": "2026-12-02 12:55",
+  "geprueft": "2026-12-02 12:55",
+  "title": "Fahrrad , E-Bike Scirocco",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fahrrad-e-bike-scirocco-816073685/",
+  "price": 150.0,
+  "entfernung_km": 120.0,
+  "ort": "Sankt Johann im Pongau",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Scirocco",
+   "modell": "unbekannt (Tiefeinsteiger, Modellbezeichnung nicht erkennbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Akku defekt laut Verkäufer (Ursache unbekannt); leichte Gebrauchsspuren, Schmutz",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Scirocco-Tiefeinsteiger ohne erkennbares Modell, Motor nicht fotografiert und Akku laut Verkäufer defekt, daher Identifikation und Antriebsangaben unsicher."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
