@@ -17098,5 +17098,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1048798516": {
+  "id": "1048798516",
+  "erfasst": "2026-12-02 11:27",
+  "geprueft": "2026-12-02 11:27",
+  "title": "Rixe Bordeaux 26 B8 E-Bike, 2017, guter Zustand VB",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/rixe-bordeaux-26-b8-e-bike-2017-guter-zustand-vb-1048798516/",
+  "price": 699.0,
+  "entfernung_km": 142.2,
+  "ort": "Wiener Neustadt",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr 2017 vor 2019",
+  "defekt": false,
+  "jahr": 2017,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
