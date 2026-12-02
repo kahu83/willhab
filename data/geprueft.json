@@ -15862,5 +15862,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1746199840": {
+  "id": "1746199840",
+  "erfasst": "2026-12-02 06:49",
+  "geprueft": "2026-12-02 06:49",
+  "title": "Windgoo B 3 E-Scooter E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/windgoo-b-3-e-scooter-e-bike-1746199840/",
+  "price": 300.0,
+  "entfernung_km": 104.2,
+  "ort": "Hallein",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Windgoo",
+   "modell": "B3 (Sitzversion, Elektro-Scooter/Faltrad, 12 Zoll)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 216,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Auf den Fotos keine sichtbaren Schäden",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Windgoo B3 mit 350 W laut den meisten Händlerangaben (eine Quelle nennt 250 W), 36 V / 6,0 Ah Akku laut Verkäufer neu; Laufleistung und Modelljahr fehlen, Privatverkauf ohne Garantie, Preis 300 € bzw. 500 € für beide."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
