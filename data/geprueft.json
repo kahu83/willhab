@@ -18118,5 +18118,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1703328174": {
+  "id": "1703328174",
+  "erfasst": "2026-12-02 19:52",
+  "geprueft": "2026-12-02 19:52",
+  "title": "E-Bike Stratos 20 Zoll Faltbar Ebike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-stratos-20-zoll-faltbar-ebike-1703328174/",
+  "price": 320.0,
+  "entfernung_km": 148.9,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
