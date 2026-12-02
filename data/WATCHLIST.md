@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-01 18:45
+Stand: 2026-12-02 06:12
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -83,7 +83,7 @@ Stand: 2026-12-01 18:45
 | [1509175543](fahrraeder/1509175543.md) |  | ? | ? | geloescht | – | – |  |
 | [1371378135](fahrraeder/1371378135.md) |  | ? | ? | geloescht | – | – |  |
 | [1726155840](fahrraeder/1726155840.md) | Rock Shox ZEB Mud Guard | 10 € | ? | verfuegbar | 18.10.2026 | 02.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
-| [1988075212](fahrraeder/1988075212.md) | Trek Rail 7 E-Bike Enduro / Freeride 29" L - Top Z | 2.000 € | ? | verfuegbar | 17.10.2026 | 01.12.2026 | Fahrräder › E-Bikes |
+| [1988075212](fahrraeder/1988075212.md) | Trek Rail 7 E-Bike Enduro / Freeride 29" L - Top Z | 2.000 € | ? | geloescht | 17.10.2026 | 01.12.2026 | Fahrräder › E-Bikes |
 | [793646708](fahrraeder/793646708.md) | SCOTT Axis eRIDE 20 - E-Bike | Baujahr 2020 | 625W | 950 € | 11476 km | geloescht | 16.10.2026 | 30.11.2026 | Fahrräder › E-Bikes |
 | [1481121810](fahrraeder/1481121810.md) | FORMULA CURA 4 Scheibenbremsen Paar | 179 € | ? | geloescht | 11.10.2026 | 25.11.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
 | [1302204579](fahrraeder/1302204579.md) | (verkauft) Mountainbike Fully Ktm | 1.950 € | 2000 km | verkauft | 06.10.2026 | 20.11.2026 | Fahrräder › Mountainbikes |
@@ -99,7 +99,7 @@ Stand: 2026-12-01 18:45
 | [785575936](fahrraeder/785575936.md) | Kassette Shimano DEORE XT CS-M8000 11S (11:46T) | 40 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Kettenblätter / Ketten / Schaltungen |
 | [2049609737](fahrraeder/2049609737.md) | Dt Swiss Nabe 15x110 | 35 € | ? | geloescht | 11.10.2026 | 25.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
 | [1015599562](fahrraeder/1015599562.md) | e*thirteen (by The Hive) MTB Hinterradnabe - Boost | 40 € | ? | geloescht | 13.10.2026 | 27.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
-| [1123260343](fahrraeder/1123260343.md) | Evoc Protektor vest | 45 € | ? | verfuegbar | 19.10.2026 | 03.12.2026 | Fahrradbekleidung › Fahrrad Protektoren |
+| [1123260343](fahrraeder/1123260343.md) | Evoc Protektor vest | 43 € | ? | verfuegbar | 19.10.2026 | 03.12.2026 | Fahrradbekleidung › Fahrrad Protektoren |
 | [881889432](fahrraeder/881889432.md) |  | ? | ? | geloescht | – | – |  |
 | [1360694329](fahrraeder/1360694329.md) | (reserviert) Protektorenhose Wedze Größe L | 10 € | ? | reserviert | 14.11.2026 | 29.12.2026 | Fahrradbekleidung › Fahrrad Protektoren |
 | [1306119517](fahrraeder/1306119517.md) | SPARK Spoon 350 / 318 MTB Vorbau auch f. E-MTB | E | 40 € | ? | verfuegbar | 12.04.2026 | – | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
