@@ -18431,5 +18431,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1388932360": {
+  "id": "1388932360",
+  "erfasst": "2026-12-03 00:18",
+  "geprueft": "2026-12-03 00:18",
+  "title": "FISCHER E-Bike ETH 1920 (557 Wh) inkl. zusätzlichem Satz City-Reifen",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-e-bike-eth-1920-557-wh-inkl-zusaetzlichem-satz-city-reifen-1388932360/",
+  "price": 1000.0,
+  "entfernung_km": 157.5,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2021,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "FISCHER",
+   "modell": "ETH 1920 E-Trekkingbike (557 Wh, RH 50 cm)",
+   "modelljahr": 2021,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 557,
+   "uvp_eur": 2099,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Mittelmotor Fischer Silent Drive (50 Nm) laut Spezifikation, Modelljahr 2021 bestätigt, Laufleistung nicht angegeben, UVP-Quellen widersprechen sich (1.799 € vs. 2.099 €)."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
