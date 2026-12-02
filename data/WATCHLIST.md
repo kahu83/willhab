@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-02 12:09
+Stand: 2026-12-02 18:12
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -75,7 +75,7 @@ Stand: 2026-12-02 12:09
 | [993291035](fahrraeder/993291035.md) | KTM Macina Kapoho 7973 - 750 Wh | Jahresservice ne | 1.890 € | 5100 km | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrräder › E-Bikes |
 | [1594663858](fahrraeder/1594663858.md) | E Bike Batterie, Akku, Bosch Power Tube 625 | 210 € | ? | geloescht | 15.10.2026 | 29.11.2026 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
 | [1512313825](fahrraeder/1512313825.md) | Continental Mtb Reifen Xynotal | 25 € | ? | geloescht | 12.10.2026 | 26.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
-| [1993844725](fahrraeder/1993844725.md) | Neu Husqvarna BLi10 Akku, 2100 mAh, 36 V, wiederau | 60 € | ? | verfuegbar | 18.10.2026 | 02.12.2026 | Rasen- / Wiesenmäher › Rasenmähroboter |
+| [1993844725](fahrraeder/1993844725.md) | (verkauft) Neu Husqvarna BLi10 Akku, 2100 mAh, 36  | 60 € | ? | verkauft | 18.10.2026 | 02.12.2026 | Rasen- / Wiesenmäher › Rasenmähroboter |
 | [1026015672](fahrraeder/1026015672.md) | Specialized Laufradsatz 29 Boost | 140 € | ? | geloescht | 12.10.2026 | 26.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
 | [1595605679](fahrraeder/1595605679.md) | Schwimmender Delfin aus Aruba wasserfest Outdoor D | 40 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Gartenmöbel / Griller / Dekoration › Gartendekoration |
 | [1735054921](fahrraeder/1735054921.md) | Electrolux Klimaanlage Wärmepumpe Innen-und Außeng | 380 € | ? | verfuegbar | 04.11.2026 | 19.12.2026 | Klimageräte / Ventilatoren › Klimageräte |

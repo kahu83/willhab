@@ -17930,5 +17930,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1916097415": {
+  "id": "1916097415",
+  "erfasst": "2026-12-02 18:06",
+  "geprueft": "2026-12-02 18:06",
+  "title": "Flyer Uproc 4 Fully, Gr S",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/flyer-uproc-4-fully-gr-s-1916097415/",
+  "price": 1100.0,
+  "entfernung_km": 35.9,
+  "ort": "Weyer",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Panasonic",
+  "defekt": false,
+  "jahr": 2020,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Flyer",
+   "modell": "Uproc 4 (Variante 6.50 oder 8.70 unklar, Rahmen S)",
+   "modelljahr": 2020,
+   "motor_hersteller": "Panasonic",
+   "bosch_linie": null,
+   "akku_wh": 630,
+   "uvp_eur": 4399,
+   "laufleistung_km": null,
+   "schaeden": "keine klar erkennbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell und Akku passen zu Flyer Uproc 4 MY2020 mit Panasonic GX Ultimate, die UVP hängt jedoch von der nicht eindeutig erkennbaren Variante ab (ab 4.399 €)."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
