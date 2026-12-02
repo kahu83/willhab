@@ -18318,5 +18318,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "914998263": {
+  "id": "914998263",
+  "erfasst": "2026-12-02 22:47",
+  "geprueft": "2026-12-02 22:47",
+  "title": "Styriette e-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/styriette-e-bike-914998263/",
+  "price": 999.0,
+  "entfernung_km": 157.5,
+  "ort": "Stotzing",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
