@@ -18018,5 +18018,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "810958774": {
+  "id": "810958774",
+  "erfasst": "2026-12-02 18:48",
+  "geprueft": "2026-12-02 18:48",
+  "title": "Klappbare E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/klappbare-e-bike-810958774/",
+  "price": 299.0,
+  "entfernung_km": 139.9,
+  "ort": "Baden",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
