@@ -16746,5 +16746,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1984135948": {
+  "id": "1984135948",
+  "erfasst": "2026-12-02 10:13",
+  "geprueft": "2026-12-02 10:13",
+  "title": "ADORE E-Citybike 20\" Alu Kompaktfahrrad Heckmotor 45NM / 10,4Ah Schwarz / Neuwertig",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/adore-e-citybike-20-alu-kompaktfahrrad-heckmotor-45nm-10-4ah-schwarz-neuwertig-1984135948/",
+  "price": 750.0,
+  "entfernung_km": 94.0,
+  "ort": "St. Pölten",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
