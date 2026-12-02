@@ -17804,5 +17804,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "928003976": {
+  "id": "928003976",
+  "erfasst": "2026-12-02 16:17",
+  "geprueft": "2026-12-02 16:17",
+  "title": "Ebike Raymon HardRay E 2.0, Gr. M",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ebike-raymon-hardray-e-2-0-gr-m-928003976/",
+  "price": 750.0,
+  "entfernung_km": 34.1,
+  "ort": "Klam",
+  "zustand": "Neu",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
