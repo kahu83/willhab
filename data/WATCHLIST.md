@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-02 06:12
+Stand: 2026-12-02 09:27
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -38,11 +38,11 @@ Stand: 2026-12-02 06:12
 | [1220867798](fahrraeder/1220867798.md) | (reserviert) Warmwasser Wärmepumpe Dimplex BWP300L | 49 € | ? | geloescht | 09.11.2026 | 24.12.2026 | Heizung / Öfen / Klima › Boiler |
 | [1141209021](fahrraeder/1141209021.md) | Edelstahlwindkessel 160l | 300 € | ? | geloescht | 24.10.2026 | 08.12.2026 | Heizung / Öfen / Klima › Boiler |
 | [903720229](fahrraeder/903720229.md) | Warmwasserwärmepumpe | 200 € | ? | verfuegbar | 31.10.2026 | 15.12.2026 | Heizung / Öfen / Klima › Heizgeräte / -kessel |
-| [2005448648](fahrraeder/2005448648.md) | Verkaufe beide meiner TRP Scheibenbremsen | 100 € | ? | verfuegbar | 17.10.2026 | 01.12.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
+| [2005448648](fahrraeder/2005448648.md) | Verkaufe beide meiner TRP Scheibenbremsen | 100 € | ? | geloescht | 17.10.2026 | 01.12.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
 | [2043930230](fahrraeder/2043930230.md) | Bosch Performance Cx Race Smart System | 430 € | ? | verfuegbar | 25.10.2026 | 09.12.2026 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
 | [1362936925](fahrraeder/1362936925.md) |  | ? | ? | geloescht | – | – |  |
 | [1989310455](fahrraeder/1989310455.md) | Delonghi Pinguino Klimagerät - mobile Klimaanlage | 160 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
-| [1704689076](fahrraeder/1704689076.md) | Mobiles Klimagerät | 50 € | ? | verfuegbar | 27.10.2026 | 11.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
+| [1704689076](fahrraeder/1704689076.md) | Mobiles Klimagerät | 50 € | ? | geloescht | 27.10.2026 | 11.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [1709407410](fahrraeder/1709407410.md) | Mobiles Klimagerät SHE-KL18071F | 39 € | ? | verfuegbar | 20.10.2026 | 04.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [1056701095](fahrraeder/1056701095.md) | Alu L-Profil 40x40x4mm, 2090mm lang, mit Langlöche | 3 € | ? | verfuegbar | 31.10.2026 | 15.12.2026 | Eisenwaren › Beschläge / Scharniere |
 | [1478073983](fahrraeder/1478073983.md) | Photovoltaik Module | 10 € | ? | geloescht | 11.10.2026 | 25.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
@@ -53,7 +53,7 @@ Stand: 2026-12-02 06:12
 | [1707675383](fahrraeder/1707675383.md) | Marzocchi Z2 | 100 € | ? | verfuegbar | 06.11.2026 | 21.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [2144651048](fahrraeder/2144651048.md) | RockShox 35 RL Federgabel - 29 Zoll / 150 mm | 90 € | ? | verfuegbar | 24.10.2026 | 08.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1438058829](fahrraeder/1438058829.md) | Knieschoner Fox Launch Pro D30 + Handschuhe | 55 € | ? | geloescht | 14.10.2026 | 28.11.2026 | Fahrradbekleidung › Fahrrad Protektoren |
-| [1527084079](fahrraeder/1527084079.md) | Race Face Protektorenshirt Flank Core D30 in M | 35 € | ? | verfuegbar | 17.10.2026 | 01.12.2026 | Fahrradbekleidung › Fahrrad Protektoren |
+| [1527084079](fahrraeder/1527084079.md) | Race Face Protektorenshirt Flank Core D30 in M | 35 € | ? | geloescht | 17.10.2026 | 01.12.2026 | Fahrradbekleidung › Fahrrad Protektoren |
 | [948228340](fahrraeder/948228340.md) |  | ? | ? | geloescht | – | – |  |
 | [1672617097](fahrraeder/1672617097.md) | (verkauft) Wärmepume für Brauchwasser | 150 € | ? | verkauft | 12.10.2026 | 26.11.2026 | Heizung / Öfen / Klima › Heizkörper / Radiatoren |
 | [1522610712](fahrraeder/1522610712.md) |  | ? | ? | geloescht | – | – |  |
