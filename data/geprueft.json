@@ -16481,5 +16481,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2130857769": {
+  "id": "2130857769",
+  "erfasst": "2026-12-02 08:50",
+  "geprueft": "2026-12-02 08:50",
+  "title": "E-Bike mit Heckmotor",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-mit-heckmotor-2130857769/",
+  "price": 490.0,
+  "entfernung_km": 160.0,
+  "ort": "Moosburg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
