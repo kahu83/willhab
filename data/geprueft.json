@@ -17892,5 +17892,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1169665737": {
+  "id": "1169665737",
+  "erfasst": "2026-12-02 17:39",
+  "geprueft": "2026-12-02 17:39",
+  "title": "E-Bike / Klapprad mini Rad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-klapprad-mini-rad-1169665737/",
+  "price": 399.0,
+  "entfernung_km": 138.4,
+  "ort": "Graz",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Finbike",
+   "modell": "U3 Klapp-Elektrofahrrad Pendler E-Bike (16 Zoll)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 281,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Laut Verkäufer: Frontlicht defekt, rechtes Pedal abgebrochen; auf den Fotos nicht sichtbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Finbike U3 mit 250W-Nabenmotor (laut Hersteller) und 36V 7.8Ah-Akku (280.8 Wh); Akkugröße je nach Quelle uneinheitlich, Laufleistung und Baujahr nicht angegeben."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
