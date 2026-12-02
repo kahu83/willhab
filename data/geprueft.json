@@ -15723,5 +15723,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1144492420": {
+  "id": "1144492420",
+  "erfasst": "2026-12-02 05:30",
+  "geprueft": "2026-12-02 05:30",
+  "title": "Ktm bionix e-race",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-bionix-e-race-1144492420/",
+  "price": 259.0,
+  "entfernung_km": 155.7,
+  "ort": "Mattersburg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": true,
+  "jahr": 2013,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "KTM",
+   "modell": "e-Race (Bionix e-race)",
+   "modelljahr": 2013,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 423,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Keine eindeutigen Schäden auf Fotos sichtbar; Akku/Ladegerät laut Verkäufer vermutlich defekt (ungeprüft)",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "BionX-Nabenmotor (250 W) und 48V-Akku laut KTM-Spezifikation 2013; UVP nur in GBP (2.299,99) gefunden, Modelljahr nicht im Inserat genannt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
