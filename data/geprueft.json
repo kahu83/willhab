@@ -16847,5 +16847,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1549842373": {
+  "id": "1549842373",
+  "erfasst": "2026-12-02 10:40",
+  "geprueft": "2026-12-02 10:40",
+  "title": "E. City Bike 28 Zoll Tiefeinsteiger",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-city-bike-28-zoll-tiefeinsteiger-1549842373/",
+  "price": 590.0,
+  "entfernung_km": 144.9,
+  "ort": "Wiener Neudorf",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt (Rahmenschriftzug \"E-City\")",
+   "modell": "E-City Tiefeinsteiger 28 Zoll (Variante unbekannt)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutigen Schäden erkennbar, leichte Straßenverschmutzung",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Marke und Modell nicht eindeutig identifizierbar; Motor, Akkukapazität und Kilometerstand fehlen, daher Kaufempfehlung nur nach Probefahrt und Prüfung der Unterlagen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
