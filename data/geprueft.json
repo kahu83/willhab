@@ -17060,5 +17060,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "898155574": {
+  "id": "898155574",
+  "erfasst": "2026-12-02 11:18",
+  "geprueft": "2026-12-02 11:18",
+  "title": "Cube e bike citybike trekkingbike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-citybike-trekkingbike-898155574/",
+  "price": 750.0,
+  "entfernung_km": 1.2,
+  "ort": "Wolfern",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Cube",
+   "modell": "Touring Hybrid EXC (Rahmenschriftzug; Dokument nennt Reaction Hybrid Race 500 black'n blue, widersprüchlich)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line",
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Rahmenschriftzug 'TOURING EXC' und Trekkingform passen nicht zum auf dem Zettel genannten Reaction Hybrid Race 500; Modell, Jahr und Akku vor dem Kauf mit Verkäufer und Seriennummer klären."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
