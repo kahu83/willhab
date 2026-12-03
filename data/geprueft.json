@@ -19723,5 +19723,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2020733744": {
+  "id": "2020733744",
+  "erfasst": "2026-12-03 12:00",
+  "geprueft": "2026-12-03 12:00",
+  "title": "Klapprad elektrisch",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/klapprad-elektrisch-2020733744/",
+  "price": 290.0,
+  "entfernung_km": 122.7,
+  "ort": "Fladnitz an der Teichalm",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Atala",
+   "modell": "unbekannt (vermutlich Atala E-Folding/Eco Folding, 20 Zoll Klapprad)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "leichte Gebrauchsspuren am Lack, keine gravierenden Schäden erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Modell und Baujahr nicht sicher bestimmbar; Motor vermutlich 250 W Nabenmotor, Akku-Position und Kapazität nicht verifiziert, Kilometerstand fehlt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
