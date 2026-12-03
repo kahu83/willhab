@@ -20381,5 +20381,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2036035271": {
+  "id": "2036035271",
+  "erfasst": "2026-12-03 16:33",
+  "geprueft": "2026-12-03 16:33",
+  "title": "Rover Fold E-Bike Faltrad Neu originalverpackt",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/rover-fold-e-bike-faltrad-neu-originalverpackt-2036035271/",
+  "price": 499.0,
+  "entfernung_km": 35.0,
+  "ort": "Bad Wimsbach-Neydharting",
+  "zustand": "Neu",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
