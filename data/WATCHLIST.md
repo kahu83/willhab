@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-02 18:12
+Stand: 2026-12-03 06:09
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -63,7 +63,7 @@ Stand: 2026-12-02 18:12
 | [1682701657](fahrraeder/1682701657.md) | Fox 36 Rhythm 160mm 29 Zoll | 89 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1553002343](fahrraeder/1553002343.md) | (verkauft) Cane Creek Helm Mk2 Air 29" Boost 160mm | 222 € | ? | geloescht | 25.10.2026 | 09.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1544143603](fahrraeder/1544143603.md) | Race Face Getta Grip Fahrrad Griffe | 10 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
-| [1272049794](fahrraeder/1272049794.md) | Griffe RACEFACE Getta Grip 33 schwarz/ kashmoney 1 | 18 € | ? | verfuegbar | 18.10.2026 | 02.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
+| [1272049794](fahrraeder/1272049794.md) | Griffe RACEFACE Getta Grip 33 schwarz/ kashmoney 1 | 18 € | ? | geloescht | 18.10.2026 | 02.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1971233514](fahrraeder/1971233514.md) | Fahrrad Lenkergriff | 10 € | ? | verfuegbar | 28.10.2026 | 12.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1232918401](fahrraeder/1232918401.md) | Diamant E-Bike mit Bosch-Akku - für Bastler / Repa | 269 € | ? | geloescht | 01.11.2026 | 16.12.2026 | Fahrräder › E-Bikes |
 | [1135300963](fahrraeder/1135300963.md) | Specialized Turbo Kenevo | 1.800 € | ? | verfuegbar | 28.10.2026 | 12.12.2026 | Fahrräder › E-Bikes |
@@ -71,7 +71,7 @@ Stand: 2026-12-02 18:12
 | [1185205700](fahrraeder/1185205700.md) | Kinder E-Bike Apache | 950 € | 1817 km | verfuegbar | 30.10.2026 | 14.12.2026 | Fahrräder › E-Bikes |
 | [1347028291](fahrraeder/1347028291.md) | 12 Fach Kassette NEU für XD Freilauf | 55 € | ? | verfuegbar | 30.10.2026 | 14.12.2026 | Fahrrad Ersatzteile / Zubehör › Kettenblätter / Ketten / Schaltungen |
 | [1143798288](fahrraeder/1143798288.md) | (verkauft) Akku 750 Power Tube von Bosch | 240 € | ? | verkauft | 13.10.2026 | 27.11.2026 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
-| [1884412009](fahrraeder/1884412009.md) | Specialized Woman's Turbo Levo Short Travel FSR CE | 1.100 € | ? | verfuegbar | 25.10.2026 | 09.12.2026 | Fahrräder › E-Bikes |
+| [1884412009](fahrraeder/1884412009.md) | (verkauft) Specialized Woman's Turbo Levo Short Tr | 1.100 € | ? | verkauft | 25.10.2026 | 09.12.2026 | Fahrräder › E-Bikes |
 | [993291035](fahrraeder/993291035.md) | KTM Macina Kapoho 7973 - 750 Wh | Jahresservice ne | 1.890 € | 5100 km | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrräder › E-Bikes |
 | [1594663858](fahrraeder/1594663858.md) | E Bike Batterie, Akku, Bosch Power Tube 625 | 210 € | ? | geloescht | 15.10.2026 | 29.11.2026 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
 | [1512313825](fahrraeder/1512313825.md) | Continental Mtb Reifen Xynotal | 25 € | ? | geloescht | 12.10.2026 | 26.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
@@ -79,10 +79,10 @@ Stand: 2026-12-02 18:12
 | [1026015672](fahrraeder/1026015672.md) | Specialized Laufradsatz 29 Boost | 140 € | ? | geloescht | 12.10.2026 | 26.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
 | [1595605679](fahrraeder/1595605679.md) | Schwimmender Delfin aus Aruba wasserfest Outdoor D | 40 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Gartenmöbel / Griller / Dekoration › Gartendekoration |
 | [1735054921](fahrraeder/1735054921.md) | Electrolux Klimaanlage Wärmepumpe Innen-und Außeng | 380 € | ? | verfuegbar | 04.11.2026 | 19.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
-| [1724294682](fahrraeder/1724294682.md) | Klimagerät | 90 € | ? | verfuegbar | 18.10.2026 | 02.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
+| [1724294682](fahrraeder/1724294682.md) | Klimagerät | 90 € | ? | geloescht | 18.10.2026 | 02.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [1509175543](fahrraeder/1509175543.md) |  | ? | ? | geloescht | – | – |  |
 | [1371378135](fahrraeder/1371378135.md) |  | ? | ? | geloescht | – | – |  |
-| [1726155840](fahrraeder/1726155840.md) | Rock Shox ZEB Mud Guard | 10 € | ? | verfuegbar | 18.10.2026 | 02.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
+| [1726155840](fahrraeder/1726155840.md) | Rock Shox ZEB Mud Guard | 10 € | ? | geloescht | 18.10.2026 | 02.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1988075212](fahrraeder/1988075212.md) | Trek Rail 7 E-Bike Enduro / Freeride 29" L - Top Z | 2.000 € | ? | geloescht | 17.10.2026 | 01.12.2026 | Fahrräder › E-Bikes |
 | [793646708](fahrraeder/793646708.md) | SCOTT Axis eRIDE 20 - E-Bike | Baujahr 2020 | 625W | 950 € | 11476 km | geloescht | 16.10.2026 | 30.11.2026 | Fahrräder › E-Bikes |
 | [1481121810](fahrraeder/1481121810.md) | FORMULA CURA 4 Scheibenbremsen Paar | 179 € | ? | geloescht | 11.10.2026 | 25.11.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
@@ -99,9 +99,9 @@ Stand: 2026-12-02 18:12
 | [785575936](fahrraeder/785575936.md) | Kassette Shimano DEORE XT CS-M8000 11S (11:46T) | 40 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Kettenblätter / Ketten / Schaltungen |
 | [2049609737](fahrraeder/2049609737.md) | Dt Swiss Nabe 15x110 | 35 € | ? | geloescht | 11.10.2026 | 25.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
 | [1015599562](fahrraeder/1015599562.md) | e*thirteen (by The Hive) MTB Hinterradnabe - Boost | 40 € | ? | geloescht | 13.10.2026 | 27.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
-| [1123260343](fahrraeder/1123260343.md) | Evoc Protektor vest | 43 € | ? | verfuegbar | 19.10.2026 | 03.12.2026 | Fahrradbekleidung › Fahrrad Protektoren |
+| [1123260343](fahrraeder/1123260343.md) | Evoc Protektor vest | 43 € | ? | geloescht | 19.10.2026 | 03.12.2026 | Fahrradbekleidung › Fahrrad Protektoren |
 | [881889432](fahrraeder/881889432.md) |  | ? | ? | geloescht | – | – |  |
-| [1360694329](fahrraeder/1360694329.md) | (reserviert) Protektorenhose Wedze Größe L | 10 € | ? | reserviert | 14.11.2026 | 29.12.2026 | Fahrradbekleidung › Fahrrad Protektoren |
+| [1360694329](fahrraeder/1360694329.md) | (reserviert) Protektorenhose Wedze Größe L | 10 € | ? | geloescht | 14.11.2026 | 29.12.2026 | Fahrradbekleidung › Fahrrad Protektoren |
 | [1306119517](fahrraeder/1306119517.md) | SPARK Spoon 350 / 318 MTB Vorbau auch f. E-MTB | E | 40 € | ? | verfuegbar | 12.04.2026 | – | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [767746825](fahrraeder/767746825.md) | pv schienen | 8 € | ? | verfuegbar | 31.01.2024 | – | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1668369621](fahrraeder/1668369621.md) | Kabeldurchführung für welleternit für Photovoltaik | 2 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Heizung / Öfen / Klima › Heizgeräte / -kessel |
