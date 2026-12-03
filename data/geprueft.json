@@ -20570,5 +20570,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1893096354": {
+  "id": "1893096354",
+  "erfasst": "2026-12-03 20:07",
+  "geprueft": "2026-12-03 20:07",
+  "title": "E-Bike 20 Zoll",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-20-zoll-1893096354/",
+  "price": 500.0,
+  "entfernung_km": 153.7,
+  "ort": "Wien",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "COLORWAY",
+   "modell": "BK6S 20\" Faltbar 250W (BK6S-BLACK)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 540,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Keine sichtbaren Schäden auf Fotos; laut Text Steuerung defekt, Fahrrad startet nicht, Vorbesitz hat Elektrik zerlegt",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Kaufbeleg nennt BK6S (764,99 € inkl. MwSt.), Handbuch zeigt BK6; Fremdeingriff in die Elektrik und Steuerungsdefekt machen die Fahrbereitschaft ungewiss."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
