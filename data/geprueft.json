@@ -19437,5 +19437,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "850804719": {
+  "id": "850804719",
+  "erfasst": "2026-12-03 10:46",
+  "geprueft": "2026-12-03 10:46",
+  "title": "Husqvarna E bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/husqvarna-e-bike-850804719/",
+  "price": 800.0,
+  "entfernung_km": 70.6,
+  "ort": "Bad Ischl",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Husqvarna",
+   "modell": "unbekannt (Husqvarna E-Mountainbike, Variante nicht erkennbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Husqvarna-E-MTB mit unbekanntem Modell und Motor, vermutlich Mittelmotor mit Bosch- oder Shimano-Antrieb; Display, Akku und Kilometerstand fehlen auf den Fotos, daher vor dem Kauf Modell, Motor und Kilometerstand beim Verkäufer erfragen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
