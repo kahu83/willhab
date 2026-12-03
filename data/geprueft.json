@@ -19186,5 +19186,43 @@
   "zustand_notizen": [],
   "rabatt_pct": -27,
   "thumb": true
+ },
+ "1213013189": {
+  "id": "1213013189",
+  "erfasst": "2026-12-03 09:41",
+  "geprueft": "2026-12-03 09:41",
+  "title": "E-bike Puch 7G",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-puch-7g-1213013189/",
+  "price": 499.0,
+  "entfernung_km": 165.4,
+  "ort": "Schiefling am Wörthersee",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Panasonic",
+  "defekt": false,
+  "jahr": 2013,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Puch",
+   "modell": "Kraftwerk 7G (Verkäufer: 7G)",
+   "modelljahr": 2013,
+   "motor_hersteller": "Panasonic",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": 1799,
+   "laufleistung_km": null,
+   "schaeden": "Keine sichtbaren Schäden auf den Fotos; Akku laut Verkäufer alterungsbedingt zu erneuern",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Motor vermutlich Panasonic 26V (Kraftwerk-7G-Akkus passen), Akkuzustand und Kapazität ungeprüft, Kilometerstand nicht ablesbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
