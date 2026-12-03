@@ -20166,5 +20166,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1047328592": {
+  "id": "1047328592",
+  "erfasst": "2026-12-03 14:52",
+  "geprueft": "2026-12-03 14:52",
+  "title": "Sachs Hercules Electra E-Bike ! 24V",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sachs-hercules-electra-e-bike-24v-1047328592/",
+  "price": 350.0,
+  "entfernung_km": 144.8,
+  "ort": "Friedberg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Sachs/Hercules",
+   "modell": "Hercules Electra (Leichtmofa, Variante unbekannt)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 168,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Seitlicher Speichenschutz gebrochen bzw. fehlend, Kettenschutz ausgebrochen, Akku nur eingeschränkt funktionsfähig",
+   "sicherheit": "niedrig",
+   "quelle": "Spezifikation",
+   "notiz": "Alte 24-V-NiCd-Elektrik eines Hercules-Leichtmofas aus den 1990er-Jahren; Akkupack und Kilometerstand fehlen, Bremsangaben widersprechen sich."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
