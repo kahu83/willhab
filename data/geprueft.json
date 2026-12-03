@@ -20456,5 +20456,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1521980521": {
+  "id": "1521980521",
+  "erfasst": "2026-12-03 17:45",
+  "geprueft": "2026-12-03 17:45",
+  "title": "Scheunenfund Elktrofahrrad Hercules",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/scheunenfund-elktrofahrrad-hercules-1521980521/",
+  "price": 150.0,
+  "entfernung_km": 79.4,
+  "ort": "Zwettl-Niederösterreich",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": 1995,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Hercules",
+   "modell": "Electra (Variante unbekannt, ggf. Classic)",
+   "modelljahr": 1995,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 168,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Sattel und Gepäckkorb verschmutzt bzw. oberflächlich rostig, Rahmen stumpf und verschmutzt, Akku und Ladegerät ungeprüft (ca. 30 Jahre alt)",
+   "sicherheit": "niedrig",
+   "quelle": "Spezifikation",
+   "notiz": "Modell passt zum Hercules Electra (Bauzeit ca. 1990–2001) mit NiCd-Akku 24 V/7 Ah; Bosch-Motor laut Forum nicht belegt, Baujahr 1995 nur Verkäuferangabe."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
