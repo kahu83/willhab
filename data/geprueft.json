@@ -18469,5 +18469,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1038234032": {
+  "id": "1038234032",
+  "erfasst": "2026-12-03 05:44",
+  "geprueft": "2026-12-03 05:44",
+  "title": "E-Bike Shimano",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-shimano-1038234032/",
+  "price": 870.0,
+  "entfernung_km": 16.3,
+  "ort": "Allhaming",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Hercules (vermutlich, Schriftzug nur teilweise lesbar)",
+   "modell": "unbekannt",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 410,
+   "uvp_eur": null,
+   "laufleistung_km": 780,
+   "schaeden": "keine groben Schäden sichtbar",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Modell, Motorhersteller und Kilometerstand sind nicht belegt; Verkäufer nennt Shimano, Motorgehäuse zeigt kein Shimano-Logo, Akku-Angabe 410 Ah ist vermutlich 410 Wh."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
