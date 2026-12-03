@@ -18988,5 +18988,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1068968124": {
+  "id": "1068968124",
+  "erfasst": "2026-12-03 09:04",
+  "geprueft": "2026-12-03 09:04",
+  "title": "E-Bike \"Kalkhoff Include I10\"",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-kalkhoff-include-i10-1068968124/",
+  "price": 990.0,
+  "entfernung_km": 142.2,
+  "ort": "Wiener Neustadt",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Kalkhoff",
+   "modell": "Include i10 (Wave-Rahmen, Impulse Evo, Shimano Deore 10-G)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 620,
+   "uvp_eur": null,
+   "laufleistung_km": 3787,
+   "schaeden": "Auf den Fotos keine klar erkennbaren Schäden; nur normale Gebrauchsspuren am Rahmen und Lenker.",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Motor laut Verkäufer und Spezifikation Impulse Evo (Derby Cycle, nicht Bosch); Akku laut Spezifikation ca. 603 Wh, Verkäufer nennt 620 Wh, Modelljahr und UVP nicht verifiziert."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
