@@ -19597,5 +19597,30 @@
   "zustand_notizen": [],
   "rabatt_pct": -111,
   "thumb": true
+ },
+ "997138690": {
+  "id": "997138690",
+  "erfasst": "2026-12-03 11:14",
+  "geprueft": "2026-12-03 11:14",
+  "title": "KTM eCross P ohne Akku",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-ecross-p-ohne-akku-997138690/",
+  "price": 310.0,
+  "entfernung_km": 57.2,
+  "ort": "Timelkam",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": 2014,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
