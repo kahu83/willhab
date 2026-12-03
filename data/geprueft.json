@@ -18684,5 +18684,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1464050810": {
+  "id": "1464050810",
+  "erfasst": "2026-12-03 07:49",
+  "geprueft": "2026-12-03 07:49",
+  "title": "Fahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fahrrad-1464050810/",
+  "price": 860.0,
+  "entfernung_km": 157.5,
+  "ort": "Wien",
+  "zustand": "Neu",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Kilimanjaro",
+   "modell": "Kilimanjaro Pro (Mountainbike, Variante nicht sicher bestimmt)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine deutlichen sichtbaren Schäden",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Kein E-Bike, sondern ein mechanisches Mountainbike ohne Motor; Modell und UVP nicht verifiziert, Preisangabe im Text widersprüchlich (990 € vs. 850 €, Inserat 860 €)."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
