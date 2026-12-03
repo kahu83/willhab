@@ -20343,5 +20343,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "880586466": {
+  "id": "880586466",
+  "erfasst": "2026-12-03 16:05",
+  "geprueft": "2026-12-03 16:05",
+  "title": "Elektrofahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektrofahrrad-880586466/",
+  "price": 500.0,
+  "entfernung_km": 160.6,
+  "ort": "Ulrichskirchen-Schleinbach",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Schachner",
+   "modell": "unbekannt (vermutlich Easy-Bike-26-ähnliches Tiefeinsteiger-Modell, nicht bestätigt)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine gravierenden sichtbaren Schäden; Gebrauchsspuren, Display nicht sichtbar",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Schachner-Rad mit vermutlichem Vorderradnabenmotor und Gepäckträgerakku, Modell, Gangzahl (18 laut Text) und Kilometerstand sind nicht verifizierbar, daher hohes Prüfrisiko."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
