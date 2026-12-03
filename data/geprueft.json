@@ -20683,5 +20683,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1373275822": {
+  "id": "1373275822",
+  "erfasst": "2026-12-03 21:20",
+  "geprueft": "2026-12-03 21:20",
+  "title": "Dynamics e bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/dynamics-e-bike-1373275822/",
+  "price": 640.0,
+  "entfernung_km": 106.6,
+  "ort": "Salzburg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
