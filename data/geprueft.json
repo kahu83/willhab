@@ -19323,5 +19323,43 @@
   "zustand_notizen": [],
   "rabatt_pct": -81,
   "thumb": true
+ },
+ "2132905578": {
+  "id": "2132905578",
+  "erfasst": "2026-12-03 10:09",
+  "geprueft": "2026-12-03 10:09",
+  "title": "Klapp E-Bike-Scooter bis 25km/ h",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/klapp-e-bike-scooter-bis-25km-h-2132905578/",
+  "price": 500.0,
+  "entfernung_km": 154.4,
+  "ort": "Wien",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (Klapp-E-Bike laut Titel, Rahmenschriftzug nicht lesbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Verschmutzung und leichte Gebrauchsspuren an Rahmen und Gepäckträger sichtbar",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Marke, Modell, Motor und Akkukapazität sind auf den Fotos nicht erkennbar, der Verkäufer nennt nur einen Kaufpreis von 999 € (2022) ohne verifizierte UVP, und ein Klappmechanismus ist nicht sichtbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
