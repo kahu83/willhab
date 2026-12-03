@@ -18507,5 +18507,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1807928143": {
+  "id": "1807928143",
+  "erfasst": "2026-12-03 05:54",
+  "geprueft": "2026-12-03 05:54",
+  "title": "Ktm Fahrräd",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-fahrraed-1807928143/",
+  "price": 350.0,
+  "entfernung_km": 117.1,
+  "ort": "Zwentendorf an der Donau",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "KTM",
+   "modell": "unbekannt (Trekking-Tiefeinsteiger, Modell aus Fotos nicht bestimmbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Akku defekt (laut Verkäufer); leichte Gebrauchsspuren, keine erkennbaren Rahmenschäden",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Modell, Motor und Akkukapazität sind aus den Fotos nicht eindeutig erkennbar; Angaben bitte vor dem Kauf über Typenschild und Motorlogo prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
