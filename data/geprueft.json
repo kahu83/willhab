@@ -20758,5 +20758,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1135935683": {
+  "id": "1135935683",
+  "erfasst": "2026-12-03 21:57",
+  "geprueft": "2026-12-03 21:57",
+  "title": "Specialzed Turbo Levo HT Woman 2018 Gr. M",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialzed-turbo-levo-ht-woman-2018-gr-m-1135935683/",
+  "price": 900.0,
+  "entfernung_km": 0.9,
+  "ort": "Wolfern",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr 2018 vor 2019",
+  "defekt": false,
+  "jahr": 2018,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
