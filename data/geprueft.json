@@ -20658,5 +20658,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1726750645": {
+  "id": "1726750645",
+  "erfasst": "2026-12-03 21:11",
+  "geprueft": "2026-12-03 21:11",
+  "title": "ÜE Mountainbike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uee-mountainbike-1726750645/",
+  "price": 250.0,
+  "entfernung_km": 87.8,
+  "ort": "Thalgau",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
