@@ -19799,5 +19799,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1706659450": {
+  "id": "1706659450",
+  "erfasst": "2026-12-03 12:52",
+  "geprueft": "2026-12-03 12:52",
+  "title": "E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1706659450/",
+  "price": 900.0,
+  "entfernung_km": 24.5,
+  "ort": "Grünburg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Panasonic",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Flyer",
+   "modell": "unbekannt (Flyer-Citybike mit Shimano Nexus 8, vermutlich Serie C8/T8)",
+   "modelljahr": null,
+   "motor_hersteller": "Panasonic",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Reifenflanke verschmutzt und leicht abgenutzt, sonst keine sichtbaren Schäden",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Marke Flyer und Panasonic-Display sind erkennbar, das genaue Modell und die Akkukapazität lassen sich aus den Fotos nicht bestimmen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
