@@ -19761,5 +19761,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1871718820": {
+  "id": "1871718820",
+  "erfasst": "2026-12-03 12:42",
+  "geprueft": "2026-12-03 12:42",
+  "title": "Md20 Elektrisch Fahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/md20-elektrisch-fahrrad-1871718820/",
+  "price": 1200.0,
+  "entfernung_km": 129.0,
+  "ort": "Wienerwald",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "Md20 (laut Verkäufer, nicht verifiziert)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Retro-Fatbike mit 20-Zoll-Fat-Reifen ohne lesbares Markenlogo; Modellname nur vom Verkäufer, Motor, Akku und Kilometerstand nicht erkennbar, daher Kauf nur nach Prüfung vor Ort."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
