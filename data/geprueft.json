@@ -18545,5 +18545,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1954145102": {
+  "id": "1954145102",
+  "erfasst": "2026-12-03 06:18",
+  "geprueft": "2026-12-03 06:18",
+  "title": "Damen E-Bike mit Korb",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/damen-e-bike-mit-korb-1954145102/",
+  "price": 880.0,
+  "entfernung_km": 155.0,
+  "ort": "Schwechat",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (Damen-Tiefeinsteiger mit Korb und Kindersitz)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": 1795,
+   "schaeden": "Vorderreifen stark verschmutzt/abgenutzt, Speichen verschmutzt und angerostet, Rahmenzierstreifen verblasst, Gebrauchsspuren",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Marke, Modell und Motor sind auf den Fotos nicht erkennbar; die Laufleistung von 1795 km ist nur durch den Verkäufertext belegt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
