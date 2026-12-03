@@ -19837,5 +19837,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1390235628": {
+  "id": "1390235628",
+  "erfasst": "2026-12-03 13:10",
+  "geprueft": "2026-12-03 13:10",
+  "title": "Cube Kathmandu Hybrid",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-kathmandu-hybrid-1390235628/",
+  "price": 1200.0,
+  "entfernung_km": 148.9,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Cube",
+   "modell": "Kathmandu Hybrid (Variante unbekannt)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Modellvariante, Baujahr, Akkugröße und Kilometerstand fehlen; Bosch-Motor nur wahrscheinlich, Preis liegt weit unter dem Neupreis."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
