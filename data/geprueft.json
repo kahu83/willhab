@@ -20494,5 +20494,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1427187878": {
+  "id": "1427187878",
+  "erfasst": "2026-12-03 18:18",
+  "geprueft": "2026-12-03 18:18",
+  "title": "Sharp E-Bike Milano NEU",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sharp-e-bike-milano-neu-1427187878/",
+  "price": 725.0,
+  "entfernung_km": 70.4,
+  "ort": "Hohenzell",
+  "zustand": "Neu",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Bafang",
+  "defekt": false,
+  "jahr": 2025,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Sharp",
+   "modell": "City Electric Bike BK-DM03-EB (Verkäufer: Milano)",
+   "modelljahr": 2025,
+   "motor_hersteller": "Bafang",
+   "bosch_linie": null,
+   "akku_wh": 280,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Inserat nennt Milano, Fotos und Typenschild zeigen DM03 mit Bafang-Heckmotor, 280 Wh Akku; UVP für das DM03 nicht gefunden."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
