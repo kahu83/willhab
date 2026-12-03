@@ -20052,5 +20052,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1522226179": {
+  "id": "1522226179",
+  "erfasst": "2026-12-03 14:15",
+  "geprueft": "2026-12-03 14:15",
+  "title": "KTM. Macina E bike , neuer Bosch Motor und Gel Sattel",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-e-bike-neuer-bosch-motor-und-gel-sattel-1522226179/",
+  "price": 600.0,
+  "entfernung_km": 154.3,
+  "ort": "Millstatt",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Macina (Variante unbekannt)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Bosch-Display und KTM-Markenzeichen erkennbar, Modellvariante, Akku und Laufleistung sind nicht erkennbar; die Angabe 'neuer Bosch Motor' ist unbelegt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
