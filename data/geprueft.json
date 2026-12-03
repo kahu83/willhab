@@ -20608,5 +20608,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1795132457": {
+  "id": "1795132457",
+  "erfasst": "2026-12-03 20:17",
+  "geprueft": "2026-12-03 20:17",
+  "title": "E-Bike, Winora F1, 36V, 250W, 28'",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-winora-f1-36v-250w-28-1795132457/",
+  "price": 474.0,
+  "entfernung_km": 145.6,
+  "ort": "Oberwaltersdorf",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
