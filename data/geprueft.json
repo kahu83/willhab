@@ -19938,5 +19938,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1431480713": {
+  "id": "1431480713",
+  "erfasst": "2026-12-03 13:47",
+  "geprueft": "2026-12-03 13:47",
+  "title": "Kross Soil Boost",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kross-soil-boost-1431480713/",
+  "price": 1199.0,
+  "entfernung_km": 100.3,
+  "ort": "Krems an der Donau",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Shimano",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Kross",
+   "modell": "Soil Boost 2.0 500 (Variante vermutlich, nicht eindeutig bestätigt)",
+   "modelljahr": null,
+   "motor_hersteller": "Shimano",
+   "bosch_linie": null,
+   "akku_wh": 504,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Die Fotos zeigen ein Kross Soil Boost mit XT-Schaltung und RockShox-Gabel, Motor (Shimano DU-E8000 laut Spezifikation) und Akku (504 Wh statt der vom Verkäufer genannten 500 Wh) sind plausibel, die genaue Variante, das Modelljahr und die Laufleistung bleiben ungeklärt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
