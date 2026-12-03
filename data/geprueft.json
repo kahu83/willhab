@@ -20532,5 +20532,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1433589371": {
+  "id": "1433589371",
+  "erfasst": "2026-12-03 19:40",
+  "geprueft": "2026-12-03 19:40",
+  "title": "Himo Z20 Plus E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/himo-z20-plus-e-bike-1433589371/",
+  "price": 560.0,
+  "entfernung_km": 157.5,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2023,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "HIMO",
+   "modell": "Z20 Plus (Faltrad, 6-Gang Shimano, Drehmomentsensor)",
+   "modelljahr": 2023,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 360,
+   "uvp_eur": 1219.99,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutigen Schäden erkennbar; leichte Gebrauchsspuren, Reifen wirkt gebraucht",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Fotos bestätigen Z20 PLUS-Rahmen; 250-W-Nabenmotor (Hersteller andere), Akku 36V/10Ah, Kilometerstand nicht sichtbar, UVP-Angaben schwanken zwischen 1.219,99 € und rund 1.300 €."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
