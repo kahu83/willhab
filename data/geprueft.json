@@ -20204,5 +20204,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1314639377": {
+  "id": "1314639377",
+  "erfasst": "2026-12-03 15:01",
+  "geprueft": "2026-12-03 15:01",
+  "title": "E Bike, 910 Wh Akku, Gasgriff, 1900 Watt, Bergmotor, Umbausatz",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-910-wh-akku-gasgriff-1900-watt-bergmotor-umbausatz-1314639377/",
+  "price": 650.0,
+  "entfernung_km": 76.7,
+  "ort": "Weitra",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-03",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Prodeco",
+   "modell": "Tech Phantom X2 (umgebaut, Originalmodell Faltrad)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 910,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Reifen stark abgefahren, Gebrauchsspuren am Rahmen; keine eindeutigen Defekte erkennbar",
+   "sicherheit": "niedrig",
+   "quelle": "Spezifikation",
+   "notiz": "Laut Verkäufer auf 1900 W und 910 Wh mit Gasgriff und ca. 45 km/h umgebaut, Motor und Akku nicht sichtbar, Originalspezifikation weicht stark ab."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
