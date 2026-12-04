@@ -22375,5 +22375,43 @@
   "zustand_notizen": [],
   "rabatt_pct": -7,
   "thumb": true
+ },
+ "1382177178": {
+  "id": "1382177178",
+  "erfasst": "2026-12-04 15:19",
+  "geprueft": "2026-12-04 15:19",
+  "title": "Fischer E-Mountainbike E-MTB blau 400km",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-e-mountainbike-e-mtb-blau-400km-1382177178/",
+  "price": 700.0,
+  "entfernung_km": 106.6,
+  "ort": "Salzburg",
+  "zustand": "Neu",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Fischer",
+   "modell": "E-Mountainbike (Modell unbekannt)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Nur Verkäufertext ohne Fotos; Marke ungeprüft, Modell, Motor, Akku und Laufleistung unbekannt, Titelangabe 400km ist mehrdeutig."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": false
  }
 }
