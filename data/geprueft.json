@@ -21899,5 +21899,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1075696460": {
+  "id": "1075696460",
+  "erfasst": "2026-12-04 11:16",
+  "geprueft": "2026-12-04 11:16",
+  "title": "E Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1075696460/",
+  "price": 260.0,
+  "entfernung_km": 118.9,
+  "ort": "Puchberg am Schneeberg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Cube",
+   "modell": "Reaction Hybrid (Variante unbekannt)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Keine eindeutigen Schäden auf Fotos erkennbar; Verkäufer nennt Schönheitsfehler",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Vermutlich Cube Reaction Hybrid mit Bosch-Antrieb und Unterrohr-Akku, Modell, Variante und Baujahr sind auf den Fotos nicht sicher bestimmbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
