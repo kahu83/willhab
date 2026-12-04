@@ -22914,5 +22914,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1345514616": {
+  "id": "1345514616",
+  "erfasst": "2026-12-04 20:26",
+  "geprueft": "2026-12-04 20:26",
+  "title": "Elektro Fahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektro-fahrrad-1345514616/",
+  "price": 1000.0,
+  "entfernung_km": 157.5,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (Elektroroller im Retro-Stil, graublau, Keyless Go, Alarmanlage, Digitaltacho)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutig erkennbar; Zustand vor Ort prüfen",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Inserat nennt ein E-Bike, die Fotos zeigen einen Elektroroller; Modell, Laufleistung und Akku sind nicht erkennbar, und die Angaben zum Kaufdatum und zur Garantie widersprechen sich."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
