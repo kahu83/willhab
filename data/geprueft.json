@@ -21874,5 +21874,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1584876974": {
+  "id": "1584876974",
+  "erfasst": "2026-12-04 11:07",
+  "geprueft": "2026-12-04 11:07",
+  "title": "Fischer E Klapprad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-e-klapprad-1584876974/",
+  "price": 650.0,
+  "entfernung_km": 99.1,
+  "ort": "Pyhra",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": 2025,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
