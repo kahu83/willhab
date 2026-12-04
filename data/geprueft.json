@@ -21499,5 +21499,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1084975256": {
+  "id": "1084975256",
+  "erfasst": "2026-12-04 09:16",
+  "geprueft": "2026-12-04 09:16",
+  "title": "Kalkhoff Agattu E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kalkhoff-agattu-e-bike-1084975256/",
+  "price": 490.0,
+  "entfernung_km": 148.8,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Kalkhoff",
+   "modell": "Agattu (Variante unbekannt)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Die Variante fehlt, Motor und Akku sind auf den Fotos nicht eindeutig erkennbar, und es gibt keinen Kilometerstand; vor dem Kauf sollten Variante, Seriennummer und Displaystand beim Verkäufer erfragt werden."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
