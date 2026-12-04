@@ -22851,5 +22851,30 @@
   "zustand_notizen": [],
   "rabatt_pct": -4,
   "thumb": true
+ },
+ "1993294535": {
+  "id": "1993294535",
+  "erfasst": "2026-12-04 19:22",
+  "geprueft": "2026-12-04 19:22",
+  "title": "E-Bike Macina Sport CX5",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-macina-sport-cx5-1993294535/",
+  "price": 750.0,
+  "entfernung_km": 29.9,
+  "ort": "Baumgartenberg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr 2016 vor 2019",
+  "defekt": false,
+  "jahr": 2016,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
