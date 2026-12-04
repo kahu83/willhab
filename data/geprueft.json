@@ -22476,5 +22476,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1486683733": {
+  "id": "1486683733",
+  "erfasst": "2026-12-04 15:56",
+  "geprueft": "2026-12-04 15:56",
+  "title": "Klapprad E - Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/klapprad-e-bike-1486683733/",
+  "price": 999.0,
+  "entfernung_km": 47.4,
+  "ort": "Lasberg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Fafrees",
+   "modell": "F20 (Variante nicht eindeutig bestimmbar, vermutlich Familie F20)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Fafrees-Klapp-E-Bike mit Hinterradnabenmotor (Herstellerangaben je nach Variante 250 W bis 500 W); Variante, Akkukapazität und Kilometerstand sind auf den Fotos nicht eindeutig erkennbar und sollten vor dem Kauf beim Verkäufer erfragt werden."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
