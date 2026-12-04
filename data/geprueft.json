@@ -22990,5 +22990,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1744270022": {
+  "id": "1744270022",
+  "erfasst": "2026-12-04 22:34",
+  "geprueft": "2026-12-04 22:34",
+  "title": "KTM Bionx",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-bionx-1744270022/",
+  "price": 150.0,
+  "entfernung_km": 89.5,
+  "ort": "Rossatz-Arnsdorf",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "KTM",
+   "modell": "unbekannt (KTM-Trekkingrad, Variante nicht erkennbar)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Akku tiefentladen und defekt (laut Text); leichte Gebrauchsspuren am Rahmen, Antrieb verschmutzt",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "KTM-Rahmen mit Bionx-Hinterradnabenmotor und Bionx-Gepäckträgerakku; Modell, Akkukapazität und Kilometerstand sind nicht erkennbar, der Akku ist defekt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
