@@ -21737,5 +21737,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1533710356": {
+  "id": "1533710356",
+  "erfasst": "2026-12-04 10:30",
+  "geprueft": "2026-12-04 10:30",
+  "title": "TOP - KTM-E-Bike Macina Sport 28\", RH 51 cm, Trekking",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/top-ktm-e-bike-macina-sport-28-rh-51-cm-trekking-1533710356/",
+  "price": 999.0,
+  "entfernung_km": null,
+  "ort": "Laufen",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr 2018 vor 2019",
+  "defekt": false,
+  "jahr": 2018,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Macina Sport 10 CX5 (Herren, RH 51 cm)",
+   "modelljahr": 2018,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": 500,
+   "uvp_eur": 2999,
+   "laufleistung_km": 7600,
+   "schaeden": "Keine groben Schäden sichtbar; leichte Gebrauchsspuren am Tretlager- und Pedalbereich, Boden verschmutzt",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Modell und Motor passen zu den Fotos und der Spezifikation; Laufleistung und Schaltungsangabe im Text sind nicht verifiziert und widersprechen teilweise der Spezifikation."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
