@@ -22952,5 +22952,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1746457084": {
+  "id": "1746457084",
+  "erfasst": "2026-12-04 21:12",
+  "geprueft": "2026-12-04 21:12",
+  "title": "EBIKE",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ebike-1746457084/",
+  "price": 1050.0,
+  "entfernung_km": 147.9,
+  "ort": "Korneuburg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Husqvarna",
+   "modell": "unbekannt (Husqvarna, Modell nicht erkennbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutigen Schäden erkennbar, Gebrauchsspuren (Schmutz an Kette/Pedal, Rahmenkratzer)",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Husqvarna-Logo sichtbar, Modell und Motortyp nicht bestimmbar; Angaben 250 W, 500 Wh und Deore nur aus dem Verkäufertext."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
