@@ -22876,5 +22876,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1625172316": {
+  "id": "1625172316",
+  "erfasst": "2026-12-04 19:32",
+  "geprueft": "2026-12-04 19:32",
+  "title": "Nilox X6 Plus E-Mountainbike 27,5 Zoll - WIE NEU - nur 3x gefahren!",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nilox-x6-plus-e-mountainbike-27-5-zoll-wie-neu-nur-3x-gefahren-1625172316/",
+  "price": 599.0,
+  "entfernung_km": 144.8,
+  "ort": "Wien",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Bafang",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Nilox",
+   "modell": "X6 Plus E-Mountainbike 27,5 Zoll (36 V / 12,8 Ah, 21-Gang Shimano)",
+   "modelljahr": null,
+   "motor_hersteller": "Bafang",
+   "bosch_linie": null,
+   "akku_wh": 461,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine klar erkennbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Fotos zeigen klar ein Nilox X6 Plus mit Bafang-Heckmotor laut Hofer-Spezifikation, aber ohne Display-Foto bleiben Baujahr und Kilometerstand ungeprüft, und der Preis widerspricht sich (599 € im Titel, 679 € VB im Text)."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
