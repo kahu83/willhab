@@ -21034,5 +21034,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "797994223": {
+  "id": "797994223",
+  "erfasst": "2026-12-04 06:07",
+  "geprueft": "2026-12-04 06:07",
+  "title": "Le Grand eLille E-Bike - nur 218 km - neuwertig",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/le-grand-elille-e-bike-nur-218-km-neuwertig-797994223/",
+  "price": 950.0,
+  "entfernung_km": 26.9,
+  "ort": "Wels",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
