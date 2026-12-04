@@ -21097,5 +21097,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1246730980": {
+  "id": "1246730980",
+  "erfasst": "2026-12-04 06:40",
+  "geprueft": "2026-12-04 06:40",
+  "title": "E bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1246730980/",
+  "price": 460.0,
+  "entfernung_km": 106.9,
+  "ort": "Grödig",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Focus (vermutlich, Derby Cycle)",
+   "modell": "Impulse Evo (Pedelec, Rahmenmodell und Variante unbekannt)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutig erkennbaren Schäden auf den Fotos",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Antrieb ist Derby-Cycle-Impulse-Evo-Mittelmotor (250 W, 80 Nm), Markenzuordnung Focus vermutlich, Akkukapazität, Kilometerstand und Baujahr nicht erkennbar, Verkäuferangabe „sehr guter Akku“ ungeprüft, Privatverkauf ohne Garantie."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
