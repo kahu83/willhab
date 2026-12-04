@@ -20996,5 +20996,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1417482968": {
+  "id": "1417482968",
+  "erfasst": "2026-12-04 05:49",
+  "geprueft": "2026-12-04 05:49",
+  "title": "E-bike hanseatic",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-hanseatic-1417482968/",
+  "price": 270.0,
+  "entfernung_km": 53.8,
+  "ort": "Ybbs an der Donau",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Hanseatic",
+   "modell": "unbekannt (Citybike, Tiefeinstieg, schwarz)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Kratzer und Schmutz an Display und Lenker; Reifen laut Text ohne Luft",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Modell, Motor und Akku sind auf den Fotos nicht erkennbar und die Suche fand keine Hanseatic-Spezifikation; Kilometerstand fehlt, daher vor Kauf Typenschild und Display-Anzeige prüfen lassen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
