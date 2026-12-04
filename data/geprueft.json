@@ -22552,5 +22552,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "806936808": {
+  "id": "806936808",
+  "erfasst": "2026-12-04 16:41",
+  "geprueft": "2026-12-04 16:41",
+  "title": "Giant Talon E+ 2 29 - 2022 - Größe S - Blau",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/giant-talon-e-2-29-2022-groesse-s-blau-806936808/",
+  "price": 950.0,
+  "entfernung_km": 146.5,
+  "ort": "Klosterneuburg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": 2022,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
