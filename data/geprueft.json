@@ -20882,5 +20882,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1585737986": {
+  "id": "1585737986",
+  "erfasst": "2026-12-04 03:33",
+  "geprueft": "2026-12-04 03:33",
+  "title": "E-Rolle 25km/ h Voll Funktioniert NEUWERTIG Mit RECHNUNG",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-rolle-25km-h-voll-funktioniert-neuwertig-mit-rechnung-1585737986/",
+  "price": 499.0,
+  "entfernung_km": 137.9,
+  "ort": "Graz",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (rot, 25 km/h E-Roller mit Gepäckbox)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": 540,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Marke und Modell nicht aus den Fotos erkennbar, Motor 250 W laut Verkäufer, Laufleistung ca. 540 km laut Text, UVP nur als Verkäuferangabe (>1900 €) ohne Herstellerbeleg."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
