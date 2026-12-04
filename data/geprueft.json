@@ -22514,5 +22514,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1550699182": {
+  "id": "1550699182",
+  "erfasst": "2026-12-04 16:23",
+  "geprueft": "2026-12-04 16:23",
+  "title": "Kinder E-Bike Puky Skyride 26\", retro blue",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-e-bike-puky-skyride-26-retro-blue-1550699182/",
+  "price": 390.0,
+  "entfernung_km": 102.8,
+  "ort": "Anthering",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Puky",
+   "modell": "Skyride 26\" mit Swytch Max Silver Wheel (Umbau-Kit)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 180,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutigen Schäden erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Puky-Kinderrad mit nachgerüstetem Swytch-Nabenmotor im Vorderrad; Akkuangabe 180 Wh nur aus dem Kit-Namen abgeleitet und nicht bestätigt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
