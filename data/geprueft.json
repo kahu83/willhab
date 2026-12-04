@@ -21059,5 +21059,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1706248819": {
+  "id": "1706248819",
+  "erfasst": "2026-12-04 06:31",
+  "geprueft": "2026-12-04 06:31",
+  "title": "Bosch (Akku 400 wh, Intuvia Display, Netzteil)",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bosch-akku-400-wh-intuvia-display-netzteil-1706248819/",
+  "price": 300.0,
+  "entfernung_km": 68.3,
+  "ort": "Irdning-Donnersbachtal",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Bosch (Akku/Netzteil); Fahrradmarke unbekannt (KTM-Akku auf Fotos)",
+   "modell": "PowerPack 400 (Akku) mit Intuvia-Display laut Verkäufer; Fahrradmodell unbekannt",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": null,
+   "akku_wh": 400,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "leichte Gebrauchsspuren am KTM-Akku; keine groben Schäden erkennbar",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Nur Komponenten ohne Fahrrad, Display nicht fotografiert und zweiter KTM-Akku nicht im Inserat erwähnt; Bosch-Linie und Modell sind daher unbestätigt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
