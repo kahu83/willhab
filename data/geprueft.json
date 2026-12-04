@@ -22577,5 +22577,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1873212964": {
+  "id": "1873212964",
+  "erfasst": "2026-12-04 17:18",
+  "geprueft": "2026-12-04 17:18",
+  "title": "Hercules E-Bike Robert 27DD",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hercules-e-bike-robert-27dd-1873212964/",
+  "price": 400.0,
+  "entfernung_km": 62.9,
+  "ort": "Enzenkirchen",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Hercules",
+   "modell": "Robert 27 DD (Herren, 28\")",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line",
+   "akku_wh": 400,
+   "uvp_eur": 2399,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Motor und Akku laut Spezifikation Bosch Active Line 250 W und 400 Wh; Modelljahr unklar, UVP 2399 € gilt für die Variante von 2013 mit Gepäckträgerakku, Kilometerstand fehlt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
