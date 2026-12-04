@@ -22615,5 +22615,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1904557504": {
+  "id": "1904557504",
+  "erfasst": "2026-12-04 17:27",
+  "geprueft": "2026-12-04 17:27",
+  "title": "Ktm Macina dual",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-dual-1904557504/",
+  "price": 1100.0,
+  "entfernung_km": 33.4,
+  "ort": "Amstetten",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Macina Dual (vermutlich 24 A5, Variante nicht sicher bestätigt)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line",
+   "akku_wh": 500,
+   "uvp_eur": 2699,
+   "laufleistung_km": null,
+   "schaeden": "keine klar sichtbaren Schäden",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Schriftzug Macina Dual auf Fotos bestätigt, aber Motor-Logo, Display, Akku und Kilometerstand sind nicht sichtbar, daher Bosch/500 Wh/UVP nur aus Spezifikation der 24 A5 (2016) übernommen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
