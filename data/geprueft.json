@@ -21836,5 +21836,43 @@
   "zustand_notizen": [],
   "rabatt_pct": -50,
   "thumb": true
+ },
+ "1809596795": {
+  "id": "1809596795",
+  "erfasst": "2026-12-04 10:49",
+  "geprueft": "2026-12-04 10:49",
+  "title": "E-Bike / Elektrofahrrad - 36V, Tiefeinstieg, gepflegt",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-elektrofahrrad-36v-tiefeinstieg-gepflegt-1809596795/",
+  "price": 500.0,
+  "entfernung_km": 159.8,
+  "ort": "Völkermarkt",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (Dekor 'E·CITY', Modellangabe fehlt)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "leichte Gebrauchsspuren und Staub am Rahmen, sonst nichts Auffälliges erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Modell nicht identifizierbar, 36V-Akku und Trelock-RS-390-Schloss sichtbar, Motor, Wh und Kilometerstand nicht belegt, Verkäuferangabe 'Neuwertig' passt nicht zum Fotozustand."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
