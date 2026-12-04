@@ -21699,5 +21699,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1475014057": {
+  "id": "1475014057",
+  "erfasst": "2026-12-04 10:21",
+  "geprueft": "2026-12-04 10:21",
+  "title": "Elektro Fahrrad Le Grand eLille 2",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektro-fahrrad-le-grand-elille-2-1475014057/",
+  "price": 980.0,
+  "entfernung_km": 142.3,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Bafang",
+  "defekt": false,
+  "jahr": 2019,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Le Grand",
+   "modell": "Le Grand eLille 2 (Rahmengröße M / 17\")",
+   "modelljahr": 2019,
+   "motor_hersteller": "Bafang",
+   "bosch_linie": null,
+   "akku_wh": 450,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Kleine Lackspuren am Steuerrohr",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Bafang-Frontnabenmotor 250 W mit 450-Wh-Akku laut Spezifikation; Modelljahr (2019 vs. 2022) widersprüchlich und Akku, Display sowie Kilometerstand nicht fotografiert, Verkäufer schließt Garantie aus."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
