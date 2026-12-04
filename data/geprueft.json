@@ -21274,5 +21274,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1302533308": {
+  "id": "1302533308",
+  "erfasst": "2026-12-04 07:45",
+  "geprueft": "2026-12-04 07:45",
+  "title": "Centurion Backfire E600. 29RH53 in sehr gutem Zustand",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/centurion-backfire-e600-29rh53-in-sehr-gutem-zustand-1302533308/",
+  "price": 776.0,
+  "entfernung_km": 157.3,
+  "ort": "St. Johann in Tirol",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr 2016 vor 2019",
+  "defekt": false,
+  "jahr": 2016,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Centurion",
+   "modell": "Backfire E 600.29 (29RH53)",
+   "modelljahr": 2016,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": 400,
+   "uvp_eur": 2699,
+   "laufleistung_km": 1867,
+   "schaeden": "Keine groben Schäden erkennbar; Gebrauchsspuren und Verschmutzung sichtbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell und Bosch-Motor passen zur Backfire E 600, Akku-Kapazität (400 Wh vs. 500 Wh) und Kilometerstand sind nicht verifiziert."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
