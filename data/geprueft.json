@@ -22413,5 +22413,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": false
+ },
+ "928627151": {
+  "id": "928627151",
+  "erfasst": "2026-12-04 15:38",
+  "geprueft": "2026-12-04 15:38",
+  "title": "E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-928627151/",
+  "price": 380.0,
+  "entfernung_km": 14.9,
+  "ort": "Haag",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Auf den Fotos keine eindeutigen Schäden erkennbar; Reifenzustand nicht prüfbar",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Rahmenschriftzug, Motor und Akku sind auf den Fotos nicht lesbar, daher bleibt Modell und Antrieb unbestätigt; vor Kauf Typenschild, Motorlogo und Displaystand prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
