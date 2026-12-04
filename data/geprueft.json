@@ -21135,5 +21135,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "886731913": {
+  "id": "886731913",
+  "erfasst": "2026-12-04 06:59",
+  "geprueft": "2026-12-04 06:59",
+  "title": "E-Bike Damenrad Siga",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-damenrad-siga-886731913/",
+  "price": 200.0,
+  "entfernung_km": 47.1,
+  "ort": "Gmunden",
+  "zustand": "Defekt",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Siga (laut Verkäufer)",
+   "modell": "unbekannt (Siga Damenrad mit SR-Suntour-Antrieb)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": 2751,
+   "schaeden": "Verschmutzt, Kratzer am Akkugehäuse und Rahmen, Schläuche laut Text spröde (auf Fotos nicht sichtbar)",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Antrieb ist SR Suntour (Display und Akku-Schriftzug), Modell nicht identifizierbar; Laufleistung 2751 ist unsicher, da keine ODO-Beschriftung sichtbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
