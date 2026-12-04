@@ -22653,5 +22653,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2079439630": {
+  "id": "2079439630",
+  "erfasst": "2026-12-04 17:36",
+  "geprueft": "2026-12-04 17:36",
+  "title": "E Bike E Fahrrad defekt",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-e-fahrrad-defekt-2079439630/",
+  "price": 60.0,
+  "entfernung_km": 48.2,
+  "ort": "Nöchling",
+  "zustand": "Defekt",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Akku defekt (laut Verkäufer, Akku ausgebaut, lose Kabel); keine sichtbaren Rahmen- oder Radschäden",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Rahmenschriftzug und Motorlogo nicht lesbar, Modell nicht identifizierbar; Samsung-SDI-Akku mit Verkäuferangabe defekt, Brandrisiko beim Umgang."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
