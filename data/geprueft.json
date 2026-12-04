@@ -21236,5 +21236,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1141552071": {
+  "id": "1141552071",
+  "erfasst": "2026-12-04 07:35",
+  "geprueft": "2026-12-04 07:35",
+  "title": "Elektrofahrrad, e-Bike,",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektrofahrrad-e-bike-1141552071/",
+  "price": 850.0,
+  "entfernung_km": 129.4,
+  "ort": "Stallhofen",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2021,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Prophete",
+   "modell": "e.City 28\" Alu (EPAC DA City, Art.-Nr. 54851-0122)",
+   "modelljahr": 2021,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 461,
+   "uvp_eur": null,
+   "laufleistung_km": 2000,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Fotos zeigen ein Prophete e.City mit e-novation-Mittelmotor (250 W, 36 V) und 461-Wh-Akku; Baujahr laut Aufkleber 2021 statt 2022 im Inserat, die 2.000 km sind nur Verkäuferangabe ohne Display-Foto."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
