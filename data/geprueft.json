@@ -22188,5 +22188,30 @@
   "zustand_notizen": [],
   "rabatt_pct": 15,
   "thumb": true
+ },
+ "1356343948": {
+  "id": "1356343948",
+  "erfasst": "2026-12-04 13:21",
+  "geprueft": "2026-12-04 13:21",
+  "title": "Flyer Uproc 2/ 4.10 Modell 2018",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/flyer-uproc-2-4-10-modell-2018-1356343948/",
+  "price": 550.0,
+  "entfernung_km": 19.5,
+  "ort": "St. Peter in der Au",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": 2018,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
