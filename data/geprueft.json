@@ -22213,5 +22213,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1853098698": {
+  "id": "1853098698",
+  "erfasst": "2026-12-04 14:06",
+  "geprueft": "2026-12-04 14:06",
+  "title": "e-bike hitway akku",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-hitway-akku-1853098698/",
+  "price": 30.0,
+  "entfernung_km": 147.4,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "HITWAY",
+   "modell": "unbekannt (Ersatzakku 36V 8,4Ah, passend u.a. zu BK3S/BK5/BK6S/BK8/BK8S/BK11/BK31/BK37)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 302,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos; Zellzustand laut Verkäufer schlecht (Kapazität stark reduziert)",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Gebrauchter 36V-8,4Ah-Akku (Matrix-Herkunft laut Typenschild) ohne Rahmen; Radmodell nicht bestimmbar, Zellen laut Verkäufer gealtert, Bastlerangebot."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
