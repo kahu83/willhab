@@ -20920,5 +20920,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1639279651": {
+  "id": "1639279651",
+  "erfasst": "2026-12-04 04:46",
+  "geprueft": "2026-12-04 04:46",
+  "title": "PUCH Kraftlackl E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/puch-kraftlackl-e-bike-1639279651/",
+  "price": 1200.0,
+  "entfernung_km": 57.0,
+  "ort": "Wieselburg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Panasonic",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "PUCH",
+   "modell": "Kraftlackl",
+   "modelljahr": null,
+   "motor_hersteller": "Panasonic",
+   "bosch_linie": null,
+   "akku_wh": 612,
+   "uvp_eur": 2749,
+   "laufleistung_km": null,
+   "schaeden": "Keine gravierenden Schäden erkennbar; Kabel am Lenker unordentlich",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Kraftlackl (Zeitraum 2012/2013 laut Spezifikation) mit Panasonic-Mittelmotor und Ersatzakku E-Bike Vision 36V 17Ah (612 Wh) statt des Originalakkus mit 504 Wh; Gesamtkilometer nicht ablesbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
