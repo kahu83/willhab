@@ -22752,5 +22752,43 @@
   "zustand_notizen": [],
   "rabatt_pct": -80,
   "thumb": true
+ },
+ "1769006862": {
+  "id": "1769006862",
+  "erfasst": "2026-12-04 18:18",
+  "geprueft": "2026-12-04 18:18",
+  "title": "E-Bike Merida eSPRESSO 10",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-merida-espresso-10-1769006862/",
+  "price": 799.0,
+  "entfernung_km": 107.7,
+  "ort": "Weißkirchen in der Steiermark",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr 2012 vor 2019",
+  "defekt": false,
+  "jahr": 2012,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Merida",
+   "modell": "eSPRESSO 10",
+   "modelljahr": 2012,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line",
+   "akku_wh": 400,
+   "uvp_eur": 2449,
+   "laufleistung_km": 3141,
+   "schaeden": "Keine deutlichen sichtbaren Schäden auf den Fotos; Gebrauchsspuren nicht vollständig beurteilbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Motor laut Spezifikation 250 W Bosch Performance Line (nicht 400 W wie im Text), Akku PowerPack 400 auf dem Foto, Modelljahr 2012 wahrscheinlich, Laufleistung nur aus Verkäufertext und nicht per Display belegt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
