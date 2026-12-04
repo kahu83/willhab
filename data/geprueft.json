@@ -22051,5 +22051,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1280671770": {
+  "id": "1280671770",
+  "erfasst": "2026-12-04 12:35",
+  "geprueft": "2026-12-04 12:35",
+  "title": "Faltrad E-Bike Sharp Fahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/faltrad-e-bike-sharp-fahrrad-1280671770/",
+  "price": 550.0,
+  "entfernung_km": 152.9,
+  "ort": "Wien",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-04",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Sharp",
+   "modell": "Faltrad E-Bike Sharp (vermutlich BK-FM020-EB oder BK-FM02-EB, nicht eindeutig bestimmt)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": 2,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Schwarzes Sharp-Faltfatbike mit 36 V/250 W Heckmotor; Modell lässt sich nur vermuten, die Reichweitenangabe von 60 km liegt über den Herstellerangaben (40 bis 52 km)."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
