@@ -24228,5 +24228,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "941920465": {
+  "id": "941920465",
+  "erfasst": "2026-12-05 11:33",
+  "geprueft": "2026-12-05 11:33",
+  "title": "E- BIKE NEU",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-neu-941920465/",
+  "price": 650.0,
+  "entfernung_km": 149.9,
+  "ort": "Sankt Josef (Weststeiermark)",
+  "zustand": "Neu",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (lila 26\" E-Bike, Stufendurchstieg, Mittelmotor, 48-V-System laut Ladegerät)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine klar erkennbaren Schäden auf den Fotos",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Marke, Modell, Akkukapazität und Laufleistung fehlen; trotz Verkäuferangabe 'Neu' sind Angaben nicht überprüfbar, daher vor Kauf Marke, Seriennummer und Akkudaten anfragen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
