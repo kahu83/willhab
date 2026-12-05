@@ -24696,5 +24696,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1294987125": {
+  "id": "1294987125",
+  "erfasst": "2026-12-05 15:52",
+  "geprueft": "2026-12-05 15:52",
+  "title": "SDURO FatSix 6.0 - Yamaha",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sduro-fatsix-6-0-yamaha-1294987125/",
+  "price": 1179.0,
+  "entfernung_km": 148.6,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": 2017,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
