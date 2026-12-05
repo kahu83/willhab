@@ -24633,5 +24633,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1147030186": {
+  "id": "1147030186",
+  "erfasst": "2026-12-05 15:16",
+  "geprueft": "2026-12-05 15:16",
+  "title": "DOC GREEN E-Mountainbike 27,5 Zoll",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/doc-green-e-mountainbike-27-5-zoll-1147030186/",
+  "price": 750.0,
+  "entfernung_km": 22.9,
+  "ort": "Linz",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
