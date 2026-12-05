@@ -24557,5 +24557,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1058243160": {
+  "id": "1058243160",
+  "erfasst": "2026-12-05 14:21",
+  "geprueft": "2026-12-05 14:21",
+  "title": "Elektro Fahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektro-fahrrad-1058243160/",
+  "price": 500.0,
+  "entfernung_km": 140.5,
+  "ort": "Stockerau",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Evercross",
+   "modell": "EK28 (250W- oder 500W-Variante, Ausstattung unbekannt)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 468,
+   "uvp_eur": 750,
+   "laufleistung_km": null,
+   "schaeden": "keine erkennbaren Schäden",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Der Rahmen zeigt EK28, Motorleistung und Akkukapazität schwanken je nach Variante (250 W/500 W, 12 Ah/13 Ah), und der UVP-Wert 750 € ist ein Händler-Referenzpreis, kein gesichertes Herstellerdatum."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
