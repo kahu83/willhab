@@ -24721,5 +24721,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1470582215": {
+  "id": "1470582215",
+  "erfasst": "2026-12-05 16:19",
+  "geprueft": "2026-12-05 16:19",
+  "title": "Elektro Moped / E-Scooter 25 km/ h (600W), ca. 60 km Reichweite, Schlüssel, Topcase & Ladegerät - 500 €",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektro-moped-e-scooter-25-km-h-600w-ca-60-km-reichweite-schluessel-topcase-ladegeraet-500-1470582215/",
+  "price": 500.0,
+  "entfernung_km": 142.3,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt (Schriftzug „RUN“ / „Sport Power“)",
+   "modell": "unbekannt (Elektro-Moped/E-Scooter 25 km/h, 600 W, Schwarz-Orange)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": 35780,
+   "schaeden": "Abschürfungen am Topcase, Kratzer und Gebrauchsspuren an Verkleidung und Schutzblech, Verschmutzung am Antrieb",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Keine Herstellerspezifikation gefunden, Motor/Akku nicht erkennbar, Laufleistung nur laut Verkäufer und ohne Papiere nicht überprüfbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
