@@ -24190,5 +24190,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "807136767": {
+  "id": "807136767",
+  "erfasst": "2026-12-05 11:15",
+  "geprueft": "2026-12-05 11:15",
+  "title": "Emoko C93 (ebike)",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/emoko-c93-ebike-807136767/",
+  "price": 800.0,
+  "entfernung_km": 99.8,
+  "ort": "Elixhausen",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Emoko",
+   "modell": "C93 (Variante unklar: Single- oder Dual-Motor, 20Ah/23Ah/35Ah)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Emoko C93 mit Nabenmotor (1000 W laut Verkäufer), Geschwindigkeitsangabe 25(55) km/h widerspricht dem Pedelec-Limit und erfordert Klärung der Zulassung."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
