@@ -24936,5 +24936,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "826302258": {
+  "id": "826302258",
+  "erfasst": "2026-12-05 18:51",
+  "geprueft": "2026-12-05 18:51",
+  "title": "E-bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-826302258/",
+  "price": 850.0,
+  "entfernung_km": 40.5,
+  "ort": "Schlüßlberg",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Fischer",
+   "modell": "unbekannt (Fischer Herren-E-Trekkingrad, 29 Zoll; Modell nicht eindeutig identifizierbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutigen Schäden auf den Fotos erkennbar",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Modell, Motor und Akku sind aus den Fotos nicht eindeutig bestimmbar; Angaben wie NP 1600 € und höchstens 20 km sind nur Verkäuferangaben, und der Verkauf erfolgt ohne Gewährleistung und Rückgabe."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
