@@ -23861,5 +23861,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2052811510": {
+  "id": "2052811510",
+  "erfasst": "2026-12-05 09:52",
+  "geprueft": "2026-12-05 09:52",
+  "title": "City E-Bike Flyer mit 2 Akku und Ladegerät",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/city-e-bike-flyer-mit-2-akku-und-ladegeraet-2052811510/",
+  "price": 350.0,
+  "entfernung_km": 33.6,
+  "ort": "Waidhofen an der Ybbs",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Panasonic",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Flyer",
+   "modell": "T5 Premium mit HS11",
+   "modelljahr": null,
+   "motor_hersteller": "Panasonic",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": 3490,
+   "laufleistung_km": null,
+   "schaeden": "keine klar sichtbaren Schäden",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Motor laut Spezifikation Panasonic (26 V), Akkuangaben des Verkäufers (10 Ah/24 Ah) passen nicht zum System und sind ungeprüft; Modelljahr unklar (Spezifikation nennt 2012)."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
