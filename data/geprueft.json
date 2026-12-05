@@ -23319,5 +23319,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1693799155": {
+  "id": "1693799155",
+  "erfasst": "2026-12-05 06:57",
+  "geprueft": "2026-12-05 06:57",
+  "title": "E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1693799155/",
+  "price": 1200.0,
+  "entfernung_km": 101.2,
+  "ort": "Sankt Barbara im Mürztal",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Kalkhoff (vermutlich)",
+   "modell": "unklar, Vermutung: Image 3 Move (nicht bestätigt)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine klar erkennbaren Schäden auf den Fotos",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Modell und Motor nicht eindeutig erkennbar; für eine verlässliche Bestimmung wären Fotos von Rahmenschriftzug, Motorgehäuse, Display und Seriennummer nötig."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
