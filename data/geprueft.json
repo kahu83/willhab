@@ -25164,5 +25164,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1021279914": {
+  "id": "1021279914",
+  "erfasst": "2026-12-05 23:43",
+  "geprueft": "2026-12-05 23:43",
+  "title": "E Fahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-fahrrad-1021279914/",
+  "price": 590.0,
+  "entfernung_km": 146.1,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": 7044,
+   "schaeden": "Gebrauchsspuren und Verschmutzung an Reifen und Gabelbereich, keine schweren Schäden erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Bosch Performance Line CX mit Intuvia-Display und 7044 km Gesamtstrecke; Marke, Modell und Akku sind auf den Fotos nicht erkennbar, daher Prüfung von Rahmenschriftzug und Akkukapazität vor Kauf empfohlen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
