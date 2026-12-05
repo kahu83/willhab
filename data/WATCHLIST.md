@@ -1,11 +1,11 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-05 06:38
+Stand: 2026-12-05 12:06
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
 | [1027990912](fahrraeder/1027990912.md) | PV Module | 500 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
-| [1480865355](fahrraeder/1480865355.md) | (reserviert) PV Module | 10 € | ? | reserviert | 21.11.2026 | 05.01.2027 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
+| [1480865355](fahrraeder/1480865355.md) | (reserviert) PV Module | 10 € | ? | geloescht | 21.11.2026 | 05.01.2027 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1108386954](fahrraeder/1108386954.md) | Europaletten 120x80 cm | 12 € | ? | verfuegbar | 24.11.2026 | 08.01.2027 | Baustoffe › Europaletten |
 | [1061180634](fahrraeder/1061180634.md) | Fenster weis kf410 113,5x121,5 | 175 € | ? | verfuegbar | 24.11.2026 | 08.01.2027 | Fenster / Türen › Fenster |
 | [945861125](fahrraeder/945861125.md) | Werk- und Spanntisch zu verkaufen | 19 € | ? | verfuegbar | 24.11.2026 | 08.01.2027 | Werkstatt / Ausstattung › Werkbänke |
@@ -43,7 +43,7 @@ Stand: 2026-12-05 06:38
 | [1362936925](fahrraeder/1362936925.md) |  | ? | ? | geloescht | – | – |  |
 | [1989310455](fahrraeder/1989310455.md) | Delonghi Pinguino Klimagerät - mobile Klimaanlage | 160 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [1704689076](fahrraeder/1704689076.md) | Mobiles Klimagerät | 50 € | ? | geloescht | 27.10.2026 | 11.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
-| [1709407410](fahrraeder/1709407410.md) | Mobiles Klimagerät SHE-KL18071F | 39 € | ? | verfuegbar | 20.10.2026 | 04.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
+| [1709407410](fahrraeder/1709407410.md) | Mobiles Klimagerät SHE-KL18071F | 39 € | ? | geloescht | 20.10.2026 | 04.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [1056701095](fahrraeder/1056701095.md) | Alu L-Profil 40x40x4mm, 2090mm lang, mit Langlöche | 3 € | ? | verfuegbar | 31.10.2026 | 15.12.2026 | Eisenwaren › Beschläge / Scharniere |
 | [1478073983](fahrraeder/1478073983.md) | Photovoltaik Module | 10 € | ? | geloescht | 11.10.2026 | 25.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1600298448](fahrraeder/1600298448.md) | PV-Speicher 16,5kWh inkl. Wechselrichter - mit jed | 3.700 € | ? | verfuegbar | 06.11.2026 | 21.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
