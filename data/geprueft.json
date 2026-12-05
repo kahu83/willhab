@@ -24759,5 +24759,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1596683589": {
+  "id": "1596683589",
+  "erfasst": "2026-12-05 17:14",
+  "geprueft": "2026-12-05 17:14",
+  "title": "Haibike Trekking Herren / E Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-trekking-herren-e-bike-1596683589/",
+  "price": 800.0,
+  "entfernung_km": 156.9,
+  "ort": "Oberschützen",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Yamaha",
+  "defekt": false,
+  "jahr": 2019,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Haibike",
+   "modell": "Sduro Trekking 4.0 Herren (Rahmen 56 cm, Grau/Schwarz/Grün)",
+   "modelljahr": 2019,
+   "motor_hersteller": "Yamaha",
+   "bosch_linie": null,
+   "akku_wh": 500,
+   "uvp_eur": 2799,
+   "laufleistung_km": null,
+   "schaeden": "Keine groben Schäden erkennbar; leichte Gebrauchsspuren, Verschleißteile laut Text erneuert (nicht prüfbar)",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Yamaha-PW-SE-Mittelmotor mit 500-Wh-Akku laut Fotos (Yamaha-Display) und Spezifikation; Kilometerstand fehlt, Angaben zu Erneuerungen nur Verkäuferangabe."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
