@@ -23798,5 +23798,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2046551594": {
+  "id": "2046551594",
+  "erfasst": "2026-12-05 09:24",
+  "geprueft": "2026-12-05 09:24",
+  "title": "City E-bike jeep tlr 7010 *NEU*",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/city-e-bike-jeep-tlr-7010-neu-2046551594/",
+  "price": 850.0,
+  "entfernung_km": 126.5,
+  "ort": "Waldegg",
+  "zustand": "Neu",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
