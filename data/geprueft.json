@@ -24974,5 +24974,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1371106594": {
+  "id": "1371106594",
+  "erfasst": "2026-12-05 19:10",
+  "geprueft": "2026-12-05 19:10",
+  "title": "Fahrrad E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fahrrad-e-bike-1371106594/",
+  "price": 890.0,
+  "entfernung_km": 46.1,
+  "ort": "Dimbach",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Motor vermutlich Bosch (Gehäuse und Display ähnlich), Marke, Modell, Linie, Akku-Kapazität und km-Stand nicht erkennbar; Rahmennummer und km-Stand beim Verkäufer erfragen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
