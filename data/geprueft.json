@@ -24481,5 +24481,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1204569879": {
+  "id": "1204569879",
+  "erfasst": "2026-12-05 13:53",
+  "geprueft": "2026-12-05 13:53",
+  "title": "Liv Giant Tempt E+ 24 Zoll - Kinder-E-Bike - Modell 2025",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/liv-giant-tempt-e-24-zoll-kinder-e-bike-modell-2025-1204569879/",
+  "price": 900.0,
+  "entfernung_km": 100.1,
+  "ort": "Sankt Lorenzen im Mürztal",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2025,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Liv (Giant)",
+   "modell": "Tempt E+ 24",
+   "modelljahr": 2025,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 250,
+   "uvp_eur": null,
+   "laufleistung_km": 300,
+   "schaeden": "keine sichtbaren",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Giant-Heckmotor (SyncDrive Move, Yamaha-basiert, 30 Nm) mit 250-Wh-EnergyPak; Modelljahr 2025 nur laut Verkäufer, Spezifikationen stammen aus 2023/2024, Laufleistung nur laut Text."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
