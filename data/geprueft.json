@@ -24835,5 +24835,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1543763778": {
+  "id": "1543763778",
+  "erfasst": "2026-12-05 17:42",
+  "geprueft": "2026-12-05 17:42",
+  "title": "DICE Elektro Fahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/dice-elektro-fahrrad-1543763778/",
+  "price": 1200.0,
+  "entfernung_km": null,
+  "ort": "Gutenberg-Stenzengreith",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Prophete (Modellreihe DICE)",
+   "modell": "Dice 1.x, vermutlich 1.8 (Heckmotor, Shimano Altus 8-Gang) – unsicher",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutigen auf Fotos erkennbar",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Die Fotos zeigen weder Motor, Display noch Akku und einen grünen Rahmen, während die Herstellerfotos weiß sind. Modell, Akku und Laufleistung sind daher nicht verifizierbar; vor dem Kauf Motor, Akku und Display prüfen lassen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
