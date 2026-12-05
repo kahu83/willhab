@@ -23357,5 +23357,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "944804879": {
+  "id": "944804879",
+  "erfasst": "2026-12-05 07:24",
+  "geprueft": "2026-12-05 07:24",
+  "title": "Elektrisches Dreirad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektrisches-dreirad-944804879/",
+  "price": 250.0,
+  "entfernung_km": 133.3,
+  "ort": "Neunkirchen",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekanntes faltbares E-Dreirad mit Sitz, Rückenlehne und Vorderkorb",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Kein Typenschild oder Rahmenschriftzug erkennbar, daher kein Modell, Motor oder Akku verifizierbar; die vom Verkäufer genannten 700 € NP sind nicht belegt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
