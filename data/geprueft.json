@@ -23142,5 +23142,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1586745548": {
+  "id": "1586745548",
+  "erfasst": "2026-12-05 03:43",
+  "geprueft": "2026-12-05 03:43",
+  "title": "E-bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1586745548/",
+  "price": 130.0,
+  "entfernung_km": 152.9,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (silbergrauer Tiefeinstieg-E-Bike mit Gepäckträger und Frontkorb)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Rost und Schmutz an Antrieb und Gepäckträger, Kratzer am Rahmen, abgenutzte Reifen, lose wirkende Kabel am Lenker, Akku fehlt",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Modell und Motor lassen sich aus den Fotos nicht eindeutig bestimmen, und ohne Akku ist die Funktion nicht prüfbar, weshalb der Preis von 130 € nur mit Vorsicht zu bewerten ist."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
