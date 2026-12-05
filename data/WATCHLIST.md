@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-04 20:36
+Stand: 2026-12-05 06:14
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -93,7 +93,7 @@ Stand: 2026-12-04 20:36
 | [1380923771](fahrraeder/1380923771.md) | Ktm Macina Ultimate II CXS | 850 € | 17482 km | verfuegbar | 24.10.2026 | 08.12.2026 | Fahrräder › E-Bikes |
 | [1035676202](fahrraeder/1035676202.md) | Fahrrad Halterung | 15 € | ? | verfuegbar | 25.10.2026 | 09.12.2026 | Fahrrad Ersatzteile / Zubehör › Aufbewahrung |
 | [1390679874](fahrraeder/1390679874.md) | E Bike | 1.900 € | 4242 km | verfuegbar | 07.11.2026 | 22.12.2026 | Fahrräder › E-Bikes |
-| [1281355307](fahrraeder/1281355307.md) | Fox 36 Rhythm 160mm | 160 € | ? | verfuegbar | 20.10.2026 | 04.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
+| [1281355307](fahrraeder/1281355307.md) | Fox 36 Rhythm 160mm | 160 € | ? | geloescht | 20.10.2026 | 04.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [792153108](fahrraeder/792153108.md) | (verkauft) Federgabel RockShox Lyrik Ultimate 29er | 180 € | ? | verkauft | 18.10.2026 | 02.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1446084012](fahrraeder/1446084012.md) | FOX 36 AWL HD Sport 29" 160mm RAIL 2.0 Federgabel | 189 € | ? | verfuegbar | 12.11.2026 | 27.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [785575936](fahrraeder/785575936.md) | Kassette Shimano DEORE XT CS-M8000 11S (11:46T) | 40 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Kettenblätter / Ketten / Schaltungen |
