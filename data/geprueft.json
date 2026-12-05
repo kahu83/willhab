@@ -24595,5 +24595,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1441218430": {
+  "id": "1441218430",
+  "erfasst": "2026-12-05 14:48",
+  "geprueft": "2026-12-05 14:48",
+  "title": "Haibike Sduro Hard Nine SL",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-sduro-hard-nine-sl-1441218430/",
+  "price": 1000.0,
+  "entfernung_km": 141.7,
+  "ort": "Rauris",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Yamaha",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Haibike",
+   "modell": "SDURO HardNine SL (Ausstattung/Modelljahr nicht eindeutig bestimmbar)",
+   "modelljahr": null,
+   "motor_hersteller": "Yamaha",
+   "bosch_linie": null,
+   "akku_wh": 400,
+   "uvp_eur": 2199,
+   "laufleistung_km": null,
+   "schaeden": "Keine sichtbaren Schäden am Rad; Kabelstecker lose auf Werkbank-Foto",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Motor laut Spezifikation Yamaha, nicht auf Fotos belegt; Verkäufer nennt 500-Wh-Ersatzakku, Modelljahr und UVP (2016) sind unsicher, Kilometerstand fehlt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
