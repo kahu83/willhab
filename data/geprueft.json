@@ -23471,5 +23471,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1125004570": {
+  "id": "1125004570",
+  "erfasst": "2026-12-05 08:10",
+  "geprueft": "2026-12-05 08:10",
+  "title": "e bike Electra Townie Cruiser",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-electra-townie-cruiser-1125004570/",
+  "price": 700.0,
+  "entfernung_km": 22.9,
+  "ort": "Linz",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Electra",
+   "modell": "Townie Go! 5i Step-Over (vermutlich, Step-Thru nicht ausgeschlossen)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line Plus",
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": 1364,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Electra Townie Go! 5i mit Bosch Active Line Plus und 500-Wh-Akku; Display zeigt ca. 1364 km statt der vom Verkäufer genannten 2500 km, Modelljahr und UVP nicht verifiziert."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
