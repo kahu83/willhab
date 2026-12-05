@@ -23509,5 +23509,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "998862802": {
+  "id": "998862802",
+  "erfasst": "2026-12-05 08:28",
+  "geprueft": "2026-12-05 08:28",
+  "title": "E-Bike 28 Zoll",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-28-zoll-998862802/",
+  "price": 499.0,
+  "entfernung_km": 56.5,
+  "ort": "Sandl",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Prophete (vermutet)",
+   "modell": "E-City 28\" mit Trio e-novation Mittelmotor (vermutlich Variante Geniesser/Hansa, Ausstattung nicht geprüft)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 461,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "leichte Gebrauchsspuren an Rahmen und Pedal, keine größeren Schäden erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Rahmenschriftzug E-CITY und Trio-Akku passen zur Prophete-E-City-Spezifikation, Modelljahr, Laufleistung und UVP sind nicht belegt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
