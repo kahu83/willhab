@@ -23395,5 +23395,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2031329593": {
+  "id": "2031329593",
+  "erfasst": "2026-12-05 07:51",
+  "geprueft": "2026-12-05 07:51",
+  "title": "E-Bike kTM Macina Race",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-macina-race-2031329593/",
+  "price": 900.0,
+  "entfernung_km": 140.6,
+  "ort": "Graz",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Macina Race (Variante unbekannt)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": 400,
+   "uvp_eur": null,
+   "laufleistung_km": 1600,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Marke und Rahmen auf Fotos erkennbar; Motor, Display und Kilometerstand laut Verkäufer, Modelljahr und UVP nicht sicher belegt, da die gefundenen Spezifikationen neuere SX-Modelle betreffen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
