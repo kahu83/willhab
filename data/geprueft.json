@@ -25050,5 +25050,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2146161984": {
+  "id": "2146161984",
+  "erfasst": "2026-12-05 19:55",
+  "geprueft": "2026-12-05 19:55",
+  "title": "E-Bikes",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bikes-2146161984/",
+  "price": 1150.0,
+  "entfernung_km": 94.0,
+  "ort": "St. Pölten",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Fantic",
+   "modell": "Integra XF1 Fully (Größe L, 50 cm)",
+   "modelljahr": null,
+   "motor_hersteller": "Brose",
+   "bosch_linie": null,
+   "akku_wh": 630,
+   "uvp_eur": null,
+   "laufleistung_km": 3700,
+   "schaeden": "keine eindeutigen Schäden sichtbar, etwas Schmutz an Kette/Antrieb",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Anzeige umfasst zusätzlich ein Fantic Integra XF2 (M, 44 cm, Brose T-Alu, 630 Wh); 3.700 km gelten laut Text für beide Räder, Preis 1.150 € passt nicht zu den Einzelpreisen 1.470 €/1.170 €."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
