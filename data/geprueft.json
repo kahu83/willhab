@@ -24367,5 +24367,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1770511401": {
+  "id": "1770511401",
+  "erfasst": "2026-12-05 12:40",
+  "geprueft": "2026-12-05 12:40",
+  "title": "Farat",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/farat-1770511401/",
+  "price": 200.0,
+  "entfernung_km": 151.9,
+  "ort": "Ebreichsdorf",
+  "zustand": "Neu",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (Fully-MTB, kein E-Bike erkennbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Auf dem Foto nicht eindeutig erkennbar",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Auf dem Foto ist ein weißes Fully-Mountainbike ohne Motor, Akku oder Display zu sehen, der Inseratstitel 'Farat' und der Text 'Noie' sind nicht aussagekräftig."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
