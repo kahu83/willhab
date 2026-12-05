@@ -23218,5 +23218,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1161968846": {
+  "id": "1161968846",
+  "erfasst": "2026-12-05 06:33",
+  "geprueft": "2026-12-05 06:33",
+  "title": "Gepida E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gepida-e-bike-1161968846/",
+  "price": 470.0,
+  "entfernung_km": 36.8,
+  "ort": "Pichl bei Wels",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Gepida",
+   "modell": "unbekannt (Typenschild/Motor nicht erkennbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Gepida-Modell, Motor und Akku nicht sicher bestimmbar; Verkäufer nennt 2020 erneuerten Akku und ca. 2500 € Neupreis, Laufleistung fehlt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
