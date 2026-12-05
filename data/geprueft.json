@@ -24329,5 +24329,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1704530071": {
+  "id": "1704530071",
+  "erfasst": "2026-12-05 12:31",
+  "geprueft": "2026-12-05 12:31",
+  "title": "Kalkhoff Agattu Impulse E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kalkhoff-agattu-impulse-e-bike-1704530071/",
+  "price": 500.0,
+  "entfernung_km": 26.9,
+  "ort": "Thalheim bei Wels",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2015,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Kalkhoff",
+   "modell": "Agattu Impulse 8 HS (612-Wh-Variante, Rahmenform Wave oder Diamant nicht eindeutig erkennbar)",
+   "modelljahr": 2015,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 612,
+   "uvp_eur": 2699,
+   "laufleistung_km": null,
+   "schaeden": "Kratzer und Lackabrieb an Gabelkopf und Rahmen, leichte Verschmutzung an Schutzblech und Bremse; keine groben Schäden erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modelljahr 2015 ist wahrscheinlich, aber 2016 ist laut Datenbank ebenfalls möglich; Motor ist der Kalkhoff-Impulse-Mittelmotor (250 W) und kein Bosch."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
