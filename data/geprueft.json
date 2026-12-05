@@ -23433,5 +23433,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1804947307": {
+  "id": "1804947307",
+  "erfasst": "2026-12-05 08:01",
+  "geprueft": "2026-12-05 08:01",
+  "title": "E-Bike Marin Sausalito E2.",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-marin-sausalito-e2-1804947307/",
+  "price": 1150.0,
+  "entfernung_km": 140.6,
+  "ort": "Graz",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Shimano",
+  "defekt": false,
+  "jahr": 2021,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Marin",
+   "modell": "Sausalito E2",
+   "modelljahr": 2021,
+   "motor_hersteller": "Shimano",
+   "bosch_linie": null,
+   "akku_wh": 418,
+   "uvp_eur": null,
+   "laufleistung_km": 950,
+   "schaeden": "Keine groben Schäden sichtbar, leichte Gebrauchsspuren",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Shimano STEPS E6100 (250 W, 60 Nm) mit 418-Wh-Akku laut Spezifikation; Marin-Logo und Motorlogo auf Fotos nicht lesbar, UVP nicht gefunden, Verkäufer-Neupreis 2800 € ungeprüft."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
