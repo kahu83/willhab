@@ -24797,5 +24797,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1423129407": {
+  "id": "1423129407",
+  "erfasst": "2026-12-05 17:32",
+  "geprueft": "2026-12-05 17:32",
+  "title": "G2master",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/g2master-1423129407/",
+  "price": 800.0,
+  "entfernung_km": 147.8,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Kukirin",
+   "modell": "G2 Master (Dual-Motor)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 1081,
+   "uvp_eur": 1499,
+   "laufleistung_km": null,
+   "schaeden": "Kratzer und Gebrauchsspuren laut Verkäufer, auf Fotos keine gravierenden Schäden erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Kein E-Bike, sondern E-Scooter mit 2x1000 W Brushless-Motoren; Modelljahr und Kilometerstand sind nicht angegeben, und die Zulassungsfähigkeit für den Straßenverkehr sollte geprüft werden."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
