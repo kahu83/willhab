@@ -25012,5 +25012,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2066894806": {
+  "id": "2066894806",
+  "erfasst": "2026-12-05 19:37",
+  "geprueft": "2026-12-05 19:37",
+  "title": "E Bike Damenfahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-damenfahrrad-2066894806/",
+  "price": 950.0,
+  "entfernung_km": 124.3,
+  "ort": "Langenrohr",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Victoria",
+   "modell": "eTrekking 5.9 Deep (Damen, 45 cm)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line",
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine klar erkennbaren Schäden auf den Fotos; Akku und Display nicht fotografiert",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Modell wahrscheinlich eTrekking 5.9 Deep Baujahr 2019 bis 2021 mit Bosch Active Line, Bosch-Logo am Motor nicht eindeutig sichtbar; Akku und Kilometerstand ungeprüft."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
