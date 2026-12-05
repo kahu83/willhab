@@ -24152,5 +24152,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "856142349": {
+  "id": "856142349",
+  "erfasst": "2026-12-05 10:48",
+  "geprueft": "2026-12-05 10:48",
+  "title": "E Bike Klapprad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-klapprad-856142349/",
+  "price": 430.0,
+  "entfernung_km": 154.4,
+  "ort": "Heiligenkreuz am Waasen",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "vidaXL",
+   "modell": "Elektro Klapprad 20\" (Herstellernummer 90815, schwarz)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 192,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Vermutlich vidaXL Klapprad 20\" mit 250 W Nabenmotor und 24 V/8 Ah Akku laut Händlerangaben; Akkuzustand und Modelljahr sind unbelegt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
