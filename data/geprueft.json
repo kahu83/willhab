@@ -23623,5 +23623,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1137591019": {
+  "id": "1137591019",
+  "erfasst": "2026-12-05 09:05",
+  "geprueft": "2026-12-05 09:05",
+  "title": "Cubec EBIKE Top Zustand",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cubec-ebike-top-zustand-1137591019/",
+  "price": 500.0,
+  "entfernung_km": 47.6,
+  "ort": "Schwanenstadt",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Cube",
+   "modell": "Reaction Hybrid (Variante unbekannt)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine groben sichtbar, Gebrauchsspuren am Rahmen",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Rahmen ähnelt Cube Reaction Hybrid, Variante, Akku und Baujahr nicht erkennbar; Akku-Zustand nur Verkäuferangabe."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
