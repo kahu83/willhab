@@ -23823,5 +23823,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1738548207": {
+  "id": "1738548207",
+  "erfasst": "2026-12-05 09:33",
+  "geprueft": "2026-12-05 09:33",
+  "title": "E Bike Jeep 27.5\" - NEU - Jugendfahrrad - 0 km",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-jeep-27-5-neu-jugendfahrrad-0-km-1738548207/",
+  "price": 1200.0,
+  "entfernung_km": 73.9,
+  "ort": "Münzkirchen",
+  "zustand": "Neu",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Jeep",
+   "modell": "MHR 7002 (Mountain E-Bike, Hardtail, 48 cm, gelb)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 375,
+   "uvp_eur": null,
+   "laufleistung_km": 0,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Jeep MHR 7002 mit Xiongda-250-W-Heckmotor (40 Nm) und 374 Wh Akku laut Hersteller; Modelljahr widersprüchlich (2021/2022), keine UVP gefunden, Privatverkauf ohne Garantie."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
