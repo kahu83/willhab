@@ -23104,5 +23104,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1227721799": {
+  "id": "1227721799",
+  "erfasst": "2026-12-05 01:09",
+  "geprueft": "2026-12-05 01:09",
+  "title": "E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1227721799/",
+  "price": 499.0,
+  "entfernung_km": 92.5,
+  "ort": "Traisen",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt (Fischer vermutet, nicht bestätigt)",
+   "modell": "unbekannt (Trekking-E-Bike Herren, 28 Zoll)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine groben Schäden sichtbar, leichte Gebrauchsspuren am Lack",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Marke und Modell nicht sicher erkennbar, Motor scheint im Vorderrad zu sitzen und passt nicht zum typischen Fischer-Hinterradmotor, daher Verkäuferangaben und Modellbezeichnung vor Kauf klären."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
