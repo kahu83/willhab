@@ -24114,5 +24114,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1679224397": {
+  "id": "1679224397",
+  "erfasst": "2026-12-05 10:39",
+  "geprueft": "2026-12-05 10:39",
+  "title": "E- Bike Garadi 2 Akkus Ladestation wenig gebraucht. Letzter Preis n. p.2500",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-garadi-2-akkus-ladestation-wenig-gebraucht-letzter-preis-n-p-2500-1679224397/",
+  "price": 250.0,
+  "entfernung_km": 157.9,
+  "ort": "Spittal an der Drau",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Gazelle (vermutet, nicht sicher lesbar)",
+   "modell": "unbekannt (Titel: Garadi)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Modell und Motor sind auf den Fotos nicht eindeutig erkennbar, und der Titelpreis (2500) weicht vom Inseratspreis (250 €) ab; vor dem Kauf Modell, Akku-Kapazität, Kilometerstand und Motorlogo beim Verkäufer prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
