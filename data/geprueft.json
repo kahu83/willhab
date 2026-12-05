@@ -25088,5 +25088,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1427818060": {
+  "id": "1427818060",
+  "erfasst": "2026-12-05 20:59",
+  "geprueft": "2026-12-05 20:59",
+  "title": "Elektro Fahrrad | E Bike | 12 ah",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektro-fahrrad-e-bike-12-ah-1427818060/",
+  "price": 525.0,
+  "entfernung_km": 147.3,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (Fotos ähneln Fuji E-Nevada 27.5 2.1, nicht bestätigt)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutigen auf Fotos erkennbar; Bilder unvollständig",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Modell, Motor, Akkuspannung und Kilometerstand sind nicht belegt; der Preis von 525 € liegt weit unter dem Referenzmodell und das Screenshot-Foto stammt möglicherweise von einem Händler."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
