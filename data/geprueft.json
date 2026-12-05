@@ -24658,5 +24658,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "819801169": {
+  "id": "819801169",
+  "erfasst": "2026-12-05 15:25",
+  "geprueft": "2026-12-05 15:25",
+  "title": "E-Bike Akku, 36V 12.8Ah, LG cells, used, without charger. Price: 100 EUR VB.",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-akku-36v-12-8ah-lg-cells-used-without-charger-price-100-eur-vb-819801169/",
+  "price": 100.0,
+  "entfernung_km": 137.3,
+  "ort": "Graz",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (nur Akku, E-Bike-Modell nicht erkennbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 460.8,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Gebrauchsspuren und Verschmutzung, Typenschild teils schwer lesbar; keine Risse oder Auslaufspuren erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Es handelt sich nur um den Akku (36V, 12,8Ah, LG-Zellen laut Aufdruck); Fahrradmodell, Motor und Laufleistung sind aus den Fotos nicht ermittelbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
