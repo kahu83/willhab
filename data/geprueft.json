@@ -24519,5 +24519,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "884856442": {
+  "id": "884856442",
+  "erfasst": "2026-12-05 14:03",
+  "geprueft": "2026-12-05 14:03",
+  "title": "Drive City Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/drive-city-bike-884856442/",
+  "price": 220.0,
+  "entfernung_km": 141.9,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Drive (laut Inserat, nicht auf Fotos bestätigt)",
+   "modell": "City Bike (Modell unbekannt, 26 Zoll Damenrad mit Kettenschaltung)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine eindeutigen Schäden erkennbar, nur normale Gebrauchsspuren vermutet",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Die Fotos zeigen ein nicht-elektrisches Citybike ohne Motor, Akku oder Display, obwohl das Inserat den Begriff City Bike verwendet, und die Angaben zu Marke und Modell lassen sich nicht bestätigen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
