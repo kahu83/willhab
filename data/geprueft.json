@@ -23899,5 +23899,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1679920909": {
+  "id": "1679920909",
+  "erfasst": "2026-12-05 10:01",
+  "geprueft": "2026-12-05 10:01",
+  "title": "25KM und 10.5 Zoll",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/25km-und-10-5-zoll-1679920909/",
+  "price": 420.0,
+  "entfernung_km": 151.8,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2023,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Xiaomi",
+   "modell": "Electric Scooter 4 Ultra",
+   "modelljahr": 2023,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 561,
+   "uvp_eur": 999,
+   "laufleistung_km": 44,
+   "schaeden": "Keine eindeutigen Schäden erkennbar; leichte Gebrauchsspuren am Trittbrett und Rahmen möglich",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Verkäufer nennt 2024, Quellen sprechen für 2023; Laufleistung 44 km nur laut Verkäufertext ohne Kilometerfoto, Akku 612 Wh in einer Quelle abweichend."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
