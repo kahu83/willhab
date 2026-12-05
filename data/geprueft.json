@@ -23180,5 +23180,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1994210516": {
+  "id": "1994210516",
+  "erfasst": "2026-12-05 05:59",
+  "geprueft": "2026-12-05 05:59",
+  "title": "E moped",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-moped-1994210516/",
+  "price": 900.0,
+  "entfernung_km": 145.7,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-05",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Ikely (laut Akku-Aufkleber, nicht sicher lesbar)",
+   "modell": "unbekannt",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Akku staubig und verkratzt, Kabel und Stecker verschmutzt",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Nur Akku und Ladegerät sichtbar, Modell, Wh und Kilometerstand nicht erkennbar; Angebot vor Kauf mit Typenschild und Ladetest prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
