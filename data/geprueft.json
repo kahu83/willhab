@@ -25455,5 +25455,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1070138944": {
+  "id": "1070138944",
+  "erfasst": "2026-12-06 08:27",
+  "geprueft": "2026-12-06 08:27",
+  "title": "KTM Macina Sport CX5 Gr. 51",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-sport-cx5-gr-51-1070138944/",
+  "price": 1099.0,
+  "entfernung_km": 27.1,
+  "ort": "Linz",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-06",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Macina Sport CX5 (Variante unklar, Gr. 51)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": 2944,
+   "schaeden": "Kratzer am Oberrohr durch Schuhe, kleiner Knick an beiden Seiten des vorderen Schutzblechs",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Modelljahr und Variante nicht eindeutig bestimmbar, Laufleistung auf dem Display-Foto nicht lesbar, Rad gehört einer Dritten und sollte vor Kauf geprüft werden."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
