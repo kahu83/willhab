@@ -25303,5 +25303,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1806410188": {
+  "id": "1806410188",
+  "erfasst": "2026-12-06 07:31",
+  "geprueft": "2026-12-06 07:31",
+  "title": "KTM Cento 10 P5 - Frischer Service! - E-Bike - EBike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-cento-10-p5-frischer-service-e-bike-ebike-1806410188/",
+  "price": 899.0,
+  "entfernung_km": 102.1,
+  "ort": "Handenberg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-06",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr 2016 vor 2019",
+  "defekt": false,
+  "jahr": 2016,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Cento 10 P5 (Deore XT)",
+   "modelljahr": 2016,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line",
+   "akku_wh": 500,
+   "uvp_eur": 2899,
+   "laufleistung_km": 5067,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Fotos zeigen Bosch Performance Line mit PowerPack 500 und KTM Cento 10 P5; Modelljahr 2016 ist aus der Ausstattung abgeleitet, im Inserat nicht genannt, und der Preis gilt für ein Damenmodell."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
