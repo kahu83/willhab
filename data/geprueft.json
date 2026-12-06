@@ -26059,5 +26059,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1617644810": {
+  "id": "1617644810",
+  "erfasst": "2026-12-06 11:40",
+  "geprueft": "2026-12-06 11:40",
+  "title": "Verkaufe E-Bike Storck",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-e-bike-storck-1617644810/",
+  "price": 499.0,
+  "entfernung_km": 105.5,
+  "ort": "Hallein",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-06",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Storck",
+   "modell": "e:rebel (vermutlich, nicht eindeutig bestätigt)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 636,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "leichte Gebrauchsspuren, Verschmutzung an Reifen und Rahmen; keine groben Schäden auf den Fotos erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Storck-Hardtail in Weiß mit Continental-Tretlagermotor und Unterrohrakku, Modell e:rebel nur wahrscheinlich; Laufleistung und Modelljahr fehlen, Verkäuferangabe „neuwertig“ widerspricht „gebraucht“."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
