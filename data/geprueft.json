@@ -26386,5 +26386,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "916302597": {
+  "id": "916302597",
+  "erfasst": "2026-12-06 14:04",
+  "geprueft": "2026-12-06 14:04",
+  "title": "Scott SUB 20 E-Bike - 28 Zoll - In gutem Zustand",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/scott-sub-20-e-bike-28-zoll-in-gutem-zustand-916302597/",
+  "price": 390.0,
+  "entfernung_km": 165.2,
+  "ort": "Villach",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-06",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Scott",
+   "modell": "SUB 20 (Variante unbekannt, laut Verkäufer Bosch-E-Bike-Ausstattung, Größe L)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line",
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Leichte Gebrauchsspuren an Pedal und Kurbelbereich; keine gravierenden Schäden erkennbar",
+   "sicherheit": "niedrig",
+   "quelle": "Verkäufertext",
+   "notiz": "Motor, Akku und Display sind auf den Fotos nicht sichtbar; die Bosch-1.-Generation-Angabe ließ sich mangels passender Spezifikation nicht prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
