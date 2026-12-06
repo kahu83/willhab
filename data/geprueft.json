@@ -25417,5 +25417,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1465697026": {
+  "id": "1465697026",
+  "erfasst": "2026-12-06 08:17",
+  "geprueft": "2026-12-06 08:17",
+  "title": "E-Bike Leader Fox",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-leader-fox-1465697026/",
+  "price": 180.0,
+  "entfernung_km": 105.3,
+  "ort": "Waidhofen an der Thaya",
+  "zustand": "Defekt",
+  "online_seit": "2026-12-06",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Leader",
+   "modell": "Leader Fox (Variante unklar, vermutlich Hinterradmotor-Modell)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Hinterradmotor laut Verkäufer defekt (summt, keine Unterstützung); keine offensichtlichen Rahmen- oder Lackschäden auf den Fotos",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Modell nicht eindeutig aus den Fotos bestimmbar, Motor laut Verkäufer defekt, Bafang-Heckmotor nur vermutet, nicht belegt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
