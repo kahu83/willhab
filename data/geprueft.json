@@ -25920,5 +25920,43 @@
   "zustand_notizen": [],
   "rabatt_pct": -30,
   "thumb": true
+ },
+ "1543312903": {
+  "id": "1543312903",
+  "erfasst": "2026-12-06 10:09",
+  "geprueft": "2026-12-06 10:09",
+  "title": "KTM Macina",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-1543312903/",
+  "price": 750.0,
+  "entfernung_km": 52.0,
+  "ort": "Regau",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-06",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Macina Joy 9 A4 (Trapez)",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line",
+   "akku_wh": 400,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Mittelmotor-Modell der Macina Joy Reihe mit Bosch Active Line und 400-Wh-Akku; Verkäuferangabe „Leistungserhöhung auf 500 W“ ist rechtlich zu prüfen, da sie die 250-W-Grenze überschreiten kann."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
