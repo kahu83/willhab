@@ -25202,5 +25202,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2023704391": {
+  "id": "2023704391",
+  "erfasst": "2026-12-06 04:42",
+  "geprueft": "2026-12-06 04:42",
+  "title": "LeaderFox E-MTB 27,5\"",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/leaderfox-e-mtb-27-5-2023704391/",
+  "price": 1000.0,
+  "entfernung_km": 76.7,
+  "ort": "Weitra",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-06",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "LeaderFox",
+   "modell": "unbekannt (Leader Fox Hardtail 27,5\", 540 Wh; Typ nicht eindeutig erkennbar)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": 540,
+   "uvp_eur": null,
+   "laufleistung_km": 2310,
+   "schaeden": "Gebrauchsspuren am Rahmen, leicht abgenutzter Bremshebel, Gebrauchsspuren an der Felge",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Motor laut Spezifikation vermutlich Bafang, auf den Fotos nicht sichtbar; Modell und Baujahr nicht sicher bestimmbar, Angaben sollten vor dem Kauf geprüft werden."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
