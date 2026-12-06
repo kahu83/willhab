@@ -25240,5 +25240,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1578069064": {
+  "id": "1578069064",
+  "erfasst": "2026-12-06 06:46",
+  "geprueft": "2026-12-06 06:46",
+  "title": "E-Scooter zwei Sitzer Akku Defekt",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-scooter-zwei-sitzer-akku-defekt-1578069064/",
+  "price": 250.0,
+  "entfernung_km": 138.4,
+  "ort": "Graz",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-06",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar",
+  "defekt": true,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt (türkiser 2-Sitzer E-Scooter mit Pedalen und Vorderkorb)",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Akkus laut Verkäufer defekt; Trittbrett stark verschmutzt und abgenutzt; Kabel am Lenker unordentlich verlegt",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Modell nicht identifizierbar, Akkus defekt und ein Lithium-Umbau mit unbekannter Elektronik ist ein Sicherheitsrisiko, daher Vorsicht und Prüfung vor dem Kauf."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
