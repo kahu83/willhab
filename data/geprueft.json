@@ -25493,5 +25493,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1136441617": {
+  "id": "1136441617",
+  "erfasst": "2026-12-06 08:36",
+  "geprueft": "2026-12-06 08:36",
+  "title": "E-Bike KTM Amparo 8",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-amparo-8-1136441617/",
+  "price": 565.0,
+  "entfernung_km": 57.9,
+  "ort": "Waldkirchen am Wesen",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-06",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Panasonic",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Amparo 8 (Citybike, Tiefeinstieg, Panasonic-Mittelmotor; Variante Nabenschaltung oder Rücktritt nicht eindeutig)",
+   "modelljahr": null,
+   "motor_hersteller": "Panasonic",
+   "bosch_linie": null,
+   "akku_wh": 540,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Rahmenschriftzug und Mittelmotor passen zum KTM Amparo 8 mit Panasonic-Antrieb; Modelljahr, Akkukapazität und Kilometerstand sind nicht eindeutig belegt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
