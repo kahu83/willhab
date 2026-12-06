@@ -26348,5 +26348,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "795166320": {
+  "id": "795166320",
+  "erfasst": "2026-12-06 13:36",
+  "geprueft": "2026-12-06 13:36",
+  "title": "E Bike neuwertig",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-neuwertig-795166320/",
+  "price": 450.0,
+  "entfernung_km": 105.0,
+  "ort": "Salzburg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-06",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Prophete",
+   "modell": "Geniesser ESC 3200 28\"",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "keine sichtbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Modell laut Spezifikationsblatt auf Foto identifiziert, aber Motor (vermutlich Vorderradnabenmotor, nicht Bosch), Akku-Wh und Baujahr sind nicht sicher lesbar; Laufleistung fehlt, daher vor Kauf Display-km-Stand, Akkuzustand und Probefahrt prüfen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
