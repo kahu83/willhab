@@ -1,10 +1,10 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-06 06:09
+Stand: 2026-12-06 12:13
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
-| [1027990912](fahrraeder/1027990912.md) | PV Module | 500 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
+| [1027990912](fahrraeder/1027990912.md) | PV Module | 500 € | ? | geloescht | 21.10.2026 | 05.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1480865355](fahrraeder/1480865355.md) | (reserviert) PV Module | 10 € | ? | geloescht | 21.11.2026 | 05.01.2027 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1108386954](fahrraeder/1108386954.md) | Europaletten 120x80 cm | 12 € | ? | verfuegbar | 24.11.2026 | 08.01.2027 | Baustoffe › Europaletten |
 | [1061180634](fahrraeder/1061180634.md) | Fenster weis kf410 113,5x121,5 | 175 € | ? | verfuegbar | 24.11.2026 | 08.01.2027 | Fenster / Türen › Fenster |
@@ -60,7 +60,7 @@ Stand: 2026-12-06 06:09
 | [945485276](fahrraeder/945485276.md) | Hoval CombiVal WPER (300) - Brauchwasser-Wärmepump | 250 € | ? | verfuegbar | 26.10.2026 | 10.12.2026 | Heizung / Öfen / Klima › Boiler |
 | [1174080062](fahrraeder/1174080062.md) | Wärmepumpe für Schwimmbad | 50 € | ? | verfuegbar | 02.11.2026 | 17.12.2026 | Pools / Biotope › Heizungen |
 | [1022737853](fahrraeder/1022737853.md) |  | ? | ? | geloescht | – | – |  |
-| [1682701657](fahrraeder/1682701657.md) | Fox 36 Rhythm 160mm 29 Zoll | 89 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
+| [1682701657](fahrraeder/1682701657.md) | Fox 36 Rhythm 160mm 29 Zoll | 89 € | ? | geloescht | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1553002343](fahrraeder/1553002343.md) | (verkauft) Cane Creek Helm Mk2 Air 29" Boost 160mm | 222 € | ? | geloescht | 25.10.2026 | 09.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1544143603](fahrraeder/1544143603.md) | Race Face Getta Grip Fahrrad Griffe | 10 € | ? | geloescht | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1272049794](fahrraeder/1272049794.md) | Griffe RACEFACE Getta Grip 33 schwarz/ kashmoney 1 | 18 € | ? | geloescht | 18.10.2026 | 02.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
