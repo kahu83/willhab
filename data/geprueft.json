@@ -25733,5 +25733,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1348685869": {
+  "id": "1348685869",
+  "erfasst": "2026-12-06 09:23",
+  "geprueft": "2026-12-06 09:23",
+  "title": "Geero 2 E-Bike Original-Comfort \"Vinyl\" inkl. Zubehör",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/geero-2-e-bike-original-comfort-vinyl-inkl-zubehoer-1348685869/",
+  "price": 980.0,
+  "entfernung_km": 152.8,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-06",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2022,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Geero",
+   "modell": "Geero 2 Original Comfort Vinyl",
+   "modelljahr": 2022,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 444,
+   "uvp_eur": 2990,
+   "laufleistung_km": null,
+   "schaeden": "leichte Gebrauchsspuren am Sattel, helle Flecken am Vorderrad (nicht eindeutig)",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Hinterradnabenmotor BOS Bikee Open Speed 250 W (Spitze 600 W), 444 Wh Akku im Unterrohr; Verkäufer-UVP von 1674 € widerspricht dem Herstellerpreis von 2.990 €, Laufleistung fehlt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
