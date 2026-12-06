@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-05 23:58
+Stand: 2026-12-06 06:09
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Stand: 2026-12-05 23:58
 | [2070478762](fahrraeder/2070478762.md) | (verkauft) Victron Energy MultiPlus-II 48/5000/70 | 549 € | ? | verkauft | 17.10.2026 | 01.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1065755357](fahrraeder/1065755357.md) | Solarkabel H1Z2Z2-K 4mm für Photovoltaik Anlagen n | 1 € | ? | verfuegbar | 12.11.2026 | 27.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1956516279](fahrraeder/1956516279.md) | Neue Lifepo4 16,3kWh 52V LiFePO4 - Batterie - inkl | 1.550 € | ? | geloescht | 01.10.2026 | 30.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
-| [1942696663](fahrraeder/1942696663.md) | Victron SmartSolar MPPT 250/100-Tr VE. Can - NEU / | 450 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
+| [1942696663](fahrraeder/1942696663.md) | Victron SmartSolar MPPT 250/100-Tr VE. Can - NEU / | 450 € | ? | geloescht | 21.10.2026 | 05.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1212347001](fahrraeder/1212347001.md) | Adapterwinkel M10 | 2 € | ? | verfuegbar | 15.11.2026 | 30.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1083134844](fahrraeder/1083134844.md) | Wechselrichter und 70 Stk PV-Module | 1.400 € | ? | geloescht | 13.10.2026 | 27.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [848646332](fahrraeder/848646332.md) | PV Speicher Taico LiFePO4 20,48kWh Batterie Module | 2.500 € | ? | verfuegbar | 08.11.2026 | 23.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
@@ -62,7 +62,7 @@ Stand: 2026-12-05 23:58
 | [1022737853](fahrraeder/1022737853.md) |  | ? | ? | geloescht | – | – |  |
 | [1682701657](fahrraeder/1682701657.md) | Fox 36 Rhythm 160mm 29 Zoll | 89 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1553002343](fahrraeder/1553002343.md) | (verkauft) Cane Creek Helm Mk2 Air 29" Boost 160mm | 222 € | ? | geloescht | 25.10.2026 | 09.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
-| [1544143603](fahrraeder/1544143603.md) | Race Face Getta Grip Fahrrad Griffe | 10 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
+| [1544143603](fahrraeder/1544143603.md) | Race Face Getta Grip Fahrrad Griffe | 10 € | ? | geloescht | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1272049794](fahrraeder/1272049794.md) | Griffe RACEFACE Getta Grip 33 schwarz/ kashmoney 1 | 18 € | ? | geloescht | 18.10.2026 | 02.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1971233514](fahrraeder/1971233514.md) | Fahrrad Lenkergriff | 10 € | ? | verfuegbar | 28.10.2026 | 12.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1232918401](fahrraeder/1232918401.md) | Diamant E-Bike mit Bosch-Akku - für Bastler / Repa | 269 € | ? | geloescht | 01.11.2026 | 16.12.2026 | Fahrräder › E-Bikes |
@@ -72,7 +72,7 @@ Stand: 2026-12-05 23:58
 | [1347028291](fahrraeder/1347028291.md) | 12 Fach Kassette NEU für XD Freilauf | 55 € | ? | verfuegbar | 30.10.2026 | 14.12.2026 | Fahrrad Ersatzteile / Zubehör › Kettenblätter / Ketten / Schaltungen |
 | [1143798288](fahrraeder/1143798288.md) | (verkauft) Akku 750 Power Tube von Bosch | 240 € | ? | geloescht | 13.10.2026 | 27.11.2026 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
 | [1884412009](fahrraeder/1884412009.md) | (verkauft) Specialized Woman's Turbo Levo Short Tr | 1.100 € | ? | verkauft | 25.10.2026 | 09.12.2026 | Fahrräder › E-Bikes |
-| [993291035](fahrraeder/993291035.md) | KTM Macina Kapoho 7973 - 750 Wh | Jahresservice ne | 1.890 € | 5100 km | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrräder › E-Bikes |
+| [993291035](fahrraeder/993291035.md) | KTM Macina Kapoho 7973 - 750 Wh | Jahresservice ne | 1.890 € | 5100 km | geloescht | 21.10.2026 | 05.12.2026 | Fahrräder › E-Bikes |
 | [1594663858](fahrraeder/1594663858.md) | E Bike Batterie, Akku, Bosch Power Tube 625 | 210 € | ? | geloescht | 15.10.2026 | 29.11.2026 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
 | [1512313825](fahrraeder/1512313825.md) | Continental Mtb Reifen Xynotal | 25 € | ? | geloescht | 12.10.2026 | 26.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
 | [1993844725](fahrraeder/1993844725.md) | (verkauft) Neu Husqvarna BLi10 Akku, 2100 mAh, 36  | 60 € | ? | verkauft | 18.10.2026 | 02.12.2026 | Rasen- / Wiesenmäher › Rasenmähroboter |
@@ -96,7 +96,7 @@ Stand: 2026-12-05 23:58
 | [1281355307](fahrraeder/1281355307.md) | Fox 36 Rhythm 160mm | 160 € | ? | geloescht | 20.10.2026 | 04.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [792153108](fahrraeder/792153108.md) | (verkauft) Federgabel RockShox Lyrik Ultimate 29er | 180 € | ? | verkauft | 18.10.2026 | 02.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1446084012](fahrraeder/1446084012.md) | FOX 36 AWL HD Sport 29" 160mm RAIL 2.0 Federgabel | 189 € | ? | verfuegbar | 12.11.2026 | 27.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
-| [785575936](fahrraeder/785575936.md) | Kassette Shimano DEORE XT CS-M8000 11S (11:46T) | 40 € | ? | verfuegbar | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Kettenblätter / Ketten / Schaltungen |
+| [785575936](fahrraeder/785575936.md) | Kassette Shimano DEORE XT CS-M8000 11S (11:46T) | 40 € | ? | geloescht | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Kettenblätter / Ketten / Schaltungen |
 | [2049609737](fahrraeder/2049609737.md) | Dt Swiss Nabe 15x110 | 35 € | ? | geloescht | 11.10.2026 | 25.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
 | [1015599562](fahrraeder/1015599562.md) | e*thirteen (by The Hive) MTB Hinterradnabe - Boost | 40 € | ? | geloescht | 13.10.2026 | 27.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
 | [1123260343](fahrraeder/1123260343.md) | Evoc Protektor vest | 43 € | ? | geloescht | 19.10.2026 | 03.12.2026 | Fahrradbekleidung › Fahrrad Protektoren |
