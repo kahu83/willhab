@@ -26310,5 +26310,43 @@
   "zustand_notizen": [],
   "rabatt_pct": 10,
   "thumb": true
+ },
+ "1954711185": {
+  "id": "1954711185",
+  "erfasst": "2026-12-06 13:18",
+  "geprueft": "2026-12-06 13:18",
+  "title": "E-Bike Raleigh Dover Lite Premium, Nabe hinten und Akku Neu",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-raleigh-dover-lite-premium-nabe-hinten-und-akku-neu-1954711185/",
+  "price": 333.0,
+  "entfernung_km": 29.5,
+  "ort": "Eberstalzell",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-06",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Panasonic",
+  "defekt": false,
+  "jahr": 2011,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Raleigh",
+   "modell": "Dover Lite Premium",
+   "modelljahr": 2011,
+   "motor_hersteller": "Panasonic",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Keine klar sichtbaren Schäden auf den Fotos; Rahmenkratzer nicht sicher erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell laut Text und Spezifikation, Modelljahr 2011 nicht durch Fotos bestätigt; Panasonic-Motor laut Vergleichsinseraten, Akkukapazität und Kilometerstand fehlen."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
