@@ -25278,5 +25278,30 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1875655391": {
+  "id": "1875655391",
+  "erfasst": "2026-12-06 07:13",
+  "geprueft": "2026-12-06 07:13",
+  "title": "Haibike 4.0 Full Seven Sduro",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-4-0-full-seven-sduro-1875655391/",
+  "price": 1100.0,
+  "entfernung_km": 146.1,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-06",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": 2018,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
