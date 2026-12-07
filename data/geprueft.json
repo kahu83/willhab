@@ -27109,8 +27109,8 @@
  },
  "1009683170": {
   "id": "1009683170",
-  "erfasst": "2026-12-07 10:55",
-  "geprueft": "2026-12-07 10:55",
+  "erfasst": "2026-12-07 11:00",
+  "geprueft": "2026-12-07 11:00",
   "title": "Akku für Ebike",
   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/akku-fuer-ebike-1009683170/",
   "price": 125.0,
@@ -27128,17 +27128,17 @@
   "motor_text": "",
   "vision": {
    "marke": "Unit Pack Power",
-   "modell": "48V 20Ah Li-Ion (Hailong A-Grade-Zelle), Akku-Pack",
+   "modell": "48V 20Ah Akku (Hailong, A-Grade-Zelle, Hailong-Li-Ionen, Ladegerät und Halterung inklusive)",
    "modelljahr": null,
    "motor_hersteller": "unbekannt",
    "bosch_linie": null,
    "akku_wh": 960,
    "uvp_eur": 251,
    "laufleistung_km": null,
-   "schaeden": "",
-   "sicherheit": "mittel",
+   "schaeden": "Keine auf den Fotos erkennbar, da nur Produktbilder gezeigt werden und der Zustand ungeprüft ist",
+   "sicherheit": "niedrig",
    "quelle": "Foto",
-   "notiz": "Angebot ist ein gebrauchter Ersatzakku (nicht E-Bike), Fotos wirken wie Amazon-Produktbilder; Variante (36V/48V/52V, 20 oder 25Ah) vor Kauf klären und Zustand per Messung prüfen lassen."
+   "notiz": "Gebrauchter Li-Ionen-Akku ohne echte Fotos des Exemplars und ohne Zellprüfung; der Preis von 251,09 € ist ein Amazon-Preis und keine verifizierte UVP."
   },
   "calc": null,
   "zustand_notizen": [],
