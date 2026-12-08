@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-08 18:14
+Stand: 2026-12-08 18:38
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
