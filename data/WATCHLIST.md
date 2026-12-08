@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-08 06:36
+Stand: 2026-12-08 12:12
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -44,7 +44,7 @@ Stand: 2026-12-08 06:36
 | [1989310455](fahrraeder/1989310455.md) | Delonghi Pinguino Klimagerät - mobile Klimaanlage | 160 € | ? | geloescht | 23.10.2026 | 07.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [1704689076](fahrraeder/1704689076.md) | Mobiles Klimagerät | 50 € | ? | geloescht | 27.10.2026 | 11.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [1709407410](fahrraeder/1709407410.md) | Mobiles Klimagerät SHE-KL18071F | 39 € | ? | geloescht | 20.10.2026 | 04.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
-| [1056701095](fahrraeder/1056701095.md) | Alu L-Profil 40x40x4mm, 2090mm lang, mit Langlöche | 3 € | ? | verfuegbar | 31.10.2026 | 15.12.2026 | Eisenwaren › Beschläge / Scharniere |
+| [1056701095](fahrraeder/1056701095.md) | Ca. 200 Stk. Alu L-Profil 40x40x4mm, 2090mm lang,  | 3 € | ? | verfuegbar | 31.10.2026 | 15.12.2026 | Eisenwaren › Beschläge / Scharniere |
 | [1478073983](fahrraeder/1478073983.md) | Photovoltaik Module | 10 € | ? | geloescht | 11.10.2026 | 25.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1600298448](fahrraeder/1600298448.md) | PV-Speicher 16,5kWh inkl. Wechselrichter - mit jed | 3.700 € | ? | verfuegbar | 06.11.2026 | 21.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1963653403](fahrraeder/1963653403.md) |  | ? | ? | geloescht | – | – |  |
