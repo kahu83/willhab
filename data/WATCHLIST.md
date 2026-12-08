@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-07 18:12
+Stand: 2026-12-08 06:06
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Stand: 2026-12-07 18:12
 | [879678562](fahrraeder/879678562.md) | PV Speicher 4480 wh Balkon Kraftwerk 2 Speicher | 400 € | ? | geloescht | 14.10.2026 | 28.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [950132080](fahrraeder/950132080.md) | Boombell Swingbell Pro20 - verstellbare Kettlebell | 119 € | ? | verfuegbar | 10.11.2026 | – | Fitnessgeräte › Hantel / Gewichte |
 | [1851677936](fahrraeder/1851677936.md) | Kettlebell 12 kg gummiert | 30 € | ? | geloescht | 22.11.2026 | 06.01.2027 | Fitnessgeräte › Hantel / Gewichte |
-| [2018317430](fahrraeder/2018317430.md) | Kettlebell Kugelhantel verstellbar bis 5 kg NEU | 15 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Fitnessgeräte › Hantel / Gewichte |
+| [2018317430](fahrraeder/2018317430.md) | Kettlebell Kugelhantel verstellbar bis 5 kg NEU | 15 € | ? | geloescht | 23.10.2026 | 07.12.2026 | Fitnessgeräte › Hantel / Gewichte |
 | [845413132](fahrraeder/845413132.md) | (verkauft) Kuggelhantel | 10 € | ? | verkauft | 22.11.2026 | 06.01.2027 | Fitnessgeräte › Hantel / Gewichte |
 | [1234820432](fahrraeder/1234820432.md) | (verkauft) Verstellbare Kettlebell | 40 € | ? | verkauft | 18.11.2026 | 02.01.2027 | Fitnessgeräte › Hantel / Gewichte |
 | [1579063708](fahrraeder/1579063708.md) | Mono-Split-Klimagerät_Lagerabverkauf AUX-C-Smart S | 599 € | ? | verfuegbar | 15.12.2025 | – | Klimageräte / Ventilatoren › Klimageräte |
@@ -41,7 +41,7 @@ Stand: 2026-12-07 18:12
 | [2005448648](fahrraeder/2005448648.md) | Verkaufe beide meiner TRP Scheibenbremsen | 100 € | ? | geloescht | 17.10.2026 | 01.12.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
 | [2043930230](fahrraeder/2043930230.md) | Bosch Performance Cx Race Smart System | 430 € | ? | verfuegbar | 25.10.2026 | 09.12.2026 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
 | [1362936925](fahrraeder/1362936925.md) |  | ? | ? | geloescht | – | – |  |
-| [1989310455](fahrraeder/1989310455.md) | Delonghi Pinguino Klimagerät - mobile Klimaanlage | 160 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
+| [1989310455](fahrraeder/1989310455.md) | Delonghi Pinguino Klimagerät - mobile Klimaanlage | 160 € | ? | geloescht | 23.10.2026 | 07.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [1704689076](fahrraeder/1704689076.md) | Mobiles Klimagerät | 50 € | ? | geloescht | 27.10.2026 | 11.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [1709407410](fahrraeder/1709407410.md) | Mobiles Klimagerät SHE-KL18071F | 39 € | ? | geloescht | 20.10.2026 | 04.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [1056701095](fahrraeder/1056701095.md) | Alu L-Profil 40x40x4mm, 2090mm lang, mit Langlöche | 3 € | ? | verfuegbar | 31.10.2026 | 15.12.2026 | Eisenwaren › Beschläge / Scharniere |
@@ -77,7 +77,7 @@ Stand: 2026-12-07 18:12
 | [1512313825](fahrraeder/1512313825.md) | Continental Mtb Reifen Xynotal | 25 € | ? | geloescht | 12.10.2026 | 26.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
 | [1993844725](fahrraeder/1993844725.md) | (verkauft) Neu Husqvarna BLi10 Akku, 2100 mAh, 36  | 60 € | ? | verkauft | 18.10.2026 | 02.12.2026 | Rasen- / Wiesenmäher › Rasenmähroboter |
 | [1026015672](fahrraeder/1026015672.md) | Specialized Laufradsatz 29 Boost | 140 € | ? | geloescht | 12.10.2026 | 26.11.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
-| [1595605679](fahrraeder/1595605679.md) | Schwimmender Delfin aus Aruba wasserfest Outdoor D | 40 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Gartenmöbel / Griller / Dekoration › Gartendekoration |
+| [1595605679](fahrraeder/1595605679.md) | Schwimmender Delfin aus Aruba wasserfest Outdoor D | 40 € | ? | geloescht | 23.10.2026 | 07.12.2026 | Gartenmöbel / Griller / Dekoration › Gartendekoration |
 | [1735054921](fahrraeder/1735054921.md) | Electrolux Klimaanlage Wärmepumpe Innen-und Außeng | 380 € | ? | verfuegbar | 04.11.2026 | 19.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [1724294682](fahrraeder/1724294682.md) | Klimagerät | 90 € | ? | geloescht | 18.10.2026 | 02.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [1509175543](fahrraeder/1509175543.md) |  | ? | ? | geloescht | – | – |  |
@@ -104,7 +104,7 @@ Stand: 2026-12-07 18:12
 | [1360694329](fahrraeder/1360694329.md) | (reserviert) Protektorenhose Wedze Größe L | 10 € | ? | geloescht | 14.11.2026 | 29.12.2026 | Fahrradbekleidung › Fahrrad Protektoren |
 | [1306119517](fahrraeder/1306119517.md) | SPARK Spoon 350 / 318 MTB Vorbau auch f. E-MTB | E | 40 € | ? | verfuegbar | 12.04.2026 | – | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [767746825](fahrraeder/767746825.md) | pv schienen | 8 € | ? | verfuegbar | 31.01.2024 | – | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
-| [1668369621](fahrraeder/1668369621.md) | Kabeldurchführung für welleternit für Photovoltaik | 2 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Heizung / Öfen / Klima › Heizgeräte / -kessel |
+| [1668369621](fahrraeder/1668369621.md) | Kabeldurchführung für welleternit für Photovoltaik | 2 € | ? | geloescht | 23.10.2026 | 07.12.2026 | Heizung / Öfen / Klima › Heizgeräte / -kessel |
 | [984417322](fahrraeder/984417322.md) | Vestwoods VE51200W 10,24kWh Photovoltaik Speicher  | 1.738 € | ? | verfuegbar | 17.09.2024 | – | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1102842939](fahrraeder/1102842939.md) | Hayes Dominion A4 Vorderrad Scheibenbremse schwarz | 139 € | ? | geloescht | 22.10.2026 | 06.12.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
 | [1524316357](fahrraeder/1524316357.md) |  | ? | ? | geloescht | – | – |  |
