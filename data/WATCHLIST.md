@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-08 06:06
+Stand: 2026-12-08 06:36
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -110,7 +110,7 @@ Stand: 2026-12-08 06:06
 | [1524316357](fahrraeder/1524316357.md) |  | ? | ? | geloescht | – | – |  |
 | [1198535571](fahrraeder/1198535571.md) | Audi A4 B7, B8, A6 4F, Mercedes W211, W212 Zubehör | 560 € | ? | verfuegbar | 27.02.2026 | – | Reifen / Felgen › Komplettradsätze |
 | [1966755018](fahrraeder/1966755018.md) | Mercedes benz w211 e270 cdi teile verkaufe preis i | 100 € | ? | verfuegbar | 28.10.2026 | 12.12.2026 | Karosserie › Zubehör / Einzelteile |
-| [1012290827](fahrraeder/1012290827.md) | Segelyacht V-Cat38 | 16.900 € | ? | verfuegbar | 23.10.2026 | 07.12.2026 | Segelboote / Segelyachten › Segelyachten |
+| [1012290827](fahrraeder/1012290827.md) | Segelyacht V-Cat38 | 16.900 € | ? | geloescht | 23.10.2026 | 07.12.2026 | Segelboote / Segelyachten › Segelyachten |
 | [188691416](fahrraeder/188691416.md) | Passgenauer Laderaumboden für Kleintransporter ab  | 70 € | ? | verfuegbar | 11.01.2017 | – | Transport / Trägersysteme › Kofferraumzubehör |
 | [1661872190](fahrraeder/1661872190.md) | Schindelhauer "Hannah" E-Bike (Größe S) - Bosch Mo | 750 € | 173 km | verfuegbar | 30.11.2026 | 14.01.2027 | Fahrräder › E-Bikes |
 | [1460483372](fahrraeder/1460483372.md) | Verkaufe neuwertiges KTM E-Bike größe 46 | 695 € | ? | verfuegbar | 30.11.2026 | 14.01.2027 | Fahrräder › E-Bikes |
