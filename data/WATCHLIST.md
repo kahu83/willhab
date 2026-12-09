@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-08 23:15
+Stand: 2026-12-09 06:06
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -51,7 +51,7 @@ Stand: 2026-12-08 23:15
 | [1647145300](fahrraeder/1647145300.md) | Dt swiss ex 471 laufrad mit mavic narbe | 90 € | ? | verfuegbar | 30.10.2026 | 14.12.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
 | [1531352589](fahrraeder/1531352589.md) | Magura MT5 4-Kolben Scheibenbremsen Set - MTB / E- | 69 € | ? | verfuegbar | 24.10.2026 | 08.12.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
 | [1707675383](fahrraeder/1707675383.md) | Marzocchi Z2 | 100 € | ? | verfuegbar | 06.11.2026 | 21.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
-| [2144651048](fahrraeder/2144651048.md) | RockShox 35 RL Federgabel - 29 Zoll / 150 mm | 90 € | ? | verfuegbar | 24.10.2026 | 08.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
+| [2144651048](fahrraeder/2144651048.md) | RockShox 35 RL Federgabel - 29 Zoll / 150 mm | 90 € | ? | geloescht | 24.10.2026 | 08.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1438058829](fahrraeder/1438058829.md) | Knieschoner Fox Launch Pro D30 + Handschuhe | 55 € | ? | geloescht | 14.10.2026 | 28.11.2026 | Fahrradbekleidung › Fahrrad Protektoren |
 | [1527084079](fahrraeder/1527084079.md) | Race Face Protektorenshirt Flank Core D30 in M | 35 € | ? | geloescht | 17.10.2026 | 01.12.2026 | Fahrradbekleidung › Fahrrad Protektoren |
 | [948228340](fahrraeder/948228340.md) |  | ? | ? | geloescht | – | – |  |
@@ -90,7 +90,7 @@ Stand: 2026-12-08 23:15
 | [1893915289](fahrraeder/1893915289.md) | (verkauft) KTM E-Bike Macina Sport | 950 € | ? | verkauft | 11.10.2026 | 25.11.2026 | Fahrräder › E-Bikes |
 | [1386434714](fahrraeder/1386434714.md) | KTM Kapoho 2973 | 2.000 € | ? | verfuegbar | 10.11.2026 | 25.12.2026 | Fahrräder › E-Bikes |
 | [1737466023](fahrraeder/1737466023.md) | (Verkauft) KTM Macina Kapoho 7973 - 750 Wh - eBike | 2.690 € | 642 km | verfuegbar | 12.09.2026 | – | Fahrräder › E-Bikes |
-| [1380923771](fahrraeder/1380923771.md) | Ktm Macina Ultimate II CXS | 850 € | 17482 km | verfuegbar | 24.10.2026 | 08.12.2026 | Fahrräder › E-Bikes |
+| [1380923771](fahrraeder/1380923771.md) | Ktm Macina Ultimate II CXS | 850 € | 17482 km | geloescht | 24.10.2026 | 08.12.2026 | Fahrräder › E-Bikes |
 | [1035676202](fahrraeder/1035676202.md) | Fahrrad Halterung | 15 € | ? | verfuegbar | 25.10.2026 | 09.12.2026 | Fahrrad Ersatzteile / Zubehör › Aufbewahrung |
 | [1390679874](fahrraeder/1390679874.md) | E Bike | 1.900 € | 4242 km | verfuegbar | 07.11.2026 | 22.12.2026 | Fahrräder › E-Bikes |
 | [1281355307](fahrraeder/1281355307.md) | Fox 36 Rhythm 160mm | 160 € | ? | geloescht | 20.10.2026 | 04.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
