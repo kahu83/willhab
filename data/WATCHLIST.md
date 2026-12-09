@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-09 06:06
+Stand: 2026-12-09 12:11
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -49,7 +49,7 @@ Stand: 2026-12-09 06:06
 | [1600298448](fahrraeder/1600298448.md) | PV-Speicher 16,5kWh inkl. Wechselrichter - mit jed | 3.700 € | ? | verfuegbar | 06.11.2026 | 21.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1963653403](fahrraeder/1963653403.md) |  | ? | ? | geloescht | – | – |  |
 | [1647145300](fahrraeder/1647145300.md) | Dt swiss ex 471 laufrad mit mavic narbe | 90 € | ? | verfuegbar | 30.10.2026 | 14.12.2026 | Fahrrad Ersatzteile / Zubehör › Reifen / Felgen / Schläuche |
-| [1531352589](fahrraeder/1531352589.md) | Magura MT5 4-Kolben Scheibenbremsen Set - MTB / E- | 69 € | ? | verfuegbar | 24.10.2026 | 08.12.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
+| [1531352589](fahrraeder/1531352589.md) | Magura MT5 4-Kolben Scheibenbremsen Set - MTB / E- | 69 € | ? | geloescht | 24.10.2026 | 08.12.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
 | [1707675383](fahrraeder/1707675383.md) | Marzocchi Z2 | 100 € | ? | verfuegbar | 06.11.2026 | 21.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [2144651048](fahrraeder/2144651048.md) | RockShox 35 RL Federgabel - 29 Zoll / 150 mm | 90 € | ? | geloescht | 24.10.2026 | 08.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [1438058829](fahrraeder/1438058829.md) | Knieschoner Fox Launch Pro D30 + Handschuhe | 55 € | ? | geloescht | 14.10.2026 | 28.11.2026 | Fahrradbekleidung › Fahrrad Protektoren |
