@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-09 12:11
+Stand: 2026-12-09 18:06
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -11,14 +11,14 @@ Stand: 2026-12-09 12:11
 | [945861125](fahrraeder/945861125.md) | Werk- und Spanntisch zu verkaufen | 19 € | ? | verfuegbar | 24.11.2026 | 08.01.2027 | Werkstatt / Ausstattung › Werkbänke |
 | [1884752704](fahrraeder/1884752704.md) | KTM Macina Pro Cross 625 | 900 € | 14000 km | verfuegbar | 22.11.2026 | 06.01.2027 | Fahrräder › E-Bikes |
 | [879678562](fahrraeder/879678562.md) | PV Speicher 4480 wh Balkon Kraftwerk 2 Speicher | 400 € | ? | geloescht | 14.10.2026 | 28.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
-| [950132080](fahrraeder/950132080.md) | Boombell Swingbell Pro20 - verstellbare Kettlebell | 119 € | ? | verfuegbar | 10.11.2026 | – | Fitnessgeräte › Hantel / Gewichte |
+| [950132080](fahrraeder/950132080.md) | X-Mas Deal Boombell Swingbell Pro20 - verstellbare | 119 € | ? | verfuegbar | 10.11.2026 | – | Fitnessgeräte › Hantel / Gewichte |
 | [1851677936](fahrraeder/1851677936.md) | Kettlebell 12 kg gummiert | 30 € | ? | geloescht | 22.11.2026 | 06.01.2027 | Fitnessgeräte › Hantel / Gewichte |
 | [2018317430](fahrraeder/2018317430.md) | Kettlebell Kugelhantel verstellbar bis 5 kg NEU | 15 € | ? | geloescht | 23.10.2026 | 07.12.2026 | Fitnessgeräte › Hantel / Gewichte |
 | [845413132](fahrraeder/845413132.md) | (verkauft) Kuggelhantel | 10 € | ? | verkauft | 22.11.2026 | 06.01.2027 | Fitnessgeräte › Hantel / Gewichte |
 | [1234820432](fahrraeder/1234820432.md) | (verkauft) Verstellbare Kettlebell | 40 € | ? | verkauft | 18.11.2026 | 02.01.2027 | Fitnessgeräte › Hantel / Gewichte |
 | [1579063708](fahrraeder/1579063708.md) | Mono-Split-Klimagerät_Lagerabverkauf AUX-C-Smart S | 599 € | ? | verfuegbar | 15.12.2025 | – | Klimageräte / Ventilatoren › Klimageräte |
 | [856901017](fahrraeder/856901017.md) | HEIKO Split Klimaanlage Aktion ! | 400 € | ? | verfuegbar | 11.10.2026 | 10.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
-| [790634680](fahrraeder/790634680.md) | Bosch PowerTube 625 E-Bike-Akku | 250 € | ? | verfuegbar | 17.11.2026 | 01.01.2027 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
+| [790634680](fahrraeder/790634680.md) | Bosch PowerTube 625 E-Bike-Akku | 200 € | ? | verfuegbar | 17.11.2026 | 01.01.2027 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
 | [2070478762](fahrraeder/2070478762.md) | (verkauft) Victron Energy MultiPlus-II 48/5000/70 | 549 € | ? | verkauft | 17.10.2026 | 01.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1065755357](fahrraeder/1065755357.md) | Solarkabel H1Z2Z2-K 4mm für Photovoltaik Anlagen n | 1 € | ? | verfuegbar | 12.11.2026 | 27.12.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
 | [1956516279](fahrraeder/1956516279.md) | Neue Lifepo4 16,3kWh 52V LiFePO4 - Batterie - inkl | 1.550 € | ? | geloescht | 01.10.2026 | 30.11.2026 | Haus / Bauen › Photovoltaik / Solar / Erneuerbare Energien |
