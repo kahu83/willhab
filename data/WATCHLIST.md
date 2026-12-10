@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-10 06:10
+Stand: 2026-12-10 12:07
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -114,3 +114,4 @@ Stand: 2026-12-10 06:10
 | [188691416](fahrraeder/188691416.md) | Passgenauer Laderaumboden für Kleintransporter ab  | 70 € | ? | verfuegbar | 11.01.2017 | – | Transport / Trägersysteme › Kofferraumzubehör |
 | [1661872190](fahrraeder/1661872190.md) | Schindelhauer "Hannah" E-Bike (Größe S) - Bosch Mo | 750 € | 173 km | verfuegbar | 30.11.2026 | 14.01.2027 | Fahrräder › E-Bikes |
 | [1460483372](fahrraeder/1460483372.md) | Verkaufe neuwertiges KTM E-Bike größe 46 | 695 € | ? | verfuegbar | 30.11.2026 | 14.01.2027 | Fahrräder › E-Bikes |
+| [1955553059](fahrraeder/1955553059.md) | E bike sinus | 450 € | ? | verfuegbar | 10.12.2026 | 24.01.2027 | Fahrräder › E-Bikes |
