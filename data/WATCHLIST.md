@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-09 19:40
+Stand: 2026-12-10 06:10
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -39,7 +39,7 @@ Stand: 2026-12-09 19:40
 | [1141209021](fahrraeder/1141209021.md) | Edelstahlwindkessel 160l | 300 € | ? | geloescht | 24.10.2026 | 08.12.2026 | Heizung / Öfen / Klima › Boiler |
 | [903720229](fahrraeder/903720229.md) | (verkauft) Warmwasserwärmepumpe | 200 € | ? | verkauft | 31.10.2026 | 15.12.2026 | Heizung / Öfen / Klima › Heizgeräte / -kessel |
 | [2005448648](fahrraeder/2005448648.md) | Verkaufe beide meiner TRP Scheibenbremsen | 100 € | ? | geloescht | 17.10.2026 | 01.12.2026 | Fahrrad Ersatzteile / Zubehör › Bremsen |
-| [2043930230](fahrraeder/2043930230.md) | Bosch Performance Cx Race Smart System | 430 € | ? | verfuegbar | 25.10.2026 | 09.12.2026 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
+| [2043930230](fahrraeder/2043930230.md) | Bosch Performance Cx Race Smart System | 430 € | ? | geloescht | 25.10.2026 | 09.12.2026 | Fahrrad Ersatzteile / Zubehör › E-Bike Batterien / Zubehör |
 | [1362936925](fahrraeder/1362936925.md) |  | ? | ? | geloescht | – | – |  |
 | [1989310455](fahrraeder/1989310455.md) | Delonghi Pinguino Klimagerät - mobile Klimaanlage | 160 € | ? | geloescht | 23.10.2026 | 07.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
 | [1704689076](fahrraeder/1704689076.md) | Mobiles Klimagerät | 50 € | ? | geloescht | 27.10.2026 | 11.12.2026 | Klimageräte / Ventilatoren › Klimageräte |
@@ -91,7 +91,7 @@ Stand: 2026-12-09 19:40
 | [1386434714](fahrraeder/1386434714.md) | KTM Kapoho 2973 | 2.000 € | ? | verfuegbar | 10.11.2026 | 25.12.2026 | Fahrräder › E-Bikes |
 | [1737466023](fahrraeder/1737466023.md) | (Verkauft) KTM Macina Kapoho 7973 - 750 Wh - eBike | 2.690 € | 642 km | verfuegbar | 12.09.2026 | – | Fahrräder › E-Bikes |
 | [1380923771](fahrraeder/1380923771.md) | Ktm Macina Ultimate II CXS | 850 € | 17482 km | geloescht | 24.10.2026 | 08.12.2026 | Fahrräder › E-Bikes |
-| [1035676202](fahrraeder/1035676202.md) | Fahrrad Halterung | 15 € | ? | verfuegbar | 25.10.2026 | 09.12.2026 | Fahrrad Ersatzteile / Zubehör › Aufbewahrung |
+| [1035676202](fahrraeder/1035676202.md) | Fahrrad Halterung | 15 € | ? | geloescht | 25.10.2026 | 09.12.2026 | Fahrrad Ersatzteile / Zubehör › Aufbewahrung |
 | [1390679874](fahrraeder/1390679874.md) | E Bike | 1.900 € | 4242 km | verfuegbar | 07.11.2026 | 22.12.2026 | Fahrräder › E-Bikes |
 | [1281355307](fahrraeder/1281355307.md) | Fox 36 Rhythm 160mm | 160 € | ? | geloescht | 20.10.2026 | 04.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
 | [792153108](fahrraeder/792153108.md) | (verkauft) Federgabel RockShox Lyrik Ultimate 29er | 180 € | ? | verkauft | 18.10.2026 | 02.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
