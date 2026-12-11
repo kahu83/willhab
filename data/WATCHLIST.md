@@ -1,6 +1,6 @@
 # Watchlist – aktueller Stand
 
-Stand: 2026-12-10 21:31
+Stand: 2026-12-11 06:12
 
 | ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |
 |---|---|---|---|---|---|---|---|
@@ -57,7 +57,7 @@ Stand: 2026-12-10 21:31
 | [948228340](fahrraeder/948228340.md) |  | ? | ? | geloescht | – | – |  |
 | [1672617097](fahrraeder/1672617097.md) | (verkauft) Wärmepume für Brauchwasser | 150 € | ? | verkauft | 12.10.2026 | 26.11.2026 | Heizung / Öfen / Klima › Heizkörper / Radiatoren |
 | [1522610712](fahrraeder/1522610712.md) |  | ? | ? | geloescht | – | – |  |
-| [945485276](fahrraeder/945485276.md) | Hoval CombiVal WPER (300) - Brauchwasser-Wärmepump | 250 € | ? | verfuegbar | 26.10.2026 | 10.12.2026 | Heizung / Öfen / Klima › Boiler |
+| [945485276](fahrraeder/945485276.md) | Hoval CombiVal WPER (300) - Brauchwasser-Wärmepump | 250 € | ? | geloescht | 26.10.2026 | 10.12.2026 | Heizung / Öfen / Klima › Boiler |
 | [1174080062](fahrraeder/1174080062.md) | Wärmepumpe für Schwimmbad | 50 € | ? | verfuegbar | 02.11.2026 | 17.12.2026 | Pools / Biotope › Heizungen |
 | [1022737853](fahrraeder/1022737853.md) |  | ? | ? | geloescht | – | – |  |
 | [1682701657](fahrraeder/1682701657.md) | Fox 36 Rhythm 160mm 29 Zoll | 89 € | ? | geloescht | 21.10.2026 | 05.12.2026 | Fahrrad Ersatzteile / Zubehör › Rahmen / Gabeln / Lenker |
