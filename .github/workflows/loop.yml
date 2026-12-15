@@ -24,10 +24,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install --quiet "anthropic>=2.14,<3" pillow openpyxl
-      - name: Alle 10 Min suchen, Watchlist um 6/12/18 Uhr Wien
+      - name: Alle 10 Min suchen, Watchlist um 6/12/18 Uhr Wien, Merkliste 18 Uhr
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC || 'wh-ebike-zzee721a6z' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          WH_COOKIE: ${{ secrets.WH_COOKIE }}
         run: |
           git config user.name "willhaben-roboter"
           git config user.email "actions@users.noreply.github.com"
@@ -36,6 +37,9 @@ jobs:
           while [ "$(date +%s)" -lt "$end" ]; do
             python bot/main.py search || echo "Suche fehlgeschlagen"
             h=$(TZ=Europe/Vienna date +%H); d=$(TZ=Europe/Vienna date +%F)
+            if [ "$h" = "18" ] && [ "$last_watch" != "$d-$h" ]; then
+              python bot/main.py merkliste || echo "Merkliste fehlgeschlagen"   # 1x täglich, vor der Watchlist-Runde
+            fi
             if { [ "$h" = "06" ] || [ "$h" = "12" ] || [ "$h" = "18" ]; } && [ "$last_watch" != "$d-$h" ]; then
               python bot/main.py watch || echo "Watchlist fehlgeschlagen"; last_watch="$d-$h"
             fi
