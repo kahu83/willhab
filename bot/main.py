@@ -191,10 +191,89 @@ def record_check(d, verdict, reason, year=None, year_src="", vis=None, est=None,
     }
     if d.get("images"):
         ensure_thumb(d["id"], d["images"][0])
-    if len(data) > 800:
-        for k in sorted(data, key=lambda k: data[k].get("geprueft", ""))[:-800]:
+    # bewertete Räder bleiben dauerhaft, aussortierte nur die letzten 800
+    out = [k for k in data if data[k].get("verdict") == "aussortiert"]
+    if len(out) > 800:
+        for k in sorted(out, key=lambda k: data[k].get("geprueft", ""))[:-800]:
             data.pop(k)
     save(CHECKED, data)
+
+
+def _e(x):
+    return eur(x) if x is not None else "?"
+
+
+def explain_price(r):
+    """Markdown-Rechenweg für ein geprüftes Rad (aus geprueft.json)."""
+    c, v = r.get("calc") or {}, r.get("vision") or {}
+    L = []
+    if v:
+        L.append(f"- **Erkannt (Fotos/Spezifikation, Sicherheit {v.get('sicherheit') or '?'}):** "
+                 f"{v.get('marke') or '?'} {v.get('modell') or ''}, Modelljahr {v.get('modelljahr') or '?'}, "
+                 f"Motor {((v.get('motor_hersteller') or '?') + ' ' + (v.get('bosch_linie') or '')).strip()}, "
+                 f"Akku {str(v.get('akku_wh')) + ' Wh' if v.get('akku_wh') else '?'}, UVP {_e(v.get('uvp_eur'))}")
+        if v.get("notiz"):
+            L.append(f"  - Notiz: {v['notiz']}")
+        if v.get("schaeden"):
+            L.append(f"  - Schäden laut Foto/Text: {v['schaeden']}")
+    L.append(f"- **Modelljahr:** {r.get('jahr') or '?'} (Quelle: {r.get('jahr_quelle') or '?'})"
+             f" · **Laufleistung:** {str(r['laufleistung_km']) + ' km' if r.get('laufleistung_km') else 'unbekannt'}")
+    if not c:
+        return L
+    y = c.get("year")
+    km = c.get("mileage")
+    steps = [
+        ("1. Neupreis (UVP)", f"{_e(c.get('uvp'))} ({c.get('uvp_quelle')}"
+         + ("" if c.get("uvp_quelle") == "Spezifikation" else f"; Antrieb {c.get('drive')}, Marke {c.get('brand') or 'Standard'}"
+            f", Akku {c.get('battery_wh') or '?'} Wh") + ")"),
+        ("2. Kaufrabatt", f"−{c.get('kaufrabatt_pct')} % (üblich für Modelljahr {y}) → Straßenpreis {_e(c.get('strassenpreis'))}"),
+        ("3. Alterswertverlust", f"−{c.get('altersabschlag_pct')} % ({c.get('age')} Jahre) → Händlerwert {_e(c.get('haendlerwert'))}"),
+        ("4. Privatverkauf", f"−{c.get('privatabschlag_pct')} % → {_e(c.get('intact_value'))}"),
+        ("5. Kilometer", f"{c.get('km_abschlag_pct') or 0:+g} % ({f'{km} km' if km else 'km unbekannt'})"),
+        ("6. Motorsystem", f"{c.get('system_abschlag_pct') or 0:+d} %" + (" (Bosch System 2, kein Smart System)" if c.get("system_abschlag_pct") else "")),
+        ("7. Zustand", f"× {c.get('condition_factor')}" + (f" ({'; '.join(r.get('zustand_notizen') or [])})" if r.get("zustand_notizen") else
+                                                       " (neuwertig +5 %)" if c.get("condition_factor") == 1.05 else "")),
+        ("8. Service/Durchsicht", f"−{_e(c.get('servicekosten'))}"),
+    ]
+    if c.get("comparable_median"):
+        steps.append(("9. Marktcheck", f"Median {c.get('comparables')} vergleichbarer Angebote × 0,9 = {_e(c.get('comparable_median'))}"
+                      + (" → **Wert gedeckelt**" if c.get("gedeckelt") else " (liegt darüber, keine Deckelung)")))
+    else:
+        steps.append(("9. Marktcheck", f"nur {c.get('comparables') or 0} Vergleichsangebote → keine Deckelung"))
+    L += ["", "| Schritt | Rechnung |", "|---|---|"] + [f"| {a} | {b} |" for a, b in steps]
+    L.append(f"| **Schätzwert** | **{_e(c.get('value'))}** |")
+    if r.get("price"):
+        L.append(f"| Angebotspreis | {_e(r['price'])} → **{r.get('grund')}** |")
+    return L
+
+
+def write_bewertungen():
+    """data/BEWERTUNGEN.md: jedes geprüfte Rad mit Begründung bzw. Rechenweg zum Schätzwert."""
+    data = load(CHECKED, {})
+    rows = sorted(data.values(), key=lambda r: r.get("geprueft", ""), reverse=True)
+    rated = [r for r in rows if r.get("calc")]
+    out = [r for r in rows if not r.get("calc")]
+    L = ["# Bewertungsprotokoll – jedes geprüfte E-Bike", "",
+         f"Stand {now()} · {len(rows)} Räder geprüft · {len(rated)} mit Schätzwert · {len(out)} aussortiert", "",
+         "**Methode:** Neupreis (UVP aus Spezifikation, sonst geschätzt nach Motor/Marke/Akku) − Kaufrabatt je Modelljahr "
+         "→ Alterswertverlust (Restwert 0,75 × 0,87^(Alter−1)) → Privatverkauf −15 % → Kilometer (<2.000 +5 %, ≤7.000 ±0, "
+         "≤15.000 −7,5 %, darüber −15 %) → Bosch System 2 −5 % → Zustand/Schäden → minus Servicekosten "
+         "→ höchstens Median vergleichbarer willhaben-Angebote × 0,9. Deal ab 30 %, Alarm ab 45 % unter Schätzwert.", "",
+         "## Räder mit Schätzwert (neueste zuerst)", ""]
+    for r in rated:
+        L += [f"### [{r['title']}]({r['url']}) – {_e(r.get('price'))} · {r['verdict']}", "",
+              f"Geprüft {r.get('geprueft')} · {r.get('ort') or '?'} ({r.get('entfernung_km') or '?'} km) · {r.get('zustand') or ''}"
+              + (" · **defekt/Unfall**" if r.get("defekt") else ""), ""]
+        L += explain_price(r) + [""]
+    L += ["## Aussortierte Räder (ohne Schätzwert, mit Grund)", "",
+          "| Geprüft | Anzeige | Preis | Grund | erkannt |", "|---|---|---|---|---|"]
+    for r in out:
+        v = r.get("vision") or {}
+        seen = " ".join(str(x) for x in (v.get("marke"), v.get("modell"), v.get("modelljahr"), v.get("motor_hersteller")) if x)
+        t = r["title"].replace("|", "/").replace("[", "(").replace("]", ")")[:60]
+        L.append(f"| {r.get('geprueft', '')[:16]} | [{t}]({r['url']}) | {_e(r.get('price'))} | {r.get('grund')} | {seen.replace('|', '/')} |")
+    with open(os.path.join(ROOT, "BEWERTUNGEN.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(L) + "\n")
 
 
 def poll_add_topic(state):
@@ -396,6 +475,7 @@ def run_search():
     if len(seen) > 30000:
         for k in sorted(seen, key=lambda k: seen[k])[:-20000]:
             seen.pop(k)
+    write_bewertungen()
     if BACKFILL:
         print("Nachtrag fertig:", len(load(CHECKED, {})), "geprüfte Räder")
         return
@@ -845,6 +925,6 @@ if __name__ == "__main__":
     if cmd == "recheck":
         BACKFILL = True
         cmd = "search"
-    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs,
+    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "bewertungen": write_bewertungen,
      "ping": lambda: push("Willhaben-Roboter 🚲", "Test: Hier kommen deine Schnäppchen-Alarme (≥45% unter Wert) an!",
                           tags="tada")}[cmd]()
