@@ -164,6 +164,7 @@ def bike_report(d, est=None, note=""):
 
 # ---------------------------------------------------------------- watchlist add via ntfy
 CHECKED = os.path.join(ROOT, "geprueft.json")
+EXCEL_LAYOUT = "A"   # Layout Blatt "Bewertung": A Liste, B Karten, C Rechenweg-Spalten
 BACKFILL = False  # recheck mode: only record, no pushes / csv / watchlist / state
 
 
@@ -233,18 +234,61 @@ def explain_price(r):
         ("6. Motorsystem", f"{c.get('system_abschlag_pct') or 0:+d} %" + (" (Bosch System 2, kein Smart System)" if c.get("system_abschlag_pct") else "")),
         ("7. Zustand", f"× {c.get('condition_factor')}" + (f" ({'; '.join(r.get('zustand_notizen') or [])})" if r.get("zustand_notizen") else
                                                        " (neuwertig +5 %)" if c.get("condition_factor") == 1.05 else "")),
-        ("8. Service/Durchsicht", f"−{_e(c.get('servicekosten'))}"),
+        ("8. Service/Durchsicht", f"−{c.get('service_pct', 5)} % = −{_e(c.get('servicekosten'))}"),
     ]
-    if c.get("comparable_median"):
-        steps.append(("9. Marktcheck", f"Median {c.get('comparables')} vergleichbarer Angebote × 0,9 = {_e(c.get('comparable_median'))}"
-                      + (" → **Wert gedeckelt**" if c.get("gedeckelt") else " (liegt darüber, keine Deckelung)")))
-    else:
-        steps.append(("9. Marktcheck", f"nur {c.get('comparables') or 0} Vergleichsangebote → keine Deckelung"))
+    steps.append(("9. Marktcheck", market_text(c)))
     L += ["", "| Schritt | Rechnung |", "|---|---|"] + [f"| {a} | {b} |" for a, b in steps]
     L.append(f"| **Schätzwert** | **{_e(c.get('value'))}** |")
     if r.get("price"):
         L.append(f"| Angebotspreis | {_e(r['price'])} → **{r.get('grund')}** |")
     return L
+
+
+def run_revalue():
+    """Bewertete Räder aus geprueft.json mit aktueller Methode neu rechnen (5 % Durchsicht, neue Vergleichssuche)."""
+    data = load(CHECKED, {})
+    for r in data.values():
+        c = r.get("calc")
+        if not c:
+            continue
+        v = r.get("vision") or {}
+        before = c["intact_value"] * (1 + c["km_abschlag_pct"] / 100) * (1 + c["system_abschlag_pct"] / 100) * c["condition_factor"]
+        c["service_pct"] = round(val.SERVICE_PCT * 100)
+        c["servicekosten"] = round(before * val.SERVICE_PCT)
+        c["value"] = c["formelwert"] = max(50, round(before - c["servicekosten"]))
+        motor = "specialized" if "Brose" in (c.get("drive") or "") else "bosch"
+        med, n, comps = val.comparable_median(r["title"], c.get("year"), motor, text=f"{c.get('drive')} {v.get('modell') or ''}",
+                                              brand=v.get("marke"), model=v.get("modell"), exclude_id=r["id"])
+        time.sleep(1)
+        c.update(comparables=n, comparable_median=med, gedeckelt=False, markt_interessant=False,
+                 vergleiche=sorted(comps, key=lambda x: x["preis"])[:15])
+        if med:
+            mv = med * c["condition_factor"]
+            if c["value"] > mv:
+                c["value"], c["gedeckelt"] = round(mv), True
+            elif mv >= c["value"] * 1.5:
+                c["markt_interessant"] = True
+        disc = 1 - r["price"] / c["value"] if r.get("price") else None
+        if disc is not None:
+            hint = c["markt_interessant"] and disc < DEAL and r["price"] <= (med or 0) * c["condition_factor"] * 0.7
+            r["rabatt_pct"] = round(disc * 100)
+            r["verdict"] = "Alarm ≥45%" if disc >= ALERT else "Deal ≥30%" if disc >= DEAL else "Markt-Hinweis" if hint else "bewertet"
+            r["grund"] = f"{round(disc * 100)} % unter Schätzwert" if disc >= 0 else f"{round(-disc * 100)} % über Schätzwert"
+        print(f"{r['title'][:40]:40} {eur(r.get('price')):>8} Formel {eur(c['formelwert']):>8} Markt {eur(med):>8} ({n}) -> {r['verdict']}")
+    save(CHECKED, data)
+    write_bewertungen()
+
+
+def market_text(c):
+    n, med = c.get("comparables") or 0, c.get("comparable_median")
+    if not med:
+        return f"nur {n} wirklich vergleichbare Privatangebote (mind. {val.MIN_COMPARABLES} nötig) → kein Marktwert"
+    t = f"Median von {n} vergleichbaren Privatangeboten × 0,9 = {_e(med)}"
+    if c.get("gedeckelt"):
+        return t + " → Wert auf Marktniveau gedeckelt"
+    if c.get("markt_interessant"):
+        return t + " → Markt deutlich höher als Formel: interessant!"
+    return t + " → passt zur Formel"
 
 
 def write_bewertungen():
@@ -257,8 +301,10 @@ def write_bewertungen():
          f"Stand {now()} · {len(rows)} Räder geprüft · {len(rated)} mit Schätzwert · {len(out)} aussortiert", "",
          "**Methode:** Neupreis (UVP aus Spezifikation, sonst geschätzt nach Motor/Marke/Akku) − Kaufrabatt je Modelljahr "
          "→ Alterswertverlust (Restwert 0,75 × 0,87^(Alter−1)) → Privatverkauf −15 % → Kilometer (<2.000 +5 %, ≤7.000 ±0, "
-         "≤15.000 −7,5 %, darüber −15 %) → Bosch System 2 −5 % → Zustand/Schäden → minus Servicekosten "
-         "→ höchstens Median vergleichbarer willhaben-Angebote × 0,9. Deal ab 30 %, Alarm ab 45 % unter Schätzwert.", "",
+         "≤15.000 −7,5 %, darüber −15 %) → Bosch System 2 −5 % → Zustand/Schäden → Durchsicht −5 % = Formelwert. "
+         "Marktcheck: nur private, intakte Räder gleicher Marke, gleicher Radtyp und Motorklasse, Baujahr ±2; ab 8 Vergleichen "
+         "gilt Median × 0,9 als Marktwert – Obergrenze, und bei Markt ≥ 1,5 × Formel gibt es einen 💡-Hinweis. "
+         "Deal ab 30 %, Alarm ab 45 % unter Schätzwert. Details: BEWERTUNG.xlsx, Blatt 1.", "",
          "## Räder mit Schätzwert (neueste zuerst)", ""]
     for r in rated:
         L += [f"### [{r['title']}]({r['url']}) – {_e(r.get('price'))} · {r['verdict']}", "",
@@ -274,6 +320,11 @@ def write_bewertungen():
         L.append(f"| {r.get('geprueft', '')[:16]} | [{t}]({r['url']}) | {_e(r.get('price'))} | {r.get('grund')} | {seen.replace('|', '/')} |")
     with open(os.path.join(ROOT, "BEWERTUNGEN.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(L) + "\n")
+    try:
+        import excel_report
+        excel_report.write(data, now(), os.environ.get("EXCEL_LAYOUT", EXCEL_LAYOUT))
+    except Exception as ex:  # Excel darf den Suchlauf nie stoppen
+        print("Excel-Bericht fehlgeschlagen:", ex)
 
 
 def poll_add_topic(state):
@@ -440,12 +491,15 @@ def run_search():
             odo = None
         odo = odo or val.find_mileage(full)
         est = val.estimate(d["title"], d["description"] + extra, d.get("zustand", ""), y,
-                           new_price=(vis or {}).get("uvp_eur"), mileage=odo)
+                           new_price=(vis or {}).get("uvp_eur"), mileage=odo,
+                           brand=(vis or {}).get("marke"), model=(vis or {}).get("modell"), ad_id=d["id"])
         if not est["value"]:
             rec("aussortiert", "kein Schätzwert möglich", est=est, odo=odo)
             continue
         disc = 1 - d["price"] / est["value"]
-        rec("Alarm ≥45%" if disc >= ALERT else "Deal ≥30%" if disc >= DEAL else "bewertet",
+        mv = (est.get("comparable_median") or 0) * est["condition_factor"]
+        hint = est.get("markt_interessant") and disc < DEAL and d["price"] <= mv * 0.7
+        rec("Alarm ≥45%" if disc >= ALERT else "Deal ≥30%" if disc >= DEAL else "Markt-Hinweis" if hint else "bewertet",
             f"{round(disc * 100)} % unter Schätzwert" if disc >= 0 else f"{round(-disc * 100)} % über Schätzwert",
             est=est, disc=disc, odo=odo)
         if BACKFILL:
@@ -464,6 +518,11 @@ def run_search():
             append_csv("deals.csv", DEAL_HEADER, deal_row(d, est, disc, y, odo, model_txt))
             bike_report(d, est, note=("Deal ≥30%. " + note).strip())
             add_to_watchlist(d["id"], f"Deal {round(disc * 100)}%: {d['title'][:40]}")
+        if hint:
+            push("💡 Könnte interessant sein",
+                 f"{model_txt or d['title']}\n{eur(d['price'])} · Formel {eur(est['value'])}, aber {est['comparables']} "
+                 f"vergleichbare Privatangebote im Median {eur(est['comparable_median'])}\n"
+                 f"Bj {y} · {d['km']} km entfernt – bitte selbst ansehen", url=d["url"], prio="default", tags="bulb")
         if disc >= ALERT:
             stats["alert"] += 1
             push(f"🔥 {round(disc * 100)}% unter Wert!",
@@ -925,6 +984,6 @@ if __name__ == "__main__":
     if cmd == "recheck":
         BACKFILL = True
         cmd = "search"
-    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "bewertungen": write_bewertungen,
+    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "bewertungen": write_bewertungen, "revalue": run_revalue,
      "ping": lambda: push("Willhaben-Roboter 🚲", "Test: Hier kommen deine Schnäppchen-Alarme (≥45% unter Wert) an!",
                           tags="tada")}[cmd]()

@@ -166,17 +166,20 @@ PRIVAT_ABSCHLAG = 0.15          # 3) privat 10-20 % unter Händlerniveau -> Mitt
 SMART_RE = re.compile(r"smart\s*system|kiox\s*[35]00|purion\s*[24]00|led\s*remote|system\s*remote|cx\s*gen\s*5|\bsx\b", re.I)
 
 
+SERVICE_PCT = 0.05   # Durchsicht/Service pauschal 5 % (Hannes 17.12.)
+
+
 def km_adjust(km):
-    """4) Kilometer-Korrektur (Anteil) und fällige Servicekosten (EUR)."""
+    """4) Kilometer-Korrektur (Anteil)."""
     if not km:
-        return 0.0, 150          # unbekannt: neutral, Pauschale für Durchsicht
+        return 0.0               # unbekannt: neutral
     if km < 2000:
-        return 0.05, 0
+        return 0.05
     if km <= 7000:
-        return 0.0, 100
+        return 0.0
     if km <= 15000:
-        return -0.075, 200
-    return -0.15, 350
+        return -0.075
+    return -0.15
 
 
 def rule_value(text, year, zustand="", new_price=None, mileage=None):
@@ -200,57 +203,121 @@ def rule_value(text, year, zustand="", new_price=None, mileage=None):
     dealer = street * keep
     private = dealer * (1 - PRIVAT_ABSCHLAG)
     km = mileage if mileage else find_mileage(text)
-    km_pct, service = km_adjust(km)
+    km_pct = km_adjust(km)
     sys_pct = -0.05 if is_bosch(text) and not SMART_RE.search(text) else 0.0   # Bosch System 2
     cf, notes = condition(text, zustand)
-    value = private * (1 + km_pct) * (1 + sys_pct) * cf - service
+    before = private * (1 + km_pct) * (1 + sys_pct) * cf
+    service = round(before * SERVICE_PCT)
+    value = before - service
     return {
         "mileage": km, "drive": drive, "brand": brand, "battery_wh": wh_, "age": age, "year": y,
         "uvp": round(uvp), "uvp_quelle": uvp_src, "kaufrabatt_pct": round(kr * 100), "strassenpreis": round(street),
         "altersabschlag_pct": round((1 - keep) * 100), "haendlerwert": round(dealer),
         "privatabschlag_pct": round(PRIVAT_ABSCHLAG * 100), "km_abschlag_pct": round(km_pct * 100, 1),
-        "system_abschlag_pct": round(sys_pct * 100), "servicekosten": service,
+        "system_abschlag_pct": round(sys_pct * 100), "service_pct": round(SERVICE_PCT * 100), "servicekosten": service,
         "intact_value": round(private), "condition_factor": round(cf, 2), "condition_notes": notes,
         "value": max(50, round(value)),
     }
 
 
-def comparable_median(ad_title, year, motor="bosch"):
-    """Median asking price of working (gebraucht/neuwertig) Bosch bikes with similar title words."""
-    words = [w for w in re.findall(r"[a-zA-ZäöüÄÖÜ0-9]{3,}", ad_title.lower())
-             if w not in {"bike", "ebike", "e-bike", "fahrrad", "defekt", "unfall", "bosch", "verkaufe",
-                          "elektro", "elektrofahrrad", "mit", "und", "brose", "specialized", "für", "zoll", "herren", "damen", "motor",
-                          "akku", "neu", "gebraucht", "top", "zustand", "sehr", "gut"}][:3]
-    if not words:
-        return None, 0
-    prices = []
-    for zpath in ("/a/zustand-gebraucht-23", "/a/zustand-neuwertig-2546"):
-        try:
-            _, ads = wh.search(path=wh.EBIKE_CAT + zpath, rows=60, keyword=" ".join(words + [motor]))
-        except Exception:
-            continue
-        for a in ads:
-            p = a["price"]
-            txt = (a["title"] + " " + a["snippet"]).lower()
-            if not p or p < 400 or p > 12000 or any(w in txt for w in ("defekt", "unfall", "bastler")):
-                continue
-            y, _ = find_year(txt)
-            if year and y and abs(y - year) > 2:
-                continue
-            prices.append(p)
-    if len(prices) < 4:
-        return None, len(prices)
-    # asking prices are ~10% above real selling prices
-    return round(statistics.median(prices) * 0.9), len(prices)
+GENERIC = {"bike", "ebike", "e-bike", "fahrrad", "defekt", "unfall", "bosch", "verkaufe", "elektro", "elektrofahrrad",
+           "mit", "und", "brose", "für", "zoll", "herren", "damen", "motor", "akku", "neu", "gebraucht", "top",
+           "zustand", "sehr", "gut", "unbekannt", "vermutlich", "variante", "nicht", "erkennbar", "line", "active",
+           "performance", "city", "trekking", "e-trekkingrad", "tiefeinsteiger", "rahmen", "größe", "groesse"}
+MTB_RE = re.compile(r"\bmtb\b|e-?mtb|mountain|fully|\bfs\b|hardtail|enduro|\btrail\b|\bpro\s*mtb|\bsx\b", re.I)
+MIN_COMPARABLES = 8   # erst ab so vielen echten Vergleichen gilt der Median als belastbar
 
 
-def estimate(title, text, zustand="", year=None, new_price=None, mileage=None):
+def bike_type(text):
+    return "MTB" if MTB_RE.search(text) else "City/Trekking"
+
+
+def drive_class(text):
+    """Grobe Motorklasse für den Vergleich; None = nicht erkennbar."""
+    name, _ = drive_line(text)
+    if name == DEFAULT_DRIVE[0]:
+        return None
+    if "Brose" in name:
+        return "Brose"
+    if name.startswith("Active"):
+        return "Active"
+    if name in ("Performance Line CX", "Performance Line SX", "Cargo Line"):
+        return "CX"
+    return "Performance"
+
+
+def comparable_median(ad_title, year, motor="bosch", text="", brand=None, model=None, exclude_id=None):
+    """Median der Angebotspreise WIRKLICH vergleichbarer Räder:
+    privat, intakt, gleiche Marke im Titel, gleicher Radtyp (City/Trekking vs. MTB),
+    gleiche Motorklasse (wenn erkennbar), Baujahr ±2 (wenn erkennbar).
+    Rückgabe: (median×0,9 oder None, Anzahl, Liste der Vergleiche)."""
+    full = f"{ad_title} {text}"
+    brand = (brand or brand_factor(full)[1] or "").lower().strip()
+    if brand in ("unbekannt", "none"):
+        brand = ""
+    words = [w for w in re.findall(r"[a-zA-ZäöüÄÖÜ0-9.]{3,}", f"{model or ''} {ad_title}".lower())
+             if w not in GENERIC and w != brand and not re.fullmatch(r"20\d\d|\d+wh", w)]
+    if not brand:  # ohne Marke kein fairer Vergleich
+        return None, 0, []
+    my_type, my_drive = bike_type(full), drive_class(full)
+    if brand == "bosch":   # Akku/Motor als Einzelteil, kein ganzes Rad
+        return None, 0, []
+    found, seen = [], set()
+    model_word = None
+    for kw in ([brand] + words[:1], [brand]):
+        model_word = kw[1] if len(kw) > 1 else None
+        for zpath in ("/a/zustand-gebraucht-23", "/a/zustand-neuwertig-2546"):
+            try:
+                _, ads = wh.search(path=wh.EBIKE_CAT + zpath, rows=90, keyword=" ".join(kw + [motor]))
+            except Exception:
+                continue
+            for a in ads:
+                if a["id"] in seen or a["id"] == exclude_id:
+                    continue
+                seen.add(a["id"])
+                p, t = a["price"], f"{a['title']} {a['snippet']}"
+                tl = t.lower()
+                if (a.get("dealer") or not p or p < 300 or p > 12000
+                        or any(w in tl for w in ("defekt", "unfall", "bastler", "ersatzteil", "suche "))
+                        or brand not in a["title"].lower()
+                        or bike_type(t) != my_type):
+                    continue
+                dc = drive_class(t)
+                if my_drive and dc and dc != my_drive:
+                    continue
+                y, hint = find_year(tl)
+                if year:
+                    # Baujahr muss erkennbar sein (Titel/Text) und ±2 Jahre passen; Technik-Hinweise
+                    # (625/750 Wh, Smart System …) schließen ältere Räder aus
+                    if not y or abs(y - year) > 2 or (hint and hint > year + 2):
+                        continue
+                if model_word and model_word not in tl:
+                    continue
+                found.append({"preis": p, "titel": a["title"][:70], "jahr": y, "link": a["url"]})
+        if len(found) >= MIN_COMPARABLES:
+            break
+    if len(found) < MIN_COMPARABLES:
+        return None, len(found), found
+    # Angebotspreise liegen ~10 % über echten Verkaufspreisen
+    return round(statistics.median(f["preis"] for f in found) * 0.9), len(found), found
+
+
+def estimate(title, text, zustand="", year=None, new_price=None, mileage=None, brand=None, model=None, ad_id=None):
     full = f"{title}\n{text}"
     r = rule_value(full, year, zustand, new_price=new_price, mileage=mileage)
-    med, n = comparable_median(title, year, "specialized" if is_brose(full) and not is_bosch(full) else "bosch")
+    med, n, comps = comparable_median(title, year, "specialized" if is_brose(full) and not is_bosch(full) else "bosch",
+                                      text=text, brand=brand, model=model, exclude_id=ad_id)
+    r["formelwert"] = r["value"]
     r["comparables"], r["comparable_median"], r["gedeckelt"] = n, med, False
-    # 5) Marktcheck: Angebotsmedian (x0.9) ist Obergrenze für einen intakten Privatpreis
-    if med and r["value"] > med * r["condition_factor"]:
-        r["value"] = round(med * r["condition_factor"])
-        r["gedeckelt"] = True
+    r["vergleiche"] = sorted(comps, key=lambda c: c["preis"])[:15]
+    r["markt_interessant"] = False
+    if med:
+        mv = med * r["condition_factor"]
+        # 5) Marktcheck: belastbarer Median ist Obergrenze für einen intakten Privatpreis
+        if r["value"] > mv:
+            r["value"] = round(mv)
+            r["gedeckelt"] = True
+        # Formel deutlich unter belastbarem Markt -> Hinweis "könnte interessant sein"
+        elif mv >= r["value"] * 1.5:
+            r["markt_interessant"] = True
     return r
