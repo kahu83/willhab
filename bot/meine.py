@@ -80,6 +80,16 @@ def explore():
         print("pageProps-Struktur:", json.dumps(shape(pp, maxd=7), ensure_ascii=False)[:6000])
         for k, v in interesting(pp)[:80]:
             print("  *", k, "=", v)
+        ual = pp.get("initialUserAdsList") or {}
+        for v in ual.get("verticalList") or []:
+            ads = v.get("advertDetails") or []
+            print(f"vertical {v.get('verticalId')}: {len(ads)} Anzeigen")
+            if ads:
+                print("Anzeige-Struktur:", json.dumps(shape(ads[0], maxd=6), ensure_ascii=False)[:5000])
+                for a in ads[:3]:
+                    print("  Attribute:", [(x.get("name"), x.get("values") if re.fullmatch(r"[\d.,-]*", "".join(x.get("values") or [])) else "…")
+                                           for x in (a.get("attributes") or {}).get("attribute", [])])
+        print("Scripts:", sorted(set(re.findall(r'src="([^"]+\.js)"', html)))[:60])
         apis = sorted(set(re.findall(r'"(/(?:webapi|restapi|iad)/[^"?]{3,80})', html)))
         print("API-Pfade in der Seite:", apis[:40])
 
