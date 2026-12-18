@@ -30540,5 +30540,30 @@
   "zustand_notizen": [],
   "rabatt_pct": -21,
   "thumb": true
+ },
+ "1533382465": {
+  "id": "1533382465",
+  "erfasst": "2026-12-18 08:21",
+  "geprueft": "2026-12-18 08:21",
+  "title": "Riese & Müller Avenue",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/riese-mueller-avenue-1533382465/",
+  "price": 800.0,
+  "entfernung_km": 165.0,
+  "ort": "Au am Leithaberge",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-18",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-/Specialized-Motor erkennbar",
+  "defekt": false,
+  "jahr": 2014,
+  "jahr_quelle": "Text",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
