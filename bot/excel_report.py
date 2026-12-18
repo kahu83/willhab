@@ -19,33 +19,33 @@ THUMBS = os.path.join(ROOT, "thumbs")
 GREEN, GREY, INK, LINE = "1F6F54", "5F6A63", "1D2420", Side(style="thin", color="DDE1DC")
 F = "Arial"
 VERDICT = {  # Einstufung -> (Text, Schrift, Hintergrund)
-    "Alarm ≥45%": ("🔥 Alarm", "FFFFFF", "C0392B"),
-    "Deal ≥30%": ("Deal", "FFFFFF", "1F6F54"),
+    "Alarm ≥35%": ("🔥 Alarm", "FFFFFF", "C0392B"),
+    "Deal ≥25%": ("Deal", "FFFFFF", "1F6F54"),
     "Markt-Hinweis": ("💡 Hinweis", "1D2420", "F6C744"),
     "bewertet": ("bewertet", "5F6A63", "EEF0ED"),
 }
 
 # ------------------------------------------------------------------ Blatt 1: Vorgehensweise
 # >>> Bei jeder Änderung an Suche/Bewertung diese Liste mitändern (Stand-Datum unten). <<<
-STAND = "17.12.2026"
+STAND = "18.12.2026"
 VORGEHEN = [
     ("Suche", [
-        ("1", "Wann", "Alle 10 Minuten (GitHub Actions, unabhängig vom Laptop)."),
+        ("1", "Wann", "Alle 30 Minuten: Home Assistant startet den GitHub-Lauf (GitHub-Zeitplan stündlich als Reserve, Wächter prüft stündlich)."),
         ("2", "Wo", "willhaben › Fahrräder › E-Bikes, neueste zuerst, max. 2 Seiten à 200 Anzeigen. Zusätzlich die Kategorie mit Zustand „defekt“."),
         ("3", "Neu?", "Nur Anzeigen, die der Roboter noch nicht kennt, werden weiter geprüft."),
         ("4", "Umkreis", "Luftlinie vom Standort 4493 Wolfern, max. 170 km (Koordinaten der Anzeige)."),
-        ("5", "Defekt/Unfall", "Stichwörter (defekt, Unfall, Motorschaden, Akku tot …) oder Zustand „defekt“ → Liste „Defekt & Unfall“ + Push-Nachricht (Baujahr ≥ 2019 hohe Priorität)."),
+        ("5", "Defekt/Unfall", "Stichwörter (defekt, Unfall, Motorschaden, Akku tot …) oder Zustand „defekt“ → Liste „Defekt & Unfall“ + Push-Nachricht (Baujahr ≥ 2018 hohe Priorität)."),
     ]),
     ("Filter", [
         ("6", "Anbieter", "Nur private Verkäufer."),
-        ("7", "Preis", "Höchstens 1.200 €."),
-        ("8", "Motor", "Bosch oder Brose/Specialized Turbo. Erkannt aus Text und – wenn unklar – aus den Fotos (KI-Bildprüfung, max. 50 Räder/Tag)."),
-        ("9", "Modelljahr", "Ab 2019. Aus Text (Baujahr, Modelljahr, Kaufjahr) oder Fotos/Spezifikation; unbekannt → aussortiert."),
+        ("7", "Preis", "Höchstens 1.500 €."),
+        ("8", "Motor", "Bosch, Brose oder Specialized (alle, auch SL 1.1). Erkannt aus Text und Fotos: eine KI-Prüfung pro Anzeige liefert Motor und Modelljahr zusammen (max. 50 Räder/Tag)."),
+        ("9", "Modelljahr", "Ab 2018. Aus Text (Baujahr, Modelljahr, Kaufjahr) oder Fotos/Spezifikation; unbekannt → aussortiert."),
     ]),
     ("Bewertung (Schätzwert)", [
         ("10", "Neupreis (UVP)", "Aus der Hersteller-Spezifikation (KI-Prüfung). Sonst geschätzt: Bosch-Linie (Active 2.500 €, Performance 3.300 €, CX 4.300 € …) × Markenfaktor ± Akkugröße."),
         ("11", "Kaufrabatt", "Damals üblicher Rabatt nach Modelljahr: 2019 10 %, 2020/21 5 %, 2022 20 %, 2023 25 %, 2024 15 %."),
-        ("12", "Alter", "Restwert Händlerniveau = 0,75 × 0,87^(Alter − 1)."),
+        ("12", "Alter", "Restwert Händlerniveau: Jahr 1 −25 %, Jahr 2–3 je −12 %, ab Jahr 4 je −7 %, mindestens 30 % (Hannes 18.12.)."),
         ("13", "Privatverkauf", "−15 % gegenüber Händlerpreis."),
         ("14", "Kilometer", "unter 2.000 km +5 %, bis 7.000 km ±0, bis 15.000 km −7,5 %, darüber −15 %, unbekannt ±0."),
         ("15", "Motorsystem", "Bosch System 2 (kein Smart System) −5 %."),
@@ -54,15 +54,15 @@ VORGEHEN = [
         ("18", "Ergebnis", "Das Ergebnis ist der Formelwert."),
     ]),
     ("Marktcheck (Vergleich mit willhaben)", [
-        ("19", "Vergleichsräder", "Suche auf willhaben nach Marke (+ Modellname). Gezählt werden nur: private Anbieter, intakt (kein defekt/Unfall/Bastler), gleiche Marke im Titel, gleicher Radtyp (City/Trekking vs. MTB/Fully), gleiche Motorklasse (Active / Performance / CX / Brose, wenn erkennbar), Baujahr erkennbar und ±2 Jahre, nicht die Anzeige selbst."),
-        ("20", "Belastbar?", "Erst ab 8 solchen Vergleichsrädern gilt der Markt als belastbar. Marktwert = Median der Angebotspreise × 0,9 (Angebote liegen ~10 % über echten Verkaufspreisen)."),
-        ("21", "Obergrenze", "Liegt der Formelwert über dem Marktwert, wird auf den Marktwert gedeckelt."),
-        ("22", "Hinweis", "Liegt der Marktwert ≥ 1,5 × über dem Formelwert UND der Preis ≥ 30 % unter dem Marktwert → „💡 Könnte interessant sein“ (Push, normale Priorität)."),
+        ("19", "Vergleichsräder", "Suche auf willhaben nach Marke + Modellfamilie (z. B. Kapoho, Lycan, Macina). Gezählt werden nur: private Anbieter, intakt (kein defekt/Unfall/Bastler), gleiche Marke und Modellfamilie im Titel, gleicher Radtyp (City/Trekking vs. MTB/Fully), gleiche Motorklasse (Active / Performance / CX / Brose) und Smart System ja/nein (wenn erkennbar, sonst wird gezählt), Baujahr erkennbar und ±1 Jahr, nicht die Anzeige selbst."),
+        ("20", "Belastbar?", "Erst ab 5 solchen Vergleichsrädern gilt der Markt als belastbar. Marktwert = Median der Angebotspreise × 0,9 (Angebote liegen ~10 % über echten Verkaufspreisen)."),
+        ("21", "Obergrenze", "Liegt der Formelwert mehr als 10 % über dem Marktwert, wird auf Marktwert +10 % gedeckelt."),
+        ("22", "Hinweis", "Liegt der Marktwert ≥ 1,3 × über dem Formelwert UND der Preis ≥ 25 % unter dem Marktwert → „💡 Könnte interessant sein“ (Push, normale Priorität)."),
     ]),
     ("Ergebnis & Meldungen", [
         ("23", "Rabatt", "Rabatt = 1 − Preis / Schätzwert."),
-        ("24", "Deal", "≥ 30 % unter Schätzwert → Liste „Deals“, Bericht je Rad, automatisch auf die Watchlist."),
-        ("25", "Alarm", "≥ 45 % unter Schätzwert → 🔥 Push aufs Handy (ntfy)."),
+        ("24", "Deal", "≥ 25 % unter Schätzwert → Liste „Deals“, Bericht je Rad, automatisch auf die Watchlist."),
+        ("25", "Alarm", "≥ 35 % unter Schätzwert → 🔥 Push aufs Handy (ntfy)."),
         ("26", "Protokoll", "Jedes geprüfte Rad landet in dieser Datei und in BEWERTUNGEN.md (mit Rechenweg)."),
         ("27", "Watchlist", "3× täglich (6/12/18 Uhr): Preis, Beschreibung, Status (verfügbar/reserviert/verkauft/gelöscht) aller Watchlist-Räder prüfen und protokollieren."),
     ]),
@@ -199,7 +199,7 @@ def _badge(cell, verdict):
 
 
 def _sorted(rated):
-    order = {"Alarm ≥45%": 0, "Deal ≥30%": 1, "Markt-Hinweis": 2, "bewertet": 3}
+    order = {"Alarm ≥35%": 0, "Deal ≥25%": 1, "Markt-Hinweis": 2, "bewertet": 3}
     return sorted(rated, key=lambda r: (order.get(r["verdict"], 4), -(r.get("rabatt_pct") or -999), r.get("geprueft", "")))
 
 
@@ -366,7 +366,7 @@ def write(checked, now_txt, variant="A", path=None):
             return
         open(stamp, "w").write(key)
     n = {k: sum(1 for r in rated if r["verdict"] == k) for k in VERDICT}
-    sub = (f"Stand {now_txt} · {len(rated)} bewertet · {n['Alarm ≥45%']} Alarm · {n['Deal ≥30%']} Deals · "
+    sub = (f"Stand {now_txt} · {len(rated)} bewertet · {n['Alarm ≥35%']} Alarm · {n['Deal ≥25%']} Deals · "
            f"{n['Markt-Hinweis']} Hinweise · Klick auf den Namen öffnet die Anzeige · Rechenweg: Blatt 1")
     wb = Workbook()
     sheet_method(wb.active)

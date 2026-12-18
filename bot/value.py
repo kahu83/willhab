@@ -17,6 +17,7 @@ THIS_YEAR = date.today().year
 DRIVE_NEW = [
     (r"turbo\s*levo|\blevo\b", "Specialized Turbo Levo (Brose)", 5500),
     (r"turbo\s*(vado|como|tero)|\bvado\b|\bcomo\b|\btero\b", "Specialized Turbo Vado/Como/Tero (Brose)", 3800),
+    (r"creo\s*sl|\b(levo|vado)\s*sl\b|\bsl\s*1\.[12]\b", "Specialized SL (SL 1.1)", 4500),
     (r"\bbrose\b|specialized\s*turbo", "Brose", 3500),
     (r"cargo\s*line", "Cargo Line", 5500),
     (r"performance\s*(line\s*)?sx|\bsx\b", "Performance Line SX", 4800),
@@ -51,7 +52,8 @@ def is_bosch(text):
     return bool(re.search(r"\bbosch\b", text, re.I))
 
 
-BROSE_RE = re.compile(r"\bbrose\b|specialized\s*turbo|turbo\s*(levo|vado|como|tero)|specialized\s*(levo|vado|como|tero)", re.I)
+BROSE_RE = re.compile(r"\bbrose\b|specialized\s*turbo|turbo\s*(levo|vado|como|tero|creo)|specialized\s*(levo|vado|como|tero|creo)|"
+                      r"creo\s*sl|\b(levo|vado)\s*sl\b|\bsl\s*1\.[12]\b", re.I)  # Brose + alle Specialized-Motoren (auch SL 1.1)
 
 
 def is_brose(text):
@@ -169,6 +171,14 @@ SMART_RE = re.compile(r"smart\s*system|kiox\s*[35]00|purion\s*[24]00|led\s*remot
 SERVICE_PCT = 0.05   # Durchsicht/Service pauschal 5 % (Hannes 17.12.)
 
 
+def age_keep(age):
+    """Restwert-Anteil nach Alter (Hannes 18.12.): J1 −25 %, J2–3 je −12 %, ab J4 je −7 %, Untergrenze 30 %."""
+    if age < 1:
+        return 0.85
+    keep = 0.75 * 0.88 ** min(age - 1, 2) * 0.93 ** max(age - 3, 0)
+    return max(0.30, keep)
+
+
 def km_adjust(km):
     """4) Kilometer-Korrektur (Anteil)."""
     if not km:
@@ -199,7 +209,7 @@ def rule_value(text, year, zustand="", new_price=None, mileage=None):
     kr = KAUFRABATT.get(y, 0.10)
     street = uvp * (1 - kr)
     age = max(0, THIS_YEAR - y)
-    keep = 0.75 * 0.87 ** (age - 1) if age >= 1 else 0.85      # 2) Restwert-Formel (Händlerniveau)
+    keep = age_keep(age)                                          # 2) Restwert-Kurve (Händlerniveau)
     dealer = street * keep
     private = dealer * (1 - PRIVAT_ABSCHLAG)
     km = mileage if mileage else find_mileage(text)
@@ -225,7 +235,12 @@ GENERIC = {"bike", "ebike", "e-bike", "fahrrad", "defekt", "unfall", "bosch", "v
            "zustand", "sehr", "gut", "unbekannt", "vermutlich", "variante", "nicht", "erkennbar", "line", "active",
            "performance", "city", "trekking", "e-trekkingrad", "tiefeinsteiger", "rahmen", "größe", "groesse"}
 MTB_RE = re.compile(r"\bmtb\b|e-?mtb|mountain|fully|\bfs\b|hardtail|enduro|\btrail\b|\bpro\s*mtb|\bsx\b", re.I)
-MIN_COMPARABLES = 8   # erst ab so vielen echten Vergleichen gilt der Median als belastbar
+MIN_COMPARABLES = 5   # erst ab so vielen echten Vergleichen gilt der Median als belastbar (Hannes 18.12.)
+YEAR_TOL = 1          # Vergleichsräder: Baujahr ±1
+CAP_FACTOR = 1.10     # Formel höchstens Marktwert +10 %
+HINT_FACTOR = 1.30    # 💡 wenn Markt ≥ 1,3 × Formel …
+HINT_PRICE = 0.75     # … und Preis ≥ 25 % unter Markt
+SYS2_RE = re.compile(r"intuvia|nyon\s*\(?20(1[4-9]|20)|purion(?!\s*[24]00)|kiox(?!\s*[35]00)|\bgen\s*[234]\b|cx\s*gen\s*4|powerpack", re.I)
 
 
 def bike_type(text):
@@ -237,8 +252,8 @@ def drive_class(text):
     name, _ = drive_line(text)
     if name == DEFAULT_DRIVE[0]:
         return None
-    if "Brose" in name:
-        return "Brose"
+    if "Brose" in name or "Specialized" in name:
+        return "Brose"   # Brose und Specialized-Motoren (inkl. SL) als eine Klasse
     if name.startswith("Active"):
         return "Active"
     if name in ("Performance Line CX", "Performance Line SX", "Cargo Line"):
@@ -246,10 +261,20 @@ def drive_class(text):
     return "Performance"
 
 
+def smart_class(text):
+    """Bosch Smart System ja/nein; None = nicht erkennbar (dann wird nicht gefiltert)."""
+    if SMART_RE.search(text):
+        return "smart"
+    if SYS2_RE.search(text):
+        return "system2"
+    return None
+
+
 def comparable_median(ad_title, year, motor="bosch", text="", brand=None, model=None, exclude_id=None):
     """Median der Angebotspreise WIRKLICH vergleichbarer Räder:
     privat, intakt, gleiche Marke im Titel, gleicher Radtyp (City/Trekking vs. MTB),
-    gleiche Motorklasse (wenn erkennbar), Baujahr ±2 (wenn erkennbar).
+    gleiche Modellfamilie (erstes Modellwort, z. B. Kapoho/Lycan/Macina), gleiche Motorklasse und
+    Smart System ja/nein (wenn erkennbar), Baujahr ±1.
     Rückgabe: (median×0,9 oder None, Anzahl, Liste der Vergleiche)."""
     full = f"{ad_title} {text}"
     brand = (brand or brand_factor(full)[1] or "").lower().strip()
@@ -259,7 +284,7 @@ def comparable_median(ad_title, year, motor="bosch", text="", brand=None, model=
              if w not in GENERIC and w != brand and not re.fullmatch(r"20\d\d|\d+wh", w)]
     if not brand:  # ohne Marke kein fairer Vergleich
         return None, 0, []
-    my_type, my_drive = bike_type(full), drive_class(full)
+    my_type, my_drive, my_smart = bike_type(full), drive_class(full), smart_class(full)
     if brand == "bosch":   # Akku/Motor als Einzelteil, kein ganzes Rad
         return None, 0, []
     found, seen = [], set()
@@ -285,11 +310,14 @@ def comparable_median(ad_title, year, motor="bosch", text="", brand=None, model=
                 dc = drive_class(t)
                 if my_drive and dc and dc != my_drive:
                     continue
+                sc = smart_class(t)
+                if my_smart and sc and sc != my_smart:
+                    continue
                 y, hint = find_year(tl)
                 if year:
-                    # Baujahr muss erkennbar sein (Titel/Text) und ±2 Jahre passen; Technik-Hinweise
-                    # (625/750 Wh, Smart System …) schließen ältere Räder aus
-                    if not y or abs(y - year) > 2 or (hint and hint > year + 2):
+                    # Baujahr muss erkennbar sein (Titel/Text) und ±1 Jahr passen; Technik-Hinweise
+                    # (625/750 Wh, Smart System …) schließen deutlich neuere Räder aus
+                    if not y or abs(y - year) > YEAR_TOL or (hint and hint > year + YEAR_TOL):
                         continue
                 if model_word and model_word not in tl:
                     continue
@@ -313,11 +341,11 @@ def estimate(title, text, zustand="", year=None, new_price=None, mileage=None, b
     r["markt_interessant"] = False
     if med:
         mv = med * r["condition_factor"]
-        # 5) Marktcheck: belastbarer Median ist Obergrenze für einen intakten Privatpreis
-        if r["value"] > mv:
-            r["value"] = round(mv)
+        # 5) Marktcheck: Formel höchstens Marktwert +10 %
+        if r["value"] > mv * CAP_FACTOR:
+            r["value"] = round(mv * CAP_FACTOR)
             r["gedeckelt"] = True
         # Formel deutlich unter belastbarem Markt -> Hinweis "könnte interessant sein"
-        elif mv >= r["value"] * 1.5:
+        elif mv >= r["value"] * HINT_FACTOR:
             r["markt_interessant"] = True
     return r
