@@ -1,8 +1,8 @@
 # Bewertungsprotokoll – jedes geprüfte E-Bike
 
-Stand 2026-12-17 21:08 · 800 Räder geprüft · 45 mit Schätzwert · 755 aussortiert
+Stand 2026-12-18 04:57 · 800 Räder geprüft · 45 mit Schätzwert · 755 aussortiert
 
-**Methode:** Neupreis (UVP aus Spezifikation, sonst geschätzt nach Motor/Marke/Akku) − Kaufrabatt je Modelljahr → Alterswertverlust (Restwert 0,75 × 0,87^(Alter−1)) → Privatverkauf −15 % → Kilometer (<2.000 +5 %, ≤7.000 ±0, ≤15.000 −7,5 %, darüber −15 %) → Bosch System 2 −5 % → Zustand/Schäden → minus Servicekosten → höchstens Median vergleichbarer willhaben-Angebote × 0,9. Deal ab 30 %, Alarm ab 45 % unter Schätzwert.
+**Methode:** Neupreis (UVP aus Spezifikation, sonst geschätzt nach Motor/Marke/Akku) − Kaufrabatt je Modelljahr → Alterswertverlust (Restwert 0,75 × 0,87^(Alter−1)) → Privatverkauf −15 % → Kilometer (<2.000 +5 %, ≤7.000 ±0, ≤15.000 −7,5 %, darüber −15 %) → Bosch System 2 −5 % → Zustand/Schäden → Durchsicht −5 % = Formelwert. Marktcheck: nur private, intakte Räder gleicher Marke, gleicher Radtyp und Motorklasse, Baujahr ±2; ab 8 Vergleichen gilt Median × 0,9 als Marktwert – Obergrenze, und bei Markt ≥ 1,5 × Formel gibt es einen 💡-Hinweis. Deal ab 30 %, Alarm ab 45 % unter Schätzwert. Details: BEWERTUNG.xlsx, Blatt 1.
 
 ## Räder mit Schätzwert (neueste zuerst)
 
@@ -23,10 +23,10 @@ Geprüft 2026-12-17 19:40 · Wien (142.8 km) · Gebraucht
 | 5. Kilometer | +0 % (2672 km) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **1.149 €** |
-| Angebotspreis | 1.050 € → **9 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −62 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **1.187 €** |
+| Angebotspreis | 1.050 € → **12 % unter Schätzwert** |
 
 ### [Fischer Cita 5.0i Damen E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-cita-5-0i-damen-e-bike-1169280567/) – 800 € · bewertet
 
@@ -46,10 +46,10 @@ Geprüft 2026-12-17 01:31 · Wolkersdorf im Weinviertel (162.3 km) · Neuwertig
 | 5. Kilometer | +5 % (1044 km) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −0 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **874 €** |
-| Angebotspreis | 800 € → **8 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −44 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **830 €** |
+| Angebotspreis | 800 € → **4 % unter Schätzwert** |
 
 ### [Ghost Teru](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ghost-teru-1599974354/) – 800 € · bewertet
 
@@ -69,12 +69,12 @@ Geprüft 2026-12-16 19:21 · Hochfilzen (147.4 km) · Gebraucht
 | 5. Kilometer | +0 % (3333 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | Median 6 vergleichbarer Angebote × 0,9 = 752 € → **Wert gedeckelt** |
-| **Schätzwert** | **752 €** |
-| Angebotspreis | 800 € → **6 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −58 € |
+| 9. Marktcheck | nur 3 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **1.110 €** |
+| Angebotspreis | 800 € → **28 % unter Schätzwert** |
 
-### [E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1680002836/) – 1.100 € · bewertet
+### [E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1680002836/) – 1.100 € · Markt-Hinweis
 
 Geprüft 2026-12-15 16:48 · Lambach (36.8 km) · Gebraucht
 
@@ -91,10 +91,10 @@ Geprüft 2026-12-15 16:48 · Lambach (36.8 km) · Gebraucht
 | 5. Kilometer | +0 % (2064 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **889 €** |
-| Angebotspreis | 1.100 € → **24 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −49 € |
+| 9. Marktcheck | Median von 17 vergleichbaren Privatangeboten × 0,9 = 1.665 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **940 €** |
+| Angebotspreis | 1.100 € → **17 % über Schätzwert** |
 
 ### [E-Bike Genesis](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-genesis-1829486426/) – 850 € · bewertet
 
@@ -114,10 +114,10 @@ Geprüft 2026-12-14 22:45 · Deutschlandsberg (159.0 km) · Gebraucht
 | 5. Kilometer | +5 % (500 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −0 € |
-| 9. Marktcheck | Median 47 vergleichbarer Angebote × 0,9 = 1.799 € (liegt darüber, keine Deckelung) |
-| **Schätzwert** | **865 €** |
-| Angebotspreis | 850 € → **2 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −43 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **822 €** |
+| Angebotspreis | 850 € → **3 % über Schätzwert** |
 
 ### [Bulls E-Stream Evo AM4 Fully](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bulls-e-stream-evo-am4-fully-1713033843/) – 1.190 € · bewertet
 
@@ -137,12 +137,12 @@ Geprüft 2026-12-14 05:49 · Marchtrenk (22.3 km) · Gebraucht
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 0.8 (Defekt/Unfall allgemein (-20%)) |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **1.202 €** |
-| Angebotspreis | 1.190 € → **1 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −68 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **1.284 €** |
+| Angebotspreis | 1.190 € → **7 % unter Schätzwert** |
 
-### [E- Bike Pegasus Solero E8 - Bosch 500Wh](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-pegasus-solero-e8-bosch-500wh-950678877/) – 600 € · bewertet
+### [E- Bike Pegasus Solero E8 - Bosch 500Wh](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-pegasus-solero-e8-bosch-500wh-950678877/) – 600 € · Deal ≥30%
 
 Geprüft 2026-12-13 14:53 · Wien (153.2 km) · Gebraucht
 
@@ -160,10 +160,10 @@ Geprüft 2026-12-13 14:53 · Wien (153.2 km) · Gebraucht
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | nur 2 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **807 €** |
-| Angebotspreis | 600 € → **26 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −48 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **909 €** |
+| Angebotspreis | 600 € → **34 % unter Schätzwert** |
 
 ### [E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1819451314/) – 929 € · bewertet
 
@@ -182,10 +182,10 @@ Geprüft 2026-12-13 14:53 · Attnang-Puchheim (48.0 km) · Gebraucht
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **1.019 €** |
-| Angebotspreis | 929 € → **9 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −58 € |
+| 9. Marktcheck | nur 6 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **1.110 €** |
+| Angebotspreis | 929 € → **16 % unter Schätzwert** |
 
 ### [E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1134016988/) – 750 € · bewertet
 
@@ -204,10 +204,10 @@ Geprüft 2026-12-13 01:37 · Wien (147.8 km) · Gebraucht
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **559 €** |
-| Angebotspreis | 750 € → **34 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −35 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **674 €** |
+| Angebotspreis | 750 € → **11 % über Schätzwert** |
 
 ### [Damen E-BIKE](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/damen-e-bike-1211781619/) – 1.000 € · bewertet
 
@@ -227,10 +227,10 @@ Geprüft 2026-12-13 01:37 · Wilhelmsburg (91.9 km) · Neuwertig
 | 5. Kilometer | +5 % (173 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 0.85 (Defekt/Unfall allgemein (-20%)) |
-| 8. Service/Durchsicht | −0 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **883 €** |
-| Angebotspreis | 1.000 € → **13 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −44 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **839 €** |
+| Angebotspreis | 1.000 € → **19 % über Schätzwert** |
 
 ### [E-Bike, Haibike SDURO HardSeven Life 8.0](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-haibike-sduro-hardseven-life-8-0-2079665185/) – 1.200 € · bewertet
 
@@ -250,10 +250,10 @@ Geprüft 2026-12-12 09:35 · Kuchl (105.3 km) · Gebraucht
 | 5. Kilometer | -7.5 % (8695 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −200 € |
-| 9. Marktcheck | nur 2 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **543 €** |
-| Angebotspreis | 1.200 € → **121 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −37 € |
+| 9. Marktcheck | nur 3 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **706 €** |
+| Angebotspreis | 1.200 € → **70 % über Schätzwert** |
 
 ### [E-Bike Cube Kathmandu Hybrid EXC](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-cube-kathmandu-hybrid-exc-2073587420/) – 500 € · bewertet
 
@@ -273,10 +273,10 @@ Geprüft 2026-12-11 18:39 · Salzburg (106.6 km) · Defekt · **defekt/Unfall**
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 0.7 (Motor defekt (-30%)) |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | Median 8 vergleichbarer Angebote × 0,9 = 2.137 € (liegt darüber, keine Deckelung) |
-| **Schätzwert** | **346 €** |
-| Angebotspreis | 500 € → **45 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −25 € |
+| 9. Marktcheck | nur 7 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **471 €** |
+| Angebotspreis | 500 € → **6 % über Schätzwert** |
 
 ### [City/ Trekking-E-Bike W I N O R A Sinus IX 1 0 inkl. Fahrradtasche](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/city-trekking-e-bike-w-i-n-o-r-a-sinus-ix-1-0-inkl-fahrradtasche-1148266414/) – 850 € · bewertet
 
@@ -296,10 +296,10 @@ Geprüft 2026-12-11 09:54 · Liezen (58.8 km) · Gebraucht
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | nur 1 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **653 €** |
-| Angebotspreis | 850 € → **30 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −40 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **763 €** |
+| Angebotspreis | 850 € → **11 % über Schätzwert** |
 
 ### [Bulls E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bulls-e-bike-1467033498/) – 950 € · bewertet
 
@@ -318,10 +318,10 @@ Geprüft 2026-12-11 09:08 · Ried in der Riedmark (23.6 km) · Gebraucht
 | 5. Kilometer | +5 % (1350 km) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −0 € |
-| 9. Marktcheck | Median 53 vergleichbarer Angebote × 0,9 = 2.159 € (liegt darüber, keine Deckelung) |
-| **Schätzwert** | **1.165 €** |
-| Angebotspreis | 950 € → **18 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −58 € |
+| 9. Marktcheck | nur 1 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **1.108 €** |
+| Angebotspreis | 950 € → **14 % unter Schätzwert** |
 
 ### [Ktm E-bike Macina Team 291 48/29](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-macina-team-291-48-29-1709886261/) – 1.100 € · bewertet
 
@@ -341,10 +341,10 @@ Geprüft 2026-12-11 08:31 · St. Pölten (94.0 km) · Gebraucht
 | 5. Kilometer | -7.5 % (11422 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −200 € |
-| 9. Marktcheck | Median 36 vergleichbarer Angebote × 0,9 = 2.182 € (liegt darüber, keine Deckelung) |
-| **Schätzwert** | **808 €** |
-| Angebotspreis | 1.100 € → **36 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −50 € |
+| 9. Marktcheck | Median von 20 vergleichbaren Privatangeboten × 0,9 = 1.485 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **958 €** |
+| Angebotspreis | 1.100 € → **15 % über Schätzwert** |
 
 ### [Husqvarna Tourer E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/husqvarna-tourer-e-bike-1581190703/) – 1.115 € · bewertet
 
@@ -363,10 +363,10 @@ Geprüft 2026-12-11 06:07 · Mooskirchen (141.0 km) · Neuwertig
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | Median 14 vergleichbarer Angebote × 0,9 = 2.227 € (liegt darüber, keine Deckelung) |
-| **Schätzwert** | **1.188 €** |
-| Angebotspreis | 1.115 € → **6 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −67 € |
+| 9. Marktcheck | nur 2 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **1.271 €** |
+| Angebotspreis | 1.115 € → **12 % unter Schätzwert** |
 
 ### [Verkaufe ein Conway Xyron 427 (Rahmen beschädigt)](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ein-conway-xyron-427-rahmen-beschaedigt-1137911904/) – 800 € · bewertet
 
@@ -386,10 +386,10 @@ Geprüft 2026-12-10 16:32 · Hartberg (149.6 km) · Gebraucht · **defekt/Unfall
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 0.8 (Defekt/Unfall allgemein (-20%)) |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | Median 39 vergleichbarer Angebote × 0,9 = 2.871 € (liegt darüber, keine Deckelung) |
-| **Schätzwert** | **961 €** |
-| Angebotspreis | 800 € → **17 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −56 € |
+| 9. Marktcheck | nur 3 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **1.055 €** |
+| Angebotspreis | 800 € → **24 % unter Schätzwert** |
 
 ### [KTM - Macina CROSS 9 CX5](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-9-cx5-1875316243/) – 1.000 € · bewertet
 
@@ -409,12 +409,12 @@ Geprüft 2026-12-10 08:57 · Heidenreichstein (102.8 km) · Gebraucht
 | 5. Kilometer | +0 % (4969 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | Median 38 vergleichbarer Angebote × 0,9 = 1.233 € (liegt darüber, keine Deckelung) |
-| **Schätzwert** | **491 €** |
-| Angebotspreis | 1.000 € → **104 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −30 € |
+| 9. Marktcheck | Median von 17 vergleichbaren Privatangeboten × 0,9 = 1.395 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **561 €** |
+| Angebotspreis | 1.000 € → **78 % über Schätzwert** |
 
-### [E bike sinus](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-sinus-1955553059/) – 450 € · Deal ≥30%
+### [E bike sinus](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-sinus-1955553059/) – 450 € · Alarm ≥45%
 
 Geprüft 2026-12-10 08:48 · Golling an der Salzach (106.6 km) · Neuwertig
 
@@ -432,12 +432,12 @@ Geprüft 2026-12-10 08:48 · Golling an der Salzach (106.6 km) · Neuwertig
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | Median 8 vergleichbarer Angebote × 0,9 = 900 € (liegt darüber, keine Deckelung) |
-| **Schätzwert** | **716 €** |
-| Angebotspreis | 450 € → **37 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −43 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **823 €** |
+| Angebotspreis | 450 € → **45 % unter Schätzwert** |
 
-### [E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1953571489/) – 900 € · bewertet
+### [E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1953571489/) – 900 € · Markt-Hinweis
 
 Geprüft 2026-12-10 06:19 · Aigen-Schlägl (67.8 km) · Gebraucht
 
@@ -455,10 +455,10 @@ Geprüft 2026-12-10 06:19 · Aigen-Schlägl (67.8 km) · Gebraucht
 | 5. Kilometer | +0 % (5590 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **674 €** |
-| Angebotspreis | 900 € → **34 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −39 € |
+| 9. Marktcheck | Median von 20 vergleichbaren Privatangeboten × 0,9 = 1.485 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **735 €** |
+| Angebotspreis | 900 € → **22 % über Schätzwert** |
 
 ### [E-Mountainbike LIQBIKE LIQROCK (BJ 2019) - 29 Zoll, RH 47 cm, Bosch Performance CX, 500 Wh](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-mountainbike-liqbike-liqrock-bj-2019-29-zoll-rh-47-cm-bosch-performance-cx-500-wh-2072707470/) – 950 € · bewertet
 
@@ -477,10 +477,10 @@ Geprüft 2026-12-09 16:55 · Eberschwang (60.4 km) · Gebraucht
 | 5. Kilometer | +0 % (4600 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | nur 1 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **916 €** |
-| Angebotspreis | 950 € → **4 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −51 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **966 €** |
+| Angebotspreis | 950 € → **2 % unter Schätzwert** |
 
 ### [Hibike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hibike-1918001473/) – 1.000 € · bewertet
 
@@ -500,10 +500,10 @@ Geprüft 2026-12-09 14:46 · Graz (140.0 km) · Gebraucht
 | 5. Kilometer | +0 % (5000 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | nur 2 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **1.060 €** |
-| Angebotspreis | 1.000 € → **6 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −58 € |
+| 9. Marktcheck | nur 1 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **1.102 €** |
+| Angebotspreis | 1.000 € → **9 % unter Schätzwert** |
 
 ### [Genesis E-Cross 2.2 PT Gent](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/genesis-e-cross-2-2-pt-gent-1149604186/) – 1.190 € · bewertet
 
@@ -523,10 +523,10 @@ Geprüft 2026-12-09 09:29 · Linz (27.1 km) · Gebraucht
 | 5. Kilometer | +5 % (1799 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −0 € |
-| 9. Marktcheck | nur 2 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **1.440 €** |
-| Angebotspreis | 1.190 € → **17 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −72 € |
+| 9. Marktcheck | nur 3 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **1.368 €** |
+| Angebotspreis | 1.190 € → **13 % unter Schätzwert** |
 
 ### [FISCHER CITA 6. oi eBike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-cita-6-oi-ebike-1816041239/) – 800 € · bewertet
 
@@ -546,10 +546,10 @@ Geprüft 2026-12-09 08:34 · Graz (140.5 km) · Gebraucht
 | 5. Kilometer | +0 % (4242 km) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **663 €** |
-| Angebotspreis | 800 € → **21 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −38 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **725 €** |
+| Angebotspreis | 800 € → **10 % über Schätzwert** |
 
 ### [Damen Fahrrad Cube 500](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/damen-fahrrad-cube-500-1720873745/) – 900 € · bewertet
 
@@ -569,10 +569,10 @@ Geprüft 2026-12-09 06:34 · Wolfern (0.9 km) · Gebraucht
 | 5. Kilometer | +0 % (2963 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | Median 65 vergleichbarer Angebote × 0,9 = 1.350 € (liegt darüber, keine Deckelung) |
-| **Schätzwert** | **443 €** |
-| Angebotspreis | 900 € → **103 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −27 € |
+| 9. Marktcheck | nur 6 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **516 €** |
+| Angebotspreis | 900 € → **74 % über Schätzwert** |
 
 ### [E-Bike KTM Macina Central 5 RT 2021 Größe S, Fahrrad mit Tiefeinstieg](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-macina-central-5-rt-2021-groesse-s-fahrrad-mit-tiefeinstieg-1406456550/) – 1.149 € · bewertet
 
@@ -589,10 +589,10 @@ Geprüft 2026-12-08 18:57 · Lengau (79.1 km) · Gebraucht
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | nur 2 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **1.101 €** |
-| Angebotspreis | 1.149 € → **4 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −63 € |
+| 9. Marktcheck | Median von 9 vergleichbaren Privatangeboten × 0,9 = 1.485 € → passt zur Formel |
+| **Schätzwert** | **1.188 €** |
+| Angebotspreis | 1.149 € → **3 % unter Schätzwert** |
 
 ### [Rockrider E-Mountainbike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/rockrider-e-mountainbike-857310979/) – 750 € · bewertet
 
@@ -612,12 +612,12 @@ Geprüft 2026-12-07 18:22 · Wien (155.5 km) · Gebraucht
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **437 €** |
-| Angebotspreis | 750 € → **72 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −29 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **558 €** |
+| Angebotspreis | 750 € → **34 % über Schätzwert** |
 
-### [E Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-796551828/) – 750 € · bewertet
+### [E Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-796551828/) – 750 € · Markt-Hinweis
 
 Geprüft 2026-12-07 18:22 · Baden (138.7 km) · Gebraucht
 
@@ -635,10 +635,10 @@ Geprüft 2026-12-07 18:22 · Baden (138.7 km) · Gebraucht
 | 5. Kilometer | +0 % (2320 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **562 €** |
-| Angebotspreis | 750 € → **33 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −33 € |
+| 9. Marktcheck | Median von 17 vergleichbaren Privatangeboten × 0,9 = 1.395 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **628 €** |
+| Angebotspreis | 750 € → **19 % über Schätzwert** |
 
 ### [KTM Elektrorad Herren](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-elektrorad-herren-906918793/) – 1.200 € · bewertet
 
@@ -658,10 +658,10 @@ Geprüft 2026-12-07 16:17 · Scheibbs (60.0 km) · Gebraucht
 | 5. Kilometer | -7.5 % (9313 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −200 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **806 €** |
-| Angebotspreis | 1.200 € → **49 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −50 € |
+| 9. Marktcheck | Median von 17 vergleichbaren Privatangeboten × 0,9 = 1.665 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **956 €** |
+| Angebotspreis | 1.200 € → **26 % über Schätzwert** |
 
 ### [E-Bike Kalkhof](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-kalkhof-1577120750/) – 1.100 € · bewertet
 
@@ -681,10 +681,10 @@ Geprüft 2026-12-07 11:36 · Kapfenberg (100.1 km) · Gebraucht
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | nur 1 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **1.010 €** |
-| Angebotspreis | 1.100 € → **9 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −58 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **1.102 €** |
+| Angebotspreis | 1.100 € → **0 % unter Schätzwert** |
 
 ### [FANTIC INTEGRA FAT Sport Größe L E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fantic-integra-fat-sport-groesse-l-e-bike-1264997567/) – 1.100 € · bewertet
 
@@ -703,10 +703,10 @@ Geprüft 2026-12-07 08:59 · Wien (146.2 km) · Gebraucht
 | 5. Kilometer | +5 % (1400 km) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −0 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **1.363 €** |
-| Angebotspreis | 1.100 € → **19 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −68 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **1.295 €** |
+| Angebotspreis | 1.100 € → **15 % unter Schätzwert** |
 
 ### [Triumph E Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/triumph-e-bike-1036831206/) – 1.050 € · bewertet
 
@@ -726,10 +726,10 @@ Geprüft 2026-12-07 07:44 · Dorfbeuern (100.4 km) · Neuwertig
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | nur 1 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **860 €** |
-| Angebotspreis | 1.050 € → **22 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −51 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **959 €** |
+| Angebotspreis | 1.050 € → **9 % über Schätzwert** |
 
 ### [Nagelneue Bosch PowerTube 625 mit Ladegerät](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nagelneue-bosch-powertube-625-mit-ladegeraet-1938520454/) – 650 € · bewertet
 
@@ -749,10 +749,10 @@ Geprüft 2026-12-07 02:37 · Wien (146.1 km) · Neuwertig
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | nur 1 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **135 €** |
-| Angebotspreis | 650 € → **381 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −14 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **271 €** |
+| Angebotspreis | 650 € → **140 % über Schätzwert** |
 
 ### [Bosch X-Fact 500Wh](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bosch-x-fact-500wh-1123754010/) – 1.200 € · bewertet
 
@@ -771,9 +771,9 @@ Geprüft 2026-12-06 14:31 · Marchtrenk (22.3 km) · Neuwertig
 | 5. Kilometer | +5 % (120 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −0 € |
-| 9. Marktcheck | Median 4 vergleichbarer Angebote × 0,9 = 1.350 € → **Wert gedeckelt** |
-| **Schätzwert** | **1.418 €** |
+| 8. Service/Durchsicht | −5 % = −74 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **1.407 €** |
 | Angebotspreis | 1.200 € → **15 % unter Schätzwert** |
 
 ### [E-Bike Centurion Backfire XL 58](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-centurion-backfire-xl-58-1121525010/) – 1.100 € · bewertet
@@ -794,10 +794,10 @@ Geprüft 2026-12-06 12:32 · Michaelerberg-Pruggern (86.8 km) · Gebraucht
 | 5. Kilometer | +5 % (981 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −0 € |
-| 9. Marktcheck | nur 2 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **1.227 €** |
-| Angebotspreis | 1.100 € → **10 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −61 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **1.166 €** |
+| Angebotspreis | 1.100 € → **6 % unter Schätzwert** |
 
 ### [Genesis E-Touring 2.0](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/genesis-e-touring-2-0-1191890450/) – 1.150 € · bewertet
 
@@ -816,12 +816,12 @@ Geprüft 2026-12-06 09:59 · Lanzenkirchen (144.8 km) · Gebraucht
 | 5. Kilometer | +0 % (6717 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | Median 5 vergleichbarer Angebote × 0,9 = 2.159 € (liegt darüber, keine Deckelung) |
-| **Schätzwert** | **886 €** |
-| Angebotspreis | 1.150 € → **30 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −49 € |
+| 9. Marktcheck | nur 1 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **936 €** |
+| Angebotspreis | 1.150 € → **23 % über Schätzwert** |
 
-### [Cube E bike(ab 1.40m)](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-ab-1-40m-1261667596/) – 1.200 € · bewertet
+### [Cube E bike(ab 1.40m)](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-ab-1-40m-1261667596/) – 1.200 € · Markt-Hinweis
 
 Geprüft 2026-12-05 09:15 · St. Pölten (94.0 km) · Gebraucht
 
@@ -838,12 +838,12 @@ Geprüft 2026-12-05 09:15 · St. Pölten (94.0 km) · Gebraucht
 | 5. Kilometer | +0 % (3000 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | nur 3 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **1.151 €** |
-| Angebotspreis | 1.200 € → **4 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −63 € |
+| 9. Marktcheck | Median von 8 vergleichbaren Privatangeboten × 0,9 = 2.138 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **1.188 €** |
+| Angebotspreis | 1.200 € → **1 % über Schätzwert** |
 
-### [Gelegenheit - KTM Macina Cross P610](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gelegenheit-ktm-macina-cross-p610-1627652374/) – 870 € · bewertet
+### [Gelegenheit - KTM Macina Cross P610](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gelegenheit-ktm-macina-cross-p610-1627652374/) – 870 € · Markt-Hinweis
 
 Geprüft 2026-12-04 18:28 · Wien (141.9 km) · Gebraucht
 
@@ -861,12 +861,12 @@ Geprüft 2026-12-04 18:28 · Wien (141.9 km) · Gebraucht
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | nur 2 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **839 €** |
-| Angebotspreis | 870 € → **4 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −49 € |
+| 9. Marktcheck | Median von 10 vergleichbaren Privatangeboten × 0,9 = 1.485 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **940 €** |
+| Angebotspreis | 870 € → **7 % unter Schätzwert** |
 
-### [KTM MACINA CROSS XT 11 CX5 E-BIKE](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-970177709/) – 940 € · bewertet
+### [KTM MACINA CROSS XT 11 CX5 E-BIKE](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-970177709/) – 940 € · Markt-Hinweis
 
 Geprüft 2026-12-04 18:04 · Afritz am See (162.7 km) · Gebraucht
 
@@ -884,10 +884,10 @@ Geprüft 2026-12-04 18:04 · Afritz am See (162.7 km) · Gebraucht
 | 5. Kilometer | -7.5 % (11150 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −200 € |
-| 9. Marktcheck | Median 37 vergleichbarer Angebote × 0,9 = 1.215 € (liegt darüber, keine Deckelung) |
-| **Schätzwert** | **521 €** |
-| Angebotspreis | 940 € → **80 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −36 € |
+| 9. Marktcheck | Median von 16 vergleichbaren Privatangeboten × 0,9 = 1.440 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **685 €** |
+| Angebotspreis | 940 € → **37 % über Schätzwert** |
 
 ### [E-Bike Diamant Onyx](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-diamant-onyx-1836317995/) – 900 € · bewertet
 
@@ -907,10 +907,10 @@ Geprüft 2026-12-04 14:25 · Seitenstetten (22.6 km) · Gebraucht
 | 5. Kilometer | +5 % (1800 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −0 € |
-| 9. Marktcheck | nur 1 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **844 €** |
-| Angebotspreis | 900 € → **7 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −42 € |
+| 9. Marktcheck | nur 2 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **802 €** |
+| Angebotspreis | 900 € → **12 % über Schätzwert** |
 
 ### [I: SY Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/i-sy-bike-924406578/) – 600 € · bewertet
 
@@ -930,10 +930,10 @@ Geprüft 2026-12-04 12:44 · Wien (149.9 km) · Gebraucht
 | 5. Kilometer | +0 % (6200 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **703 €** |
-| Angebotspreis | 600 € → **15 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −40 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **763 €** |
+| Angebotspreis | 600 € → **21 % unter Schätzwert** |
 
 ### [E- Trekkingrad](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-trekkingrad-807760773/) – 1.200 € · bewertet
 
@@ -953,10 +953,10 @@ Geprüft 2026-12-04 10:39 · Wien (152.9 km) · Gebraucht
 | 5. Kilometer | -15 % (18000 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −350 € |
-| 9. Marktcheck | Median 30 vergleichbarer Angebote × 0,9 = 1.436 € (liegt darüber, keine Deckelung) |
-| **Schätzwert** | **798 €** |
-| Angebotspreis | 1.200 € → **50 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −57 € |
+| 9. Marktcheck | Median von 17 vergleichbaren Privatangeboten × 0,9 = 1.665 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **1.091 €** |
+| Angebotspreis | 1.200 € → **10 % über Schätzwert** |
 
 ### [Elektro Fahrrad ( E Bike )](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektro-fahrrad-e-bike-1467003863/) – 700 € · bewertet
 
@@ -975,10 +975,10 @@ Geprüft 2026-12-04 10:02 · Graz (138.4 km) · Neuwertig
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −150 € |
-| 9. Marktcheck | nur 0 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **467 €** |
-| Angebotspreis | 700 € → **50 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −31 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **585 €** |
+| Angebotspreis | 700 € → **20 % über Schätzwert** |
 
 ### [Stevens Trekking E-Bike Bosch Motor](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/stevens-trekking-e-bike-bosch-motor-1585838427/) – 650 € · bewertet
 
@@ -997,10 +997,10 @@ Geprüft 2026-12-04 08:03 · Tiefgraben (81.7 km) · Gebraucht
 | 5. Kilometer | -7.5 % (13345 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −200 € |
-| 9. Marktcheck | nur 3 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **740 €** |
-| Angebotspreis | 650 € → **12 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −47 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **893 €** |
+| Angebotspreis | 650 € → **27 % unter Schätzwert** |
 
 ### [Niu nqi sport](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/niu-nqi-sport-1004000482/) – 1.200 € · bewertet
 
@@ -1019,15 +1019,25 @@ Geprüft 2026-12-04 01:43 · Graz (141.4 km) · Gebraucht
 | 5. Kilometer | +0 % (4100 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −100 € |
-| 9. Marktcheck | nur 1 Vergleichsangebote → keine Deckelung |
-| **Schätzwert** | **921 €** |
-| Angebotspreis | 1.200 € → **30 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −51 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
+| **Schätzwert** | **969 €** |
+| Angebotspreis | 1.200 € → **24 % über Schätzwert** |
 
 ## Aussortierte Räder (ohne Schätzwert, mit Grund)
 
 | Geprüft | Anzeige | Preis | Grund | erkannt |
 |---|---|---|---|---|
+| 2026-12-17 23:29 | [Ebike focus](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ebike-focus-1807288990/) | 360 € | kein Bosch-/Brose-Motor erkennbar | Focus unbekannt (Focus-Trekking/Tour-Modell vermutet, Variante nicht bestimmbar) unbekannt |
+| 2026-12-17 23:29 | [Damen E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/damen-e-bike-1015961103/) | 550 € | Modelljahr unbekannt |  |
+| 2026-12-17 23:29 | [Dyu f3d](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/dyu-f3d-1752729108/) | 300 € | kein Bosch-/Brose-Motor erkennbar |  |
+| 2026-12-17 23:29 | [e-Bike mit 2x Akku / klappbar / 140km](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-mit-2x-akku-klappbar-140km-1866250573/) | 920 € | kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text) |  |
+| 2026-12-17 23:29 | [Electric Fahrrad 28' 350w](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/electric-fahrrad-28-350w-1128960612/) | 380 € | kein Bosch-/Brose-Motor erkennbar |  |
+| 2026-12-17 23:29 | [Nero Thunder Elektro-Lastendreirad mit Kabine - reparaturbed](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nero-thunder-elektro-lastendreirad-mit-kabine-reparaturbeduerftig-1064527849/) | 1.200 € | kein Bosch-/Brose-Motor erkennbar |  |
+| 2026-12-17 23:29 | [E-Bike Kalkhoff 7 Gang](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-kalkhoff-7-gang-870221113/) | 800 € | kein Bosch-/Brose-Motor erkennbar |  |
+| 2026-12-17 23:29 | [FISCHER ETH 1806-S1 Trekkingrad (Laufradgröße: 28 Zoll, Herr](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-eth-1806-s1-trekkingrad-laufradgroesse-28-zoll-herren-rad-422-wh-1504351327/) | 400 € | kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text) |  |
+| 2026-12-17 23:28 | [E-mtb Serious Bear Peak 7000 E-MTB - Shimano STEPS - 504 Wh ](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-mtb-serious-bear-peak-7000-e-mtb-shimano-steps-504-wh-27-5-1377837369/) | 990 € | kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text) |  |
+| 2026-12-17 23:28 | [E-Bike Geero 2 City Classic](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-geero-2-city-classic-2018743054/) | 1.099 € | Motor laut Foto/Spezifikation: andere | Geero 2 City Classic 2020 andere |
 | 2026-12-17 19:41 | [KTM E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-2020004927/) | 600 € | Modelljahr unbekannt | KTM unbekannt (KTM-Hardtail mit Bosch-Display, Variante nicht erkennbar) Bosch |
 | 2026-12-17 19:40 | [EBIKE OUXI V8 ULTRA](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ebike-ouxi-v8-ultra-1457666585/) | 1.150 € | kein Bosch-/Brose-Motor erkennbar | OUXI V8 Ultra (Standard, 720Wh Einzelakku, Fatbike 20 Zoll) 2026 unbekannt |
 | 2026-12-17 19:40 | [FLYER Gotour 5 E-Bike - Panasonic Mittelmotor - ohne oder mi](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/flyer-gotour-5-e-bike-panasonic-mittelmotor-ohne-oder-mit-neuer-batterie-947767725/) | 800 € | kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text) |  |
@@ -1773,13 +1783,3 @@ Geprüft 2026-12-04 01:43 · Graz (141.4 km) · Gebraucht
 | 2026-12-03 20:35 | [E Bike Cross profi](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-cross-profi-1246084697/) | 560 € | kein Bosch-/Brose-Motor erkennbar |  |
 | 2026-12-03 20:17 | [E-Bike, Winora F1, 36V, 250W, 28'](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-winora-f1-36v-250w-28-1795132457/) | 474 € | kein Bosch-/Brose-Motor erkennbar |  |
 | 2026-12-03 20:07 | [E-Bike 20 Zoll](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-20-zoll-1893096354/) | 500 € | kein Bosch-/Brose-Motor erkennbar | COLORWAY BK6S 20" Faltbar 250W (BK6S-BLACK) unbekannt |
-| 2026-12-03 19:40 | [Himo Z20 Plus E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/himo-z20-plus-e-bike-1433589371/) | 560 € | Motor laut Foto/Spezifikation: andere | HIMO Z20 Plus (Faltrad, 6-Gang Shimano, Drehmomentsensor) 2023 andere |
-| 2026-12-03 18:18 | [Sharp E-Bike Milano NEU](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sharp-e-bike-milano-neu-1427187878/) | 725 € | Motor laut Foto/Spezifikation: Bafang | Sharp City Electric Bike BK-DM03-EB (Verkäufer: Milano) 2025 Bafang |
-| 2026-12-03 17:45 | [Scheunenfund Elktrofahrrad Hercules](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/scheunenfund-elktrofahrrad-hercules-1521980521/) | 150 € | kein Bosch-/Brose-Motor erkennbar | Hercules Electra (Variante unbekannt, ggf. Classic) 1995 unbekannt |
-| 2026-12-03 17:09 | [SWFT Volt E-Bike - Nagelneu & Originalverpackt (OVP)](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/swft-volt-e-bike-nagelneu-originalverpackt-ovp-1079741545/) | 800 € | kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text) |  |
-| 2026-12-03 17:09 | [SWFT Fleet Comfort Cruisers E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/swft-fleet-comfort-cruisers-e-bike-1199584992/) | 850 € | kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text) |  |
-| 2026-12-03 16:33 | [Rover Fold E-Bike Faltrad Neu originalverpackt](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/rover-fold-e-bike-faltrad-neu-originalverpackt-2036035271/) | 499 € | kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text) |  |
-| 2026-12-03 16:05 | [Elektrofahrrad](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektrofahrrad-880586466/) | 500 € | kein Bosch-/Brose-Motor erkennbar | Schachner unbekannt (vermutlich Easy-Bike-26-ähnliches Tiefeinsteiger-Modell, nicht bestätigt) andere |
-| 2026-12-03 15:47 | [E-Bike REX](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-rex-1657034690/) | 499 € | kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text) |  |
-| 2026-12-03 15:38 | [GRACE MX II Urban E-Bike NOTVERKAUF](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/grace-mx-ii-urban-e-bike-notverkauf-846610396/) | 899 € | Modelljahr unbekannt | GRACE MX II Urban Brose |
-| 2026-12-03 15:38 | [E bike 25 kmh](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-25-kmh-1357063316/) | 600 € | kein Bosch-/Brose-Motor erkennbar | unbekannt (Schriftzug evtl. BENOCULO) unbekannt, faltbares 20-Zoll-Fatbike unbekannt |
