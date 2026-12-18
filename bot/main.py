@@ -1185,6 +1185,11 @@ def run_merkliste():
     rows = fl.get("rowsFound")
     print(f"Merkliste: {len(items)} Einträge gelesen" + (f" (laut willhaben {rows})" if rows else "")
           + f", {len(new)} neu")
+    try:  # gleicher Login: Resonanz der eigenen Anzeigen (Aufrufe, Merker, Hochschieben) mitschreiben
+        import meine
+        meine.collect()
+    except Exception as e:  # noqa: BLE001
+        print("Eigene Anzeigen fehlgeschlagen:", e)
     state["merkliste_checked"] = now()
     state["merkliste_count"] = len(items)
     save(STATE, state)
