@@ -2,6 +2,7 @@
 
   python bot/main.py search   # every ~10 min: new defekt/unfall bikes + Bosch deals
   python bot/main.py watch    # 3x daily: check watchlist for price/text/status changes
+  python bot/main.py merkliste  # 1x daily: new ads from Hannes' willhaben-Merkliste -> watchlist (needs WH_COOKIE)
 
 Only reads public willhaben pages. Never buys or contacts anyone.
 """
@@ -839,12 +840,87 @@ def run_odo():
     print(f"ODO {found}/{len(details)} mit Laufleistung ({len(ids) - len(details)} gelöscht)")
 
 
+# ---------------------------------------------------------------- merkliste
+MERKLISTE_URL = wh.BASE + "/iad/myprofile/myfindings"
+
+
+def run_merkliste():
+    """1x täglich: Hannes' willhaben-Merkliste (Login-Cookie im Secret WH_COOKIE) lesen,
+    neue Anzeigen auf die Watchlist setzen und per Push melden. Liest nur, kauft/kontaktiert nie."""
+    cookie = os.environ.get("WH_COOKIE", "").strip()
+    if cookie.lower().startswith("cookie:"):
+        cookie = cookie[7:].strip()
+    if not cookie:
+        print("WH_COOKIE fehlt: Merkliste wird nicht gelesen")
+        return
+    state = load(STATE, {})
+    req = urllib.request.Request(MERKLISTE_URL, headers={
+        "User-Agent": wh.UA, "Accept-Language": "de-AT,de", "Cookie": cookie})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            final, html = r.geturl(), r.read().decode("utf-8", "replace")
+    except Exception as e:
+        print("Merkliste nicht erreichbar:", e)
+        return
+    items = None
+    nd = wh._next_data(html) if "/login" not in final else None
+    if nd:
+        pp = nd.get("props", {}).get("pageProps", {})
+        for _ in range(4):  # Verschachtelung pageProps.pageProps.pageProps
+            if "currentSavedAds" in pp:
+                break
+            pp = pp.get("pageProps") or {}
+        fl = (pp.get("currentSavedAds") or {}).get("advertFolderItemList") or {}
+        if "advertFolderItems" in fl:
+            items = fl.get("advertFolderItems") or []
+    if items is None:
+        today = datetime.now(VIE).strftime("%F")
+        print("Merkliste: nicht eingeloggt (Cookie abgelaufen?)")
+        if state.get("merkliste_login_warn") != today:
+            push("Merkliste: Login abgelaufen", "Bitte neuen willhaben-Cookie als GitHub-Secret WH_COOKIE eintragen.",
+                 url="https://github.com/kahu83/willhab/settings/secrets/actions", prio="default", tags="key")
+            state["merkliste_login_warn"] = today
+            save(STATE, state)
+        return
+    known = set(watchlist_ids())
+    new = []
+    for it in items:
+        ad_id = str(it.get("id") or "")
+        if not re.fullmatch(r"\d{6,12}", ad_id) or ad_id in known:
+            continue
+        a = wh._attrs(it)
+        title = scrub(str(it.get("description") or ""))[:80]
+        price = a.get("PRICE") or a.get("PRICE/AMOUNT") or ""
+        add_to_watchlist(ad_id, f"Merkliste: {title}")
+        known.add(ad_id)
+        new.append((ad_id, title, price))
+        append_csv("merkliste_neu.csv", ["zeit", "id", "titel", "preis", "link"],
+                   [now(), ad_id, title, price, f"{wh.BASE}/iad/object?adId={ad_id}"])
+    rows = fl.get("rowsFound")
+    print(f"Merkliste: {len(items)} Einträge gelesen" + (f" (laut willhaben {rows})" if rows else "")
+          + f", {len(new)} neu")
+    state["merkliste_checked"] = now()
+    state["merkliste_count"] = len(items)
+    save(STATE, state)
+    if new:
+        def pr(p):
+            try:
+                return eur(float(str(p).replace(",", ".")))
+            except ValueError:
+                return "?"
+        lines = [f"• {t} ({pr(p)})" for _, t, p in new[:8]]
+        if len(new) > 8:
+            lines.append(f"… und {len(new) - 8} weitere")
+        push(f"Merkliste: {len(new)} neu auf der Watchlist", "\n".join(lines),
+             url=f"{wh.BASE}/iad/object?adId={new[0][0]}", prio="default", tags="star")
+
+
 if __name__ == "__main__":
     os.makedirs(ROOT, exist_ok=True)
     cmd = sys.argv[1] if len(sys.argv) > 1 else "search"
     if cmd == "recheck":
         BACKFILL = True
         cmd = "search"
-    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs,
+    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "merkliste": run_merkliste,
      "ping": lambda: push("Willhaben-Roboter 🚲", "Test: Hier kommen deine Schnäppchen-Alarme (≥45% unter Wert) an!",
                           tags="tada")}[cmd]()

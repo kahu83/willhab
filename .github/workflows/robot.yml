@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       job:
-        description: "search, watch, ping oder visiontest"
+        description: "search, watch, merkliste, ping oder visiontest"
         default: search
 
 concurrency:
@@ -38,6 +38,7 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC || 'wh-ebike-zzee721a6z' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          WH_COOKIE: ${{ secrets.WH_COOKIE }}
         run: |
           if [ "${{ steps.pick.outputs.job }}" = "photos" ]; then python bot/photos.py; else python bot/main.py ${{ steps.pick.outputs.job }}; fi
       - name: Ergebnisse speichern
