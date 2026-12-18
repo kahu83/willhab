@@ -844,6 +844,53 @@ def run_odo():
 MERKLISTE_URL = wh.BASE + "/iad/myprofile/myfindings"
 
 
+BIKE_KAT_RE = re.compile(r"^\s*Fahrrad|\bE-Bike|\bFahrr(ä|ae)der\b", re.I)
+
+
+def is_bike_kategorie(kat):
+    """Hannes 18.12.: von der Merkliste nur Fahrräder und Fahrradzubehör (inkl. Teile, Bekleidung, Akkus)."""
+    return bool(BIKE_KAT_RE.search(kat or ""))
+
+
+def _kategorie(ad_id, wstate):
+    """Kategorie aus dem Watch-Status, sonst von der Detailseite. None = nicht ermittelbar."""
+    kat = (wstate.get(ad_id) or {}).get("kategorie")
+    if kat:
+        return kat
+    try:
+        d = wh.detail(ad_id)
+        time.sleep(2.5)
+    except Exception as e:
+        print(f"  {ad_id}: Kategorie nicht lesbar ({e})")
+        return None
+    return d.get("kategorie") or None
+
+
+def prune_merkliste(wstate):
+    """Entfernt Merkliste-Einträge, die keine Fahrräder/Fahrradzubehör sind, aus watchlist.txt.
+    Nur Zeilen mit 'Merkliste' im Kommentar; unbekannte Kategorie (z. B. gelöschte Anzeige) bleibt."""
+    path = os.path.join(ROOT, "watchlist.txt")
+    if not os.path.exists(path):
+        return []
+    lines = open(path, encoding="utf-8").read().splitlines()
+    keep, removed = [], []
+    for ln in lines:
+        m = re.match(r"\s*(\d{8,11})\b", ln)
+        if m and "Merkliste" in ln:
+            kat = _kategorie(m.group(1), wstate)
+            if kat and not is_bike_kategorie(kat):
+                removed.append((m.group(1), kat))
+                continue
+        keep.append(ln)
+    if removed:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("\n".join(keep) + "\n")
+        print(f"Merkliste: {len(removed)} Nicht-Fahrrad-Einträge von der Watchlist genommen")
+        for ad_id, kat in removed:
+            print(f"  - {ad_id} ({kat})")
+    return removed
+
+
 def run_merkliste():
     """1x täglich: Hannes' willhaben-Merkliste (Login-Cookie im Secret WH_COOKIE) lesen,
     neue Anzeigen auf die Watchlist setzen und per Push melden. Liest nur, kauft/kontaktiert nie."""
@@ -882,15 +929,27 @@ def run_merkliste():
             state["merkliste_login_warn"] = today
             save(STATE, state)
         return
+    wstate = load(os.path.join(ROOT, ".watch_state.json"), {})
+    ignored = state.setdefault("merkliste_ignoriert", [])
+    prune_merkliste(wstate)
     known = set(watchlist_ids())
     new = []
     for it in items:
         ad_id = str(it.get("id") or "")
         if not re.fullmatch(r"\d{6,12}", ad_id) or ad_id in known:
             continue
+        if ad_id in ignored:
+            continue
         a = wh._attrs(it)
         title = scrub(str(it.get("description") or ""))[:80]
         price = a.get("PRICE") or a.get("PRICE/AMOUNT") or ""
+        kat = _kategorie(ad_id, wstate)
+        if kat is None:
+            continue  # Detailseite gerade nicht erreichbar: morgen nochmal
+        if not is_bike_kategorie(kat):
+            ignored.append(ad_id)
+            print(f"  {ad_id} ignoriert (kein Fahrrad): {kat}")
+            continue
         add_to_watchlist(ad_id, f"Merkliste: {title}")
         known.add(ad_id)
         new.append((ad_id, title, price))
