@@ -13,6 +13,11 @@ from openpyxl.formatting.rule import ColorScaleRule
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
+sys.path.insert(0, os.path.dirname(__file__))
+import tracking  # noqa: E402
+
+TRACK = {}  # id -> Tracking-Eintrag (wird in write() geladen)
+
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 THUMBS = os.path.join(ROOT, "thumbs")
 
@@ -64,7 +69,8 @@ VORGEHEN = [
         ("24", "Deal", "≥ 25 % unter Schätzwert → Liste „Deals“, Bericht je Rad, automatisch auf die Watchlist."),
         ("25", "Alarm", "≥ 35 % unter Schätzwert → 🔥 Push aufs Handy (ntfy)."),
         ("26", "Protokoll", "Jedes geprüfte Rad landet in dieser Datei und in BEWERTUNGEN.md (mit Rechenweg)."),
-        ("27", "Watchlist", "1× täglich (ab 18 Uhr, fertig vor 19 Uhr): Preis, Beschreibung, Status (verfügbar/reserviert/verkauft/gelöscht) aller Watchlist-Räder prüfen und protokollieren."),
+        ("27", "Beobachtung", "Jedes bewertete Rad wird verfolgt (Start: die letzten 50): Tage 1–30 täglich, 31–45 alle 2 Tage, dann Ende. Notiert: online seit, Preissenkungen, reserviert, offline. Offline nach „reserviert“ oder vor Tag 40 = wohl verkauft, zum Ablauf = abgelaufen. Gleiches Erstfoto oder gleicher Titel bei ähnlichem Preis = wieder eingestellt: wird verknüpft, behält das ursprüngliche „online seit“ und steht oben (Blatt Tracking, gelb)."),
+        ("28", "Watchlist", "1× täglich (ab 18 Uhr, fertig vor 19 Uhr): Preis, Beschreibung, Status (verfügbar/reserviert/verkauft/gelöscht) aller Watchlist-Räder prüfen und protokollieren."),
     ]),
 ]
 
@@ -208,9 +214,12 @@ def sheet_list(ws, rated, sub):
     ws.title = "Bewertung"
     _title(ws, "Bewertete E-Bikes", sub)
     H = 4
-    heads = ["Foto", "Rad", "Bj", "km", "Motor", "Preis", "Schätzwert", "Unter Wert", "Einstufung", "Wie kommt der Wert zustande?"]
-    _head(ws, H, heads, [19, 38, 7, 9, 14, 10, 11, 10, 13, 62])
-    for i, r in enumerate(_sorted(rated)):
+    heads = ["Foto", "Rad", "Bj", "km", "Motor", "Preis", "Schätzwert", "Unter Wert", "Einstufung", "Wie kommt der Wert zustande?",
+             "Beobachtung"]
+    _head(ws, H, heads, [19, 38, 7, 9, 14, 10, 11, 10, 13, 62, 34])
+    rows = _sorted(rated)
+    rows.sort(key=lambda r: not (TRACK.get(r["id"]) or {}).get("wieder_eingestellt_von"))  # wieder eingestellte oben
+    for i, r in enumerate(rows):
         row, c = H + 1 + i, r["calc"]
         vals = [None, None, c.get("year"), r.get("laufleistung_km"), motor_of(r), r.get("price"), c.get("value"),
                 (r.get("rabatt_pct") or 0) / 100, None, f"{short_reason(r)}\n{market_short(c)}"]
@@ -223,6 +232,11 @@ def sheet_list(ws, rated, sub):
         t.font = _font(bold=True, underline="single", color=GREEN)
         t.alignment = Alignment(vertical="center", wrap_text=True)
         ws.cell(row, 10).font = _font(size=9, color=GREY)
+        tr = TRACK.get(r["id"])
+        oc = ws.cell(row, 11, tracking.short(tr) if tr else "–")
+        oc.font = _font(size=9, bold=bool(tr and tr.get("wieder_eingestellt_von")))
+        oc.alignment = Alignment(vertical="center", wrap_text=True)
+        oc.border = Border(bottom=LINE)
         ws.cell(row, 6).number_format = ws.cell(row, 7).number_format = '#,##0 "€"'
         ws.cell(row, 7).font = _font(bold=True)
         ws.cell(row, 4).number_format = "#,##0"
@@ -236,7 +250,52 @@ def sheet_list(ws, rated, sub):
     ws.conditional_formatting.add(f"H{H + 1}:H{last}", ColorScaleRule(start_type="num", start_value=-0.3, start_color="F4C7C3",
                                                                      mid_type="num", mid_value=0, mid_color="FFFFFF",
                                                                      end_type="num", end_value=0.45, end_color="7BC8A4"))
-    ws.auto_filter.ref = f"A{H}:J{last}"
+    ws.auto_filter.ref = f"A{H}:K{last}"
+    ws.freeze_panes = f"C{H + 1}"
+
+
+# ------------------------------------------------------------------ Blatt Tracking
+def sheet_tracking(ws, checked):
+    ws.title = "Tracking"
+    act = sum(1 for e in TRACK.values() if e.get("aktiv"))
+    _title(ws, "Beobachtung: Wie schnell verkaufen sich die Räder?",
+           f"{len(TRACK)} Räder, davon {act} aktiv · Tage 1–30 täglich, 31–45 alle 2 Tage · offline vor Tag 40 = wohl verkauft")
+    H = 4
+    heads = ["Foto", "Rad", "Einstufung\nBewertung", "Unter\nWert", "Preis\nStart", "Preis\njetzt", "Senkungen", "Summe",
+             "Online seit", "Tage\nonline", "Status", "Status seit", "Ergebnis"]
+    _head(ws, H, heads, [19, 34, 13, 8, 10, 10, 12, 8, 11, 8, 12, 11, 30])
+    ws.row_dimensions[H].height = 32
+    order = sorted(TRACK.values(), key=lambda e: e.get("erfasst", ""), reverse=True)
+    order.sort(key=lambda e: (not e.get("wieder_eingestellt_von"), not e.get("aktiv")))  # wieder eingestellt, aktiv, beendet
+    for i, e in enumerate(order):
+        row, s_, r = H + 1 + i, tracking.summary(e), checked.get(e["id"]) or {}
+        vals = [None, None, None, (r.get("rabatt_pct") or 0) / 100 if r.get("rabatt_pct") is not None else None,
+                s_["preis_start"], s_["preis_jetzt"], s_["senkungen"], s_["senkung_pct"] / 100,
+                s_["online_seit"].strftime("%d.%m.%Y") if s_["online_seit"] else "?", s_["tage_online"],
+                e.get("status"), (e.get("status_seit") or "")[8:10] + "." + (e.get("status_seit") or "")[5:7] + ".",
+                ("🔁 wieder eingestellt · " if e.get("wieder_eingestellt_von") else "") + (e.get("einstufung") or ("läuft" if e.get("aktiv") else ""))]
+        for col, v in enumerate(vals, 1):
+            cell = ws.cell(row, col, v)
+            cell.font = _font()
+            cell.alignment = Alignment(vertical="center", wrap_text=col in (2, 13), horizontal="center" if 4 <= col <= 12 else None)
+            cell.border = Border(bottom=LINE)
+        name = (model_of(r) if r else e.get("titel", "")).replace(chr(34), "")
+        t = ws.cell(row, 2, f'=HYPERLINK("{e.get("url") or r.get("url", "")}","{name}")')
+        t.font = _font(bold=True, underline="single", color=GREEN)
+        t.alignment = Alignment(vertical="center", wrap_text=True)
+        if r.get("verdict"):
+            _badge(ws.cell(row, 3), r["verdict"])
+        for col in (5, 6):
+            ws.cell(row, col).number_format = '#,##0 "€"'
+        ws.cell(row, 4).number_format = ws.cell(row, 8).number_format = "0 %"
+        if e.get("wieder_eingestellt_von"):
+            for col in range(2, 14):
+                ws.cell(row, col).fill = PatternFill("solid", fgColor="FFF4C2")
+        ws.row_dimensions[row].height = 60
+        im = _img(e["id"], 100)
+        if im:
+            ws.add_image(im, f"A{row}")
+    ws.auto_filter.ref = f"A{H}:M{H + len(TRACK)}"
     ws.freeze_panes = f"C{H + 1}"
 
 
@@ -351,6 +410,8 @@ def sheet_out(ws, out):
 
 
 def write(checked, now_txt, variant="A", path=None):
+    TRACK.clear()
+    TRACK.update(tracking.load() or {})
     rows = sorted(checked.values(), key=lambda r: r.get("geprueft", ""), reverse=True)
     rated = [r for r in rows if r.get("calc")]
     out = [r for r in rows if not r.get("calc")]
@@ -358,7 +419,7 @@ def write(checked, now_txt, variant="A", path=None):
         # nur neu schreiben, wenn sich bewertete Räder geändert haben oder ein neuer Tag ist (Repo klein halten)
         import hashlib
         import json
-        key = hashlib.sha1(json.dumps([variant, now_txt[:10], STAND] + [(r["id"], r["verdict"], r["calc"].get("value"))
+        key = hashlib.sha1(json.dumps([variant, now_txt[:10], STAND, TRACK] + [(r["id"], r["verdict"], r["calc"].get("value"))
                                                                       for r in rated]).encode()).hexdigest()
         stamp = os.path.join(ROOT, ".excel_stamp")
         target = os.path.join(ROOT, "BEWERTUNG.xlsx")
@@ -371,6 +432,8 @@ def write(checked, now_txt, variant="A", path=None):
     wb = Workbook()
     sheet_method(wb.active)
     VARIANTS[variant](wb.create_sheet(), rated, sub)
+    if TRACK:
+        sheet_tracking(wb.create_sheet(), checked)
     sheet_out(wb.create_sheet(), out)
     wb.active = 1
     wb.save(path or os.path.join(ROOT, "BEWERTUNG.xlsx"))

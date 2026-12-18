@@ -20,6 +20,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(__file__))
 import value as val  # noqa: E402
+import tracking  # noqa: E402
 import vision  # noqa: E402
 import willhaben as wh  # noqa: E402
 
@@ -199,6 +200,17 @@ def record_check(d, verdict, reason, year=None, year_src="", vis=None, est=None,
         for k in sorted(out, key=lambda k: data[k].get("geprueft", ""))[:-800]:
             data.pop(k)
     save(CHECKED, data)
+    if not BACKFILL:
+        try:
+            tracking.on_checked(d, rated=verdict != "aussortiert")
+        except Exception as e:  # noqa: BLE001
+            print("Tracking (Aufnahme) fehlgeschlagen:", e)
+
+
+def run_tracking():
+    tracking.ensure(load(CHECKED, {}))
+    tracking.run()
+    write_bewertungen()
 
 
 def _e(x):
@@ -1226,10 +1238,14 @@ if __name__ == "__main__":
                 print("Merkliste fehlgeschlagen:", e)
         if with_watch:
             run_watch()
+        try:
+            run_tracking()
+        except Exception as e:  # noqa: BLE001
+            print("Tracking fehlgeschlagen:", e)
 
     if need_slot and cmd == "watch":
         slot_jobs(with_watch=False)  # watch selbst läuft gleich im Dispatch
-    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "bewertungen": write_bewertungen, "revalue": run_revalue, "modelltest": run_modelltest, "merkliste": run_merkliste,
+    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "bewertungen": write_bewertungen, "revalue": run_revalue, "modelltest": run_modelltest, "tracking": run_tracking, "merkliste": run_merkliste,
      "ping": lambda: push("Willhaben-Roboter 🚲", "Test: Hier kommen deine Schnäppchen-Alarme (≥35% unter Wert) an!",
                           tags="tada")}[cmd]()
     if need_slot and cmd == "search":
