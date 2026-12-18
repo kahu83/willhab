@@ -30,11 +30,11 @@ TOPIC = os.environ.get("NTFY_TOPIC", "wh-ebike-zzee721a6z")
 NTFY = "https://ntfy.sh"
 VIE = ZoneInfo("Europe/Vienna")
 
-MAX_PRICE = 1200  # gilt für alle Suchen
+MAX_PRICE = 1500  # gilt für alle Suchen (Hannes 18.12.)
 ONLY_PRIVATE = True
-MIN_YEAR = 2019
-DEAL = 0.30
-ALERT = 0.45
+MIN_YEAR = 2018
+DEAL = 0.25
+ALERT = 0.35
 DRY = os.environ.get("DRY_RUN") == "1"
 
 
@@ -253,6 +253,11 @@ def run_revalue():
         if not c:
             continue
         v = r.get("vision") or {}
+        if c.get("strassenpreis") and c.get("age") is not None:  # neue Alterskurve
+            keep = val.age_keep(c["age"])
+            c["altersabschlag_pct"] = round((1 - keep) * 100)
+            c["haendlerwert"] = round(c["strassenpreis"] * keep)
+            c["intact_value"] = round(c["haendlerwert"] * (1 - val.PRIVAT_ABSCHLAG))
         before = c["intact_value"] * (1 + c["km_abschlag_pct"] / 100) * (1 + c["system_abschlag_pct"] / 100) * c["condition_factor"]
         c["service_pct"] = round(val.SERVICE_PCT * 100)
         c["servicekosten"] = round(before * val.SERVICE_PCT)
@@ -265,15 +270,15 @@ def run_revalue():
                  vergleiche=sorted(comps, key=lambda x: x["preis"])[:15])
         if med:
             mv = med * c["condition_factor"]
-            if c["value"] > mv:
-                c["value"], c["gedeckelt"] = round(mv), True
-            elif mv >= c["value"] * 1.5:
+            if c["value"] > mv * val.CAP_FACTOR:
+                c["value"], c["gedeckelt"] = round(mv * val.CAP_FACTOR), True
+            elif mv >= c["value"] * val.HINT_FACTOR:
                 c["markt_interessant"] = True
         disc = 1 - r["price"] / c["value"] if r.get("price") else None
         if disc is not None:
-            hint = c["markt_interessant"] and disc < DEAL and r["price"] <= (med or 0) * c["condition_factor"] * 0.7
+            hint = c["markt_interessant"] and disc < DEAL and r["price"] <= (med or 0) * c["condition_factor"] * val.HINT_PRICE
             r["rabatt_pct"] = round(disc * 100)
-            r["verdict"] = "Alarm ≥45%" if disc >= ALERT else "Deal ≥30%" if disc >= DEAL else "Markt-Hinweis" if hint else "bewertet"
+            r["verdict"] = "Alarm ≥35%" if disc >= ALERT else "Deal ≥25%" if disc >= DEAL else "Markt-Hinweis" if hint else "bewertet"
             r["grund"] = f"{round(disc * 100)} % unter Schätzwert" if disc >= 0 else f"{round(-disc * 100)} % über Schätzwert"
         print(f"{r['title'][:40]:40} {eur(r.get('price')):>8} Formel {eur(c['formelwert']):>8} Markt {eur(med):>8} ({n}) -> {r['verdict']}")
     save(CHECKED, data)
@@ -305,7 +310,7 @@ def write_bewertungen():
          "≤15.000 −7,5 %, darüber −15 %) → Bosch System 2 −5 % → Zustand/Schäden → Durchsicht −5 % = Formelwert. "
          "Marktcheck: nur private, intakte Räder gleicher Marke, gleicher Radtyp und Motorklasse, Baujahr ±2; ab 8 Vergleichen "
          "gilt Median × 0,9 als Marktwert – Obergrenze, und bei Markt ≥ 1,5 × Formel gibt es einen 💡-Hinweis. "
-         "Deal ab 30 %, Alarm ab 45 % unter Schätzwert. Details: BEWERTUNG.xlsx, Blatt 1.", "",
+         "Deal ab 25 %, Alarm ab 35 % unter Schätzwert. Details: BEWERTUNG.xlsx, Blatt 1.", "",
          "## Räder mit Schätzwert (neueste zuerst)", ""]
     for r in rated:
         L += [f"### [{r['title']}]({r['url']}) – {_e(r.get('price'))} · {r['verdict']}", "",
@@ -473,11 +478,11 @@ def run_search():
             continue
         sure = vis and vis.get("sicherheit") in ("hoch", "mittel")
         vm = (vis or {}).get("motor_hersteller") or "unbekannt"
-        if sure and vm not in ("Bosch", "Brose", "unbekannt"):
+        if sure and vm not in ("Bosch", "Brose", "Specialized", "unbekannt") and not val.is_brose(full):
             rec("aussortiert", f"Motor laut Foto/Spezifikation: {vm}")
             continue  # photos/specs show another drive
-        if not (text_ok or vm in ("Bosch", "Brose")):
-            rec("aussortiert", "kein Bosch-/Brose-Motor erkennbar" + (" (anderer Motor im Text)" if other_motor else ""))
+        if not (text_ok or vm in ("Bosch", "Brose", "Specialized")):
+            rec("aussortiert", "kein Bosch-/Brose-/Specialized-Motor erkennbar" + (" (anderer Motor im Text)" if other_motor else ""))
             continue
         if y is None or y < MIN_YEAR:
             rec("aussortiert", f"Modelljahr {y} vor {MIN_YEAR}" if y else "Modelljahr unbekannt")
@@ -499,8 +504,8 @@ def run_search():
             continue
         disc = 1 - d["price"] / est["value"]
         mv = (est.get("comparable_median") or 0) * est["condition_factor"]
-        hint = est.get("markt_interessant") and disc < DEAL and d["price"] <= mv * 0.7
-        rec("Alarm ≥45%" if disc >= ALERT else "Deal ≥30%" if disc >= DEAL else "Markt-Hinweis" if hint else "bewertet",
+        hint = est.get("markt_interessant") and disc < DEAL and d["price"] <= mv * val.HINT_PRICE
+        rec("Alarm ≥35%" if disc >= ALERT else "Deal ≥25%" if disc >= DEAL else "Markt-Hinweis" if hint else "bewertet",
             f"{round(disc * 100)} % unter Schätzwert" if disc >= 0 else f"{round(-disc * 100)} % über Schätzwert",
             est=est, disc=disc, odo=odo)
         if BACKFILL:
@@ -517,7 +522,7 @@ def run_search():
         if disc >= DEAL:
             stats["deal"] += 1
             append_csv("deals.csv", DEAL_HEADER, deal_row(d, est, disc, y, odo, model_txt))
-            bike_report(d, est, note=("Deal ≥30%. " + note).strip())
+            bike_report(d, est, note=("Deal ≥25%. " + note).strip())
             add_to_watchlist(d["id"], f"Deal {round(disc * 100)}%: {d['title'][:40]}")
         if hint:
             push("💡 Könnte interessant sein",
@@ -1166,7 +1171,7 @@ if __name__ == "__main__":
     if need_slot and cmd == "watch":
         slot_jobs(with_watch=False)  # watch selbst läuft gleich im Dispatch
     {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "bewertungen": write_bewertungen, "revalue": run_revalue, "modelltest": run_modelltest, "merkliste": run_merkliste,
-     "ping": lambda: push("Willhaben-Roboter 🚲", "Test: Hier kommen deine Schnäppchen-Alarme (≥45% unter Wert) an!",
+     "ping": lambda: push("Willhaben-Roboter 🚲", "Test: Hier kommen deine Schnäppchen-Alarme (≥35% unter Wert) an!",
                           tags="tada")}[cmd]()
     if need_slot and cmd == "search":
         slot_jobs(with_watch=True)
