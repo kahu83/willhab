@@ -31185,5 +31185,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1777785182": {
+  "id": "1777785182",
+  "erfasst": "2026-12-18 12:00",
+  "geprueft": "2026-12-18 12:00",
+  "title": "Nakita Boost LTD Hybrid 27,5\"",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nakita-boost-ltd-hybrid-27-5-1777785182/",
+  "price": 1300.0,
+  "entfernung_km": 132.0,
+  "ort": "Waldbach-Mönichwald",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-18",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Modelljahr unbekannt",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Nakita",
+   "modell": "Boost LTD Hybrid 27,5\"",
+   "modelljahr": null,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": 1063,
+   "schaeden": "leichte Gebrauchsspuren (Kratzer/Abrieb an Rahmen und Reifen), keine gravierenden Schäden erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Verkäufertext",
+   "notiz": "Modell passt zu Fotos (Bosch-Motor, grüner Nakita-Schriftzug); Modelljahr, genaue Bosch-Linie und UVP konnten nicht sicher ermittelt werden, Kilometerstand nicht auf Fotos sichtbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
