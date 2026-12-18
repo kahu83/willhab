@@ -3,7 +3,7 @@ name: Willhaben Roboter
 on:
   schedule:
     - cron: "17 * * * *"         # Reserve: stündlich. Hauptakt: Home Assistant startet die Suche alle 30 Min (workflow_dispatch)
-    - cron: "0 5,11,17 * * *"   # Watchlist: 6, 12, 18 Uhr (Winterzeit Wien)
+    - cron: "0 17 * * *"        # Watchlist 1× täglich, 18 Uhr Winterzeit Wien (Reserve; Hauptweg: erster Suchlauf ab 18 Uhr)
   workflow_dispatch:
     inputs:
       job:
@@ -32,7 +32,7 @@ jobs:
         id: pick
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "job=${{ inputs.job }}" >> $GITHUB_OUTPUT
-          elif [ "${{ github.event.schedule }}" = "0 5,11,17 * * *" ]; then echo "job=watch" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "0 17 * * *" ]; then echo "job=watch" >> $GITHUB_OUTPUT
           else echo "job=search" >> $GITHUB_OUTPUT; fi
       - name: Roboter laufen lassen
         env:

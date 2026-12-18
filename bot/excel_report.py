@@ -64,7 +64,7 @@ VORGEHEN = [
         ("24", "Deal", "≥ 25 % unter Schätzwert → Liste „Deals“, Bericht je Rad, automatisch auf die Watchlist."),
         ("25", "Alarm", "≥ 35 % unter Schätzwert → 🔥 Push aufs Handy (ntfy)."),
         ("26", "Protokoll", "Jedes geprüfte Rad landet in dieser Datei und in BEWERTUNGEN.md (mit Rechenweg)."),
-        ("27", "Watchlist", "3× täglich (6/12/18 Uhr): Preis, Beschreibung, Status (verfügbar/reserviert/verkauft/gelöscht) aller Watchlist-Räder prüfen und protokollieren."),
+        ("27", "Watchlist", "1× täglich (ab 18 Uhr, fertig vor 19 Uhr): Preis, Beschreibung, Status (verfügbar/reserviert/verkauft/gelöscht) aller Watchlist-Räder prüfen und protokollieren."),
     ]),
 ]
 
