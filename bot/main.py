@@ -2,7 +2,7 @@
 
   python bot/main.py search   # every ~10 min: new defekt/unfall bikes + Bosch deals
   python bot/main.py watch    # 3x daily: check watchlist for price/text/status changes
-  python bot/main.py merkliste  # 1x daily: new ads from Hannes' willhaben-Merkliste -> watchlist (needs WH_COOKIE)
+  python bot/main.py merkliste-jetzt  # Merkliste sofort lesen (sonst automatisch 1x täglich ab 17 Uhr bei search/watch; braucht WH_COOKIE)
 
 Only reads public willhaben pages. Never buys or contacts anyone.
 """
@@ -844,6 +844,30 @@ def run_odo():
 MERKLISTE_URL = wh.BASE + "/iad/myprofile/myfindings"
 
 
+MERKLISTE_STAMP = os.path.join(ROOT, ".merkliste_stamp")
+MERKLISTE_AB = 17  # Uhr Wien: erster search/watch-Lauf ab dann liest die Merkliste (Watch-Cron 17 UTC = 18 Uhr Winter)
+
+
+def merkliste_daily(force=False):
+    """Einmal pro Tag (Tagesstempel in data/), unabhängig davon, welcher Workflow gerade läuft."""
+    t = datetime.now(VIE)
+    today = t.strftime("%F")
+    if not force:
+        if t.hour < MERKLISTE_AB:
+            return
+        if os.path.exists(MERKLISTE_STAMP) and open(MERKLISTE_STAMP).read().strip() == today:
+            return
+    if not os.environ.get("WH_COOKIE", "").strip():
+        print("WH_COOKIE fehlt: Merkliste wird nicht gelesen")
+        return
+    with open(MERKLISTE_STAMP, "w") as f:
+        f.write(today + "\n")
+    try:
+        run_merkliste()
+    except Exception as e:  # darf search/watch nie stoppen
+        print("Merkliste fehlgeschlagen:", e)
+
+
 def run_merkliste():
     """1x täglich: Hannes' willhaben-Merkliste (Login-Cookie im Secret WH_COOKIE) lesen,
     neue Anzeigen auf die Watchlist setzen und per Push melden. Liest nur, kauft/kontaktiert nie."""
@@ -921,6 +945,12 @@ if __name__ == "__main__":
     if cmd == "recheck":
         BACKFILL = True
         cmd = "search"
+    if cmd in ("search", "watch", "merkliste"):
+        merkliste_daily()          # 1x täglich ab 17 Uhr Wien, vor Suche bzw. Watchlist-Runde
+    if cmd in ("merkliste", "merkliste-jetzt"):
+        if cmd == "merkliste-jetzt":
+            merkliste_daily(force=True)
+        sys.exit(0)
     {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "merkliste": run_merkliste,
      "ping": lambda: push("Willhaben-Roboter 🚲", "Test: Hier kommen deine Schnäppchen-Alarme (≥45% unter Wert) an!",
                           tags="tada")}[cmd]()

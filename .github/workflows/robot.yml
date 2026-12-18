@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       job:
-        description: "search, watch, merkliste, ping oder visiontest"
+        description: "search, watch, merkliste-jetzt, ping oder visiontest"
         default: search
 
 concurrency:
