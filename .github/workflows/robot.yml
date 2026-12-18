@@ -2,12 +2,12 @@ name: Willhaben Roboter
 
 on:
   schedule:
-    - cron: "*/10 * * * *"       # Suche: alle 10 Minuten (öffentliches Repo)
+    - cron: "17 * * * *"         # Reserve: stündlich. Hauptakt: Home Assistant startet die Suche alle 30 Min (workflow_dispatch)
     - cron: "0 5,11,17 * * *"   # Watchlist: 6, 12, 18 Uhr (Winterzeit Wien)
   workflow_dispatch:
     inputs:
       job:
-        description: "search, watch, merkliste, ping oder visiontest"
+        description: "search, watch, merkliste, revalue, modelltest, ping oder visiontest"
         default: search
 
 concurrency:

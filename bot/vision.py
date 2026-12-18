@@ -34,64 +34,99 @@ def enabled():
     return bool(os.environ.get("ANTHROPIC_API_KEY"))
 
 
-def analyze(ad):
-    """ad: dict from willhaben.detail(). Returns parsed dict or None."""
-    if not enabled():
-        return None
-    import anthropic  # installed in the workflow
-
-    client = anthropic.Anthropic(max_retries=2, timeout=120)
+def _ad_content(ad):
     content = []
     for url in (ad.get("images") or [])[:MAX_IMAGES]:
         content.append({"type": "image", "source": {"type": "url", "url": url}})
-    content.append({"type": "text", "text": f"{PROMPT}\n\nTitel: {ad.get('title')}\nPreis: {ad.get('price')} €\n"
+    content.append({"type": "text", "text": f"Titel: {ad.get('title')}\nPreis: {ad.get('price')} €\n"
                                             f"Zustand: {ad.get('zustand')}\nBeschreibung:\n{(ad.get('description') or '')[:3000]}"})
+    return content
+
+
+def _ask(model, content, prompt, effort="low", searches=1, max_tokens=4000):
+    """One request; on a bad image URL retry text-only once. Returns (text, usage) or (None, None)."""
+    import anthropic  # installed in the workflow
+
+    client = anthropic.Anthropic(max_retries=2, timeout=300)
+    body = content[:-1] + [{"type": "text", "text": f"{prompt}\n\n{content[-1]['text']}"}]
+    kw = dict(model=model, max_tokens=max_tokens, output_config={"effort": effort},
+              tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": searches}])
     try:
-        resp = client.messages.create(
-            model=MODEL,
-            max_tokens=4000,
-            output_config={"effort": "low"},
-            tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 1}],
-            messages=[{"role": "user", "content": content}],
-        )
+        resp = client.messages.create(messages=[{"role": "user", "content": body}], **kw)
     except anthropic.BadRequestError as e:
-        # e.g. an image URL could not be fetched -> retry text-only once
-        print("vision bad request, retry without images:", e)
+        print(f"{model} bad request, retry without images:", e)
         try:
-            resp = client.messages.create(
-                model=MODEL, max_tokens=4000, output_config={"effort": "low"},
-                tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 1}],
-                messages=[{"role": "user", "content": [content[-1]]}],
-            )
+            resp = client.messages.create(messages=[{"role": "user", "content": [body[-1]]}], **kw)
         except anthropic.APIError as e2:
-            print("vision failed:", e2)
-            return None
-    except anthropic.RateLimitError as e:
-        print("vision rate limited:", e)
+            print(f"{model} failed:", e2)
+            return None, None
+    except anthropic.APIError as e:
+        print(f"{model} API error:", e)
+        return None, None
+    if resp.stop_reason == "refusal":
+        return None, None
+    return "".join(b.text for b in resp.content if getattr(b, "type", "") == "text"), resp.usage
+
+
+def _json(text, key):
+    if not text:
         return None
-    except anthropic.APIStatusError as e:
-        print("vision API error:", e.status_code, e)
+    m = re.search(r"```json\s*(\{.*?\})\s*```", text, re.S) or re.search(r"(\{.*\"" + key + r"\".*\})", text, re.S)
+    if not m:
+        print("no JSON in answer")
         return None
-    except anthropic.APIConnectionError as e:
-        print("vision connection error:", e)
+    try:
+        return json.loads(m.group(1))
+    except json.JSONDecodeError:
+        print("bad JSON")
         return None
 
-    if resp.stop_reason == "refusal":
+
+def analyze(ad, model=MODEL):
+    """ad: dict from willhaben.detail(). Returns parsed dict or None."""
+    if not enabled():
         return None
-    text = "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
-    m = re.search(r"```json\s*(\{.*?\})\s*```", text, re.S) or re.search(r"(\{[^{}]*\"marke\".*\})", text, re.S)
-    if not m:
-        print("vision: no JSON in answer")
+    text, u = _ask(model, _ad_content(ad), PROMPT)
+    out = _json(text, "marke")
+    if not out:
         return None
-    try:
-        out = json.loads(m.group(1))
-    except json.JSONDecodeError:
-        print("vision: bad JSON")
-        return None
-    u = resp.usage
     out["_tokens"] = f"{u.input_tokens}/{u.output_tokens}"
-    print(f"  vision: {out.get('marke')} {out.get('modell')} {out.get('modelljahr')} "
+    print(f"  vision[{model}]: {out.get('marke')} {out.get('modell')} {out.get('modelljahr')} "
           f"{out.get('motor_hersteller')} {out.get('bosch_linie')} ({out.get('sicherheit')}, {out['_tokens']} tok)")
+    return out
+
+
+JUDGE_MODEL = "claude-opus-5-5"
+JUDGE_PROMPT = """Du bist Gutachter für gebrauchte E-Bikes. Zwei KI-Modelle (A und B) haben dasselbe willhaben-Inserat
+ausgewertet (Fotos + Text, je max. 1 Websuche). Prüfe selbst anhand der Fotos, des Textes und bei Bedarf mit
+max. 2 Websuchen, welches Ergebnis richtiger ist. Wichtig für den Preis sind vor allem: Marke/Modell, Modelljahr,
+Motor (Hersteller + Linie), UVP, Laufleistung.
+
+Ergebnis A:
+{a}
+
+Ergebnis B:
+{b}
+
+Antworte am Ende NUR mit einem JSON-Block:
+```json
+{{"felder": {{"modell": "A|B|beide|keiner", "modelljahr": "A|B|beide|keiner", "motor": "A|B|beide|keiner",
+  "uvp": "A|B|beide|keiner", "laufleistung": "A|B|beide|keiner"}},
+ "richtig": {{"modell": "...", "modelljahr": 2021 oder null, "motor": "...", "uvp_eur": 3999 oder null}},
+ "sieger": "A|B|gleich", "preisrelevant": "ja|nein", "kommentar": "1-2 Sätze, was der Unterschied ist und ob er den Schätzwert ändert"}}
+```"""
+
+
+def judge(ad, a, b):
+    """Opus compares two vision results (a = Haiku, b = Sonnet). Returns dict or None."""
+    if not enabled():
+        return None
+    clean = lambda r: json.dumps({k: v for k, v in (r or {}).items() if not k.startswith("_")}, ensure_ascii=False)
+    prompt = JUDGE_PROMPT.format(a=clean(a), b=clean(b))
+    text, u = _ask(JUDGE_MODEL, _ad_content(ad), prompt, effort="medium", searches=2, max_tokens=8000)
+    out = _json(text, "sieger")
+    if out:
+        out["_tokens"] = f"{u.input_tokens}/{u.output_tokens}"
     return out
 
 
