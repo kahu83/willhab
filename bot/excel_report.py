@@ -1,8 +1,16 @@
 """Excel-Bericht data/BEWERTUNG.xlsx
 Blatt 1 "So sucht der Roboter": Vorgehensweise Schritt für Schritt (bei jeder Änderung der Methode hier anpassen!)
 Blatt 2 "Bewertung": jedes bewertete Rad mit Foto, Schätzwert und kurzer Begründung
-Blatt 3 "Aussortiert": geprüfte Räder ohne Schätzwert, mit Grund
+Blatt 3 "Tracking": Beobachtung der bewerteten Räder (verkauft? Preissenkungen?)
+Blatt 4 "Watchlist": alle überwachten Anzeigen mit Foto, Status und Änderungen
+Blatt 5 "Defekt & Unfall": alle gemeldeten Defekt-/Unfallräder
+Blatt 6 "Aussortiert": geprüfte Räder ohne Schätzwert, mit Grund
+Paket 4 (18.12.): das ist der EINZIGE Bericht (Drive bekommt nur diese Datei).
 """
+import csv
+import re
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 import io
 import os
 import sys
@@ -12,6 +20,11 @@ from openpyxl.drawing.image import Image as XLImage
 from openpyxl.formatting.rule import ColorScaleRule
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
+
+sys.path.insert(0, os.path.dirname(__file__))
+import tracking  # noqa: E402
+
+TRACK = {}  # id -> Tracking-Eintrag (wird in write() geladen)
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 THUMBS = os.path.join(ROOT, "thumbs")
@@ -34,7 +47,7 @@ VORGEHEN = [
         ("2", "Wo", "willhaben › Fahrräder › E-Bikes, neueste zuerst, max. 2 Seiten à 200 Anzeigen. Zusätzlich die Kategorie mit Zustand „defekt“."),
         ("3", "Neu?", "Nur Anzeigen, die der Roboter noch nicht kennt, werden weiter geprüft."),
         ("4", "Umkreis", "Luftlinie vom Standort 4493 Wolfern, max. 170 km (Koordinaten der Anzeige)."),
-        ("5", "Defekt/Unfall", "Stichwörter (defekt, Unfall, Motorschaden, Akku tot …) oder Zustand „defekt“ → Liste „Defekt & Unfall“ + Push-Nachricht (Baujahr ≥ 2018 hohe Priorität)."),
+        ("5", "Defekt/Unfall", "Stichwörter (defekt, Unfall, Motorschaden, Akku tot …) oder Zustand „defekt“ → Blatt „Defekt & Unfall“ + sofort Push (Baujahr ≥ 2018 hohe Priorität)."),
     ]),
     ("Filter", [
         ("6", "Anbieter", "Nur private Verkäufer."),
@@ -57,14 +70,16 @@ VORGEHEN = [
         ("19", "Vergleichsräder", "Suche auf willhaben nach Marke + Modellfamilie (z. B. Kapoho, Lycan, Macina). Gezählt werden nur: private Anbieter, intakt (kein defekt/Unfall/Bastler), gleiche Marke und Modellfamilie im Titel, gleicher Radtyp (City/Trekking vs. MTB/Fully), gleiche Motorklasse (Active / Performance / CX / Brose) und Smart System ja/nein (wenn erkennbar, sonst wird gezählt), Baujahr erkennbar und ±1 Jahr, nicht die Anzeige selbst."),
         ("20", "Belastbar?", "Erst ab 5 solchen Vergleichsrädern gilt der Markt als belastbar. Marktwert = Median der Angebotspreise × 0,9 (Angebote liegen ~10 % über echten Verkaufspreisen)."),
         ("21", "Obergrenze", "Liegt der Formelwert mehr als 10 % über dem Marktwert, wird auf Marktwert +10 % gedeckelt."),
-        ("22", "Hinweis", "Liegt der Marktwert ≥ 1,3 × über dem Formelwert UND der Preis ≥ 25 % unter dem Marktwert → „💡 Könnte interessant sein“ (Push, normale Priorität)."),
+        ("22", "Hinweis", "Liegt der Marktwert ≥ 1,3 × über dem Formelwert UND der Preis ≥ 25 % unter dem Marktwert → „💡 Könnte interessant sein“ (kommt im Abend-Push)."),
     ]),
     ("Ergebnis & Meldungen", [
         ("23", "Rabatt", "Rabatt = 1 − Preis / Schätzwert."),
-        ("24", "Deal", "≥ 25 % unter Schätzwert → Liste „Deals“, Bericht je Rad, automatisch auf die Watchlist."),
-        ("25", "Alarm", "≥ 35 % unter Schätzwert → 🔥 Push aufs Handy (ntfy)."),
-        ("26", "Protokoll", "Jedes geprüfte Rad landet in dieser Datei und in BEWERTUNGEN.md (mit Rechenweg)."),
-        ("27", "Watchlist", "1× täglich (ab 18 Uhr, fertig vor 19 Uhr): Preis, Beschreibung, Status (verfügbar/reserviert/verkauft/gelöscht) aller Watchlist-Räder prüfen und protokollieren."),
+        ("24", "Deal", "≥ 25 % unter Schätzwert → sofort Push (normale Priorität), automatisch auf die Watchlist."),
+        ("25", "Alarm", "≥ 35 % unter Schätzwert → sofort 🔥 Push (hohe Priorität)."),
+        ("26", "Protokoll", "Jedes geprüfte Rad landet in dieser Datei (einziger Bericht, liegt auch im Drive-Ordner)."),
+        ("27", "Beobachtung", "Jedes bewertete Rad wird verfolgt (Start: die letzten 50): Tage 1–30 täglich, 31–45 alle 2 Tage, dann Ende. Notiert: online seit, Preissenkungen, reserviert, offline. Offline nach „reserviert“ oder vor Tag 40 = wohl verkauft, zum Ablauf = abgelaufen. Gleiches Erstfoto oder gleicher Titel bei ähnlichem Preis = wieder eingestellt: wird verknüpft, behält das ursprüngliche „online seit“ und steht oben (Blatt Tracking, gelb)."),
+        ("28", "Watchlist", "1× täglich (ab 18 Uhr, fertig vor 19 Uhr): Preis, Beschreibung, Status aller Watchlist-Anzeigen prüfen, die noch online sind (verkauft/offline = fertig). Blatt „Watchlist“."),
+        ("29", "Abend-Push", "Nach dem Watchlist-Lauf ein gesammelter Push: 💡-Hinweise, Watchlist-Änderungen (Preis/Status), „läuft morgen ab“, neue Räder aus der Merkliste. Sofort kommen nur Alarm, Deal und Defekt."),
     ]),
 ]
 
@@ -208,9 +223,12 @@ def sheet_list(ws, rated, sub):
     ws.title = "Bewertung"
     _title(ws, "Bewertete E-Bikes", sub)
     H = 4
-    heads = ["Foto", "Rad", "Bj", "km", "Motor", "Preis", "Schätzwert", "Unter Wert", "Einstufung", "Wie kommt der Wert zustande?"]
-    _head(ws, H, heads, [19, 38, 7, 9, 14, 10, 11, 10, 13, 62])
-    for i, r in enumerate(_sorted(rated)):
+    heads = ["Foto", "Rad", "Bj", "km", "Motor", "Preis", "Schätzwert", "Unter Wert", "Einstufung", "Wie kommt der Wert zustande?",
+             "Beobachtung"]
+    _head(ws, H, heads, [19, 38, 7, 9, 14, 10, 11, 10, 13, 62, 34])
+    rows = _sorted(rated)
+    rows.sort(key=lambda r: not (TRACK.get(r["id"]) or {}).get("wieder_eingestellt_von"))  # wieder eingestellte oben
+    for i, r in enumerate(rows):
         row, c = H + 1 + i, r["calc"]
         vals = [None, None, c.get("year"), r.get("laufleistung_km"), motor_of(r), r.get("price"), c.get("value"),
                 (r.get("rabatt_pct") or 0) / 100, None, f"{short_reason(r)}\n{market_short(c)}"]
@@ -223,6 +241,11 @@ def sheet_list(ws, rated, sub):
         t.font = _font(bold=True, underline="single", color=GREEN)
         t.alignment = Alignment(vertical="center", wrap_text=True)
         ws.cell(row, 10).font = _font(size=9, color=GREY)
+        tr = TRACK.get(r["id"])
+        oc = ws.cell(row, 11, tracking.short(tr) if tr else "–")
+        oc.font = _font(size=9, bold=bool(tr and tr.get("wieder_eingestellt_von")))
+        oc.alignment = Alignment(vertical="center", wrap_text=True)
+        oc.border = Border(bottom=LINE)
         ws.cell(row, 6).number_format = ws.cell(row, 7).number_format = '#,##0 "€"'
         ws.cell(row, 7).font = _font(bold=True)
         ws.cell(row, 4).number_format = "#,##0"
@@ -236,7 +259,52 @@ def sheet_list(ws, rated, sub):
     ws.conditional_formatting.add(f"H{H + 1}:H{last}", ColorScaleRule(start_type="num", start_value=-0.3, start_color="F4C7C3",
                                                                      mid_type="num", mid_value=0, mid_color="FFFFFF",
                                                                      end_type="num", end_value=0.45, end_color="7BC8A4"))
-    ws.auto_filter.ref = f"A{H}:J{last}"
+    ws.auto_filter.ref = f"A{H}:K{last}"
+    ws.freeze_panes = f"C{H + 1}"
+
+
+# ------------------------------------------------------------------ Blatt Tracking
+def sheet_tracking(ws, checked):
+    ws.title = "Tracking"
+    act = sum(1 for e in TRACK.values() if e.get("aktiv"))
+    _title(ws, "Beobachtung: Wie schnell verkaufen sich die Räder?",
+           f"{len(TRACK)} Räder, davon {act} aktiv · Tage 1–30 täglich, 31–45 alle 2 Tage · offline vor Tag 40 = wohl verkauft")
+    H = 4
+    heads = ["Foto", "Rad", "Einstufung\nBewertung", "Unter\nWert", "Preis\nStart", "Preis\njetzt", "Senkungen", "Summe",
+             "Online seit", "Tage\nonline", "Status", "Status seit", "Ergebnis"]
+    _head(ws, H, heads, [19, 34, 13, 8, 10, 10, 12, 8, 11, 8, 12, 11, 30])
+    ws.row_dimensions[H].height = 32
+    order = sorted(TRACK.values(), key=lambda e: e.get("erfasst", ""), reverse=True)
+    order.sort(key=lambda e: (not e.get("wieder_eingestellt_von"), not e.get("aktiv")))  # wieder eingestellt, aktiv, beendet
+    for i, e in enumerate(order):
+        row, s_, r = H + 1 + i, tracking.summary(e), checked.get(e["id"]) or {}
+        vals = [None, None, None, (r.get("rabatt_pct") or 0) / 100 if r.get("rabatt_pct") is not None else None,
+                s_["preis_start"], s_["preis_jetzt"], s_["senkungen"], s_["senkung_pct"] / 100,
+                s_["online_seit"].strftime("%d.%m.%Y") if s_["online_seit"] else "?", s_["tage_online"],
+                e.get("status"), (e.get("status_seit") or "")[8:10] + "." + (e.get("status_seit") or "")[5:7] + ".",
+                ("🔁 wieder eingestellt · " if e.get("wieder_eingestellt_von") else "") + (e.get("einstufung") or ("läuft" if e.get("aktiv") else ""))]
+        for col, v in enumerate(vals, 1):
+            cell = ws.cell(row, col, v)
+            cell.font = _font()
+            cell.alignment = Alignment(vertical="center", wrap_text=col in (2, 13), horizontal="center" if 4 <= col <= 12 else None)
+            cell.border = Border(bottom=LINE)
+        name = (model_of(r) if r else e.get("titel", "")).replace(chr(34), "")
+        t = ws.cell(row, 2, f'=HYPERLINK("{e.get("url") or r.get("url", "")}","{name}")')
+        t.font = _font(bold=True, underline="single", color=GREEN)
+        t.alignment = Alignment(vertical="center", wrap_text=True)
+        if r.get("verdict"):
+            _badge(ws.cell(row, 3), r["verdict"])
+        for col in (5, 6):
+            ws.cell(row, col).number_format = '#,##0 "€"'
+        ws.cell(row, 4).number_format = ws.cell(row, 8).number_format = "0 %"
+        if e.get("wieder_eingestellt_von"):
+            for col in range(2, 14):
+                ws.cell(row, col).fill = PatternFill("solid", fgColor="FFF4C2")
+        ws.row_dimensions[row].height = 60
+        im = _img(e["id"], 100)
+        if im:
+            ws.add_image(im, f"A{row}")
+    ws.auto_filter.ref = f"A{H}:M{H + len(TRACK)}"
     ws.freeze_panes = f"C{H + 1}"
 
 
@@ -330,6 +398,140 @@ def sheet_steps(ws, rated, sub):
 VARIANTS = {"A": sheet_list, "B": sheet_cards, "C": sheet_steps}
 
 
+VIE = ZoneInfo("Europe/Vienna")
+W_STATUS = {"verfuegbar": ("verfügbar", "1F6F54", "E3F2EC"), "reserviert": ("reserviert", "8A6100", "FDF5DD"),
+            "verkauft": ("verkauft", "9B2C2C", "FDE8E8"), "geloescht": ("offline", "5F6A63", "ECEEED")}
+
+
+def _load_json(name, default):
+    import json
+    try:
+        return json.load(open(os.path.join(ROOT, name), encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def _csv(name):
+    p = os.path.join(ROOT, name)
+    return list(csv.DictReader(open(p, encoding="utf-8"), delimiter=";")) if os.path.exists(p) else []
+
+
+def _watch_ids():
+    p = os.path.join(ROOT, "watchlist.txt")
+    ids = []
+    for ln in (open(p, encoding="utf-8") if os.path.exists(p) else []):
+        ln = ln.split("#")[0].strip()
+        m = re.search(r"(\d{8,11})/?$", ln) or re.search(r"(\d{8,11})", ln)
+        if m:
+            ids.append(m.group(1))
+    return list(dict.fromkeys(ids))
+
+
+def _day(v):
+    """willhaben-Zeit (2026-12-05T19:29:40+0100) oder Roboter-Zeit (2026-12-05 19:29) -> Datum; Händler-Fantasiedaten -> None."""
+    if not v:
+        return None
+    for fmt, n in (("%Y-%m-%dT%H:%M:%S%z", 24), ("%Y-%m-%d %H:%M", 16)):
+        try:
+            d = datetime.strptime(v[:n], fmt)
+            break
+        except ValueError:
+            d = None
+    if not d or d.year > datetime.now().year + 2:
+        return None
+    if d.tzinfo:
+        d = d.astimezone(VIE)
+    return d.replace(tzinfo=None, hour=0, minute=0, second=0, microsecond=0)
+
+
+def watch_items():
+    st, log = _load_json(".watch_state.json", {}), {}
+    for r in _csv("watchlist_log.csv"):
+        log.setdefault(r["id"], []).append(r)
+    cutoff = (datetime.now(VIE) - timedelta(hours=24)).strftime("%Y-%m-%d %H:%M")
+    fresh = {k for k, rows in log.items() if any(r.get("änderung") in ("Status", "Preis") and r.get("zeit", "") >= cutoff for r in rows)}
+    rank = {"verfuegbar": 0, "reserviert": 1, "verkauft": 2, "geloescht": 3}
+    items = [(k, st[k]) for k in _watch_ids() if k in st]
+    items.sort(key=lambda kv: (0 if kv[0] in fresh else 1, rank.get(kv[1].get("status"), 4), kv[1].get("ablauf") or "9999"))
+    return items, log, fresh
+
+
+def sheet_watch(ws):
+    ws.title = "Watchlist"
+    items, log, fresh = watch_items()
+    n = {s_: sum(1 for _, v in items if v.get("status") == s_) for s_ in W_STATUS}
+    _title(ws, "Meine Watchlist", f"{len(items)} Anzeigen · {n['verfuegbar']} verfügbar · {n['reserviert']} reserviert · "
+                                  f"{n['verkauft']} verkauft · {n['geloescht']} offline · gelb = in den letzten 24 h geändert · "
+                                  "geprüft 1× täglich (nur was noch online ist)")
+    H = 4
+    _head(ws, H, ["Foto", "Anzeige", "Preis", "Status", "Kategorie", "Läuft ab", "Online seit", "Beobachtet seit", "Laufleistung",
+                  "Änderungen"], [19, 40, 10, 12, 26, 11, 11, 12, 13, 46])
+    for i, (k, v) in enumerate(items):
+        row, st = H + 1 + i, v.get("status")
+        url = v.get("url") or f"https://www.willhaben.at/iad/object?adId={k}"
+        title = (v.get("title") or "(nicht mehr abrufbar)").replace('"', "'")[:120]
+        ch = [c for c in log.get(k, []) if c.get("änderung") != "neu überwacht"]
+        vals = [None, f'=HYPERLINK("{url}","{title}")', v.get("price"), W_STATUS.get(st, (st or "?",))[0],
+                v.get("kategorie") or "", _day(v.get("ablauf")), _day(v.get("online_seit")), _day(v.get("since")),
+                v.get("mileage") or None,
+                "\n".join(f"{c['zeit'][8:10]}.{c['zeit'][5:7]}. {c['änderung']}: {c['alt']} → {c['neu']}" for c in ch[-6:])]
+        off = st in ("verkauft", "geloescht")
+        for col, val in enumerate(vals, 1):
+            cell = ws.cell(row, col, val)
+            cell.font = _font(color=GREY if off else INK, size=9 if col in (5, 10) else 10)
+            cell.alignment = Alignment(vertical="center", wrap_text=col in (2, 5, 10), horizontal="center" if col in (4, 6, 7, 8, 9) else None)
+            cell.border = Border(bottom=LINE)
+            if k in fresh:
+                cell.fill = PatternFill("solid", fgColor="FFF4C2")
+        ws.cell(row, 2).font = _font(bold=True, underline="single", color=GREY if off else GREEN)
+        ws.cell(row, 3).number_format = '#,##0 "€"'
+        for col in (6, 7, 8):
+            ws.cell(row, col).number_format = "DD.MM.YYYY"
+        ws.cell(row, 9).number_format = '#,##0 "km"'
+        sty = W_STATUS.get(st)
+        if sty:
+            ws.cell(row, 4).font = _font(bold=True, color=sty[1])
+            if k not in fresh:
+                ws.cell(row, 4).fill = PatternFill("solid", fgColor=sty[2])
+        ws.row_dimensions[row].height = 60
+        im = _img(k, 100)
+        if im:
+            ws.add_image(im, f"A{row}")
+    ws.auto_filter.ref = f"A{H}:J{H + len(items)}"
+    ws.freeze_panes = f"C{H + 1}"
+
+
+def sheet_defekt(ws, checked):
+    ws.title = "Defekt & Unfall"
+    rows = list(reversed(_csv("defekt_unfall.csv")))
+    _title(ws, "Defekt- und Unfallräder", f"{len(rows)} gemeldet (jedes kam sofort als Push) · neueste zuerst · "
+                                          "Bj aus der Prüfung, wenn bekannt")
+    H = 4
+    _head(ws, H, ["Gemeldet", "Anzeige", "Preis", "Bj", "km entfernt", "Laufleistung", "Ort", "Zustand"],
+          [15, 52, 10, 7, 11, 13, 24, 14])
+    for i, r in enumerate(rows):
+        row, c = H + 1 + i, checked.get(r.get("id")) or {}
+        y = (c.get("calc") or {}).get("year") or (c.get("vision") or {}).get("modelljahr")
+
+        def num(x):
+            try:
+                return float(x) if x not in (None, "") else None
+            except ValueError:
+                return None
+        vals = [r.get("erfasst"), f'=HYPERLINK("{r.get("link", "")}","{(r.get("titel") or "")[:90].replace(chr(34), "")}")',
+                num(r.get("preis")), y, num(r.get("entfernung_km")), num(r.get("laufleistung_km")), r.get("ort"), r.get("zustand")]
+        for col, val in enumerate(vals, 1):
+            cell = ws.cell(row, col, val)
+            cell.font = _font(color=GREEN if col == 2 else INK, underline="single" if col == 2 else None)
+            cell.alignment = Alignment(vertical="center", horizontal="center" if col in (4, 5, 6) else None)
+            cell.border = Border(bottom=LINE)
+        ws.cell(row, 3).number_format = '#,##0 "€"'
+        ws.cell(row, 5).number_format = "0"
+        ws.cell(row, 6).number_format = '#,##0 "km"'
+    ws.auto_filter.ref = f"A{H}:H{H + len(rows)}"
+    ws.freeze_panes = f"A{H + 1}"
+
+
 def sheet_out(ws, out):
     ws.title = "Aussortiert"
     _title(ws, "Geprüft, aber aussortiert", f"{len(out)} Räder · Grund in Spalte E")
@@ -351,6 +553,8 @@ def sheet_out(ws, out):
 
 
 def write(checked, now_txt, variant="A", path=None):
+    TRACK.clear()
+    TRACK.update(tracking.load() or {})
     rows = sorted(checked.values(), key=lambda r: r.get("geprueft", ""), reverse=True)
     rated = [r for r in rows if r.get("calc")]
     out = [r for r in rows if not r.get("calc")]
@@ -358,8 +562,9 @@ def write(checked, now_txt, variant="A", path=None):
         # nur neu schreiben, wenn sich bewertete Räder geändert haben oder ein neuer Tag ist (Repo klein halten)
         import hashlib
         import json
-        key = hashlib.sha1(json.dumps([variant, now_txt[:10], STAND] + [(r["id"], r["verdict"], r["calc"].get("value"))
-                                                                      for r in rated]).encode()).hexdigest()
+        extra = [_load_json(".watch_state.json", {}), len(_csv("defekt_unfall.csv")), len(_csv("watchlist_log.csv")), _watch_ids()]
+        key = hashlib.sha1(json.dumps([variant, now_txt[:10], STAND, TRACK, extra] + [(r["id"], r["verdict"], r["calc"].get("value"))
+                                                                             for r in rated], default=str).encode()).hexdigest()
         stamp = os.path.join(ROOT, ".excel_stamp")
         target = os.path.join(ROOT, "BEWERTUNG.xlsx")
         if os.path.exists(target) and os.path.exists(stamp) and open(stamp).read().strip() == key:
@@ -371,6 +576,10 @@ def write(checked, now_txt, variant="A", path=None):
     wb = Workbook()
     sheet_method(wb.active)
     VARIANTS[variant](wb.create_sheet(), rated, sub)
+    if TRACK:
+        sheet_tracking(wb.create_sheet(), checked)
+    sheet_watch(wb.create_sheet())
+    sheet_defekt(wb.create_sheet(), checked)
     sheet_out(wb.create_sheet(), out)
     wb.active = 1
     wb.save(path or os.path.join(ROOT, "BEWERTUNG.xlsx"))
