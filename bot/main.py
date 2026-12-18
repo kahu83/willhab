@@ -100,7 +100,7 @@ def send_digest():
     if not items:
         print("Abend-Push: nichts Neues")
         return
-    order = ["💡 Hinweis", "Watchlist", "Läuft morgen ab", "Merkliste neu"]
+    order = ["💡 Hinweis", "Watchlist", "Läuft morgen ab", "Merkliste neu", "Meine Anzeigen"]
     groups = {}
     for it in items:
         groups.setdefault(it["art"], []).append(it)
@@ -1069,7 +1069,8 @@ def run_merkliste():
           + f", {len(new)} neu")
     try:  # gleicher Login: Resonanz der eigenen Anzeigen (Aufrufe, Merker, Hochschieben) mitschreiben
         import meine
-        meine.collect()
+        for line, url in meine.collect() or []:
+            digest("Meine Anzeigen", line, url)
     except Exception as e:  # noqa: BLE001
         print("Eigene Anzeigen fehlgeschlagen:", e)
     state["merkliste_checked"] = now()

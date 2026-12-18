@@ -119,6 +119,42 @@ def collect():
             w.writerow(row_for(a, t))
     print(f"Eigene Anzeigen: {len(ads)} erfasst")
     write_html()
+    return digest_lines()
+
+
+def is_active(rows):
+    return not re.search(r"verkauft|passiv|gelöscht|abgelaufen", rows[-1]["status"] + rows[-1]["titel"], re.I)
+
+
+def daily(rows):
+    """Letzter Stand je Tag: [(tag, row)]"""
+    last = {}
+    for r in rows:
+        last[r["zeit"][:10]] = r
+    return sorted(last.items())
+
+
+def digest_lines():
+    """Für den Abend-Push: je aktive Anzeige Aufrufe/Merker (+Zuwachs zum Vortag) und neue Ereignisse heute."""
+    out = []
+    today = datetime.now(VIE).strftime("%Y-%m-%d")
+    for ad_id, rows in load_rows().items():
+        if not is_active(rows) or rows[-1]["zeit"][:10] != today:
+            continue
+        d = daily(rows)
+        cur = d[-1][1]
+        prev = d[-2][1] if len(d) > 1 else None
+        def delta(k):
+            if prev is None or cur[k] is None or prev[k] is None:
+                return ""
+            return f" ({cur[k] - prev[k]:+d})"
+        name = re.sub(r"\s*[|(].*", "", cur["titel"])[:40]
+        line = f"{name}: {cur['aufrufe']} Aufrufe{delta('aufrufe')}, {cur['gemerkt']}× gemerkt{delta('gemerkt')}"
+        ev = [lbl for w, lbl, _ in events(rows) if w[:10] == today]
+        if ev:
+            line += " · " + ", ".join(ev)
+        out.append((line, f"{wh.BASE}/iad/object?adId={ad_id}"))
+    return out
 
 
 def load_rows():
@@ -216,8 +252,7 @@ def write_html():
     by = load_rows()
     now = datetime.now(VIE).strftime("%d.%m.%Y %H:%M")
     cards = []
-    def active(rows):
-        return not re.search(r"verkauft|passiv|gelöscht|abgelaufen", rows[-1]["status"] + rows[-1]["titel"], re.I)
+    active = is_active
     order = sorted(by.items(), key=lambda kv: (active(kv[1]), kv[1][-1]["zeit"], kv[1][-1]["aufrufe"] or 0), reverse=True)
     done_rows = []
     latest_time = max((v[-1]["zeit"] for v in by.values()), default="")

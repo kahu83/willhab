@@ -552,6 +552,65 @@ def sheet_out(ws, out):
     ws.freeze_panes = f"A{H + 1}"
 
 
+def sheet_meine(ws):
+    """Hannes 18.12.: Resonanz der eigenen Anzeigen – je aktive Anzeige Kennzahlen, Tagesverlauf und Diagramm."""
+    from openpyxl.chart import LineChart, Reference
+    import meine
+    ws.title = "Meine Anzeigen"
+    by = meine.load_rows()
+    _title(ws, "Meine Anzeigen – Resonanz", "Aufrufe und Merker je Tag (Stand ca. 18 Uhr) · Ereignisse: "
+           "nach oben geschoben / verlängert / Preis / Status · Klick auf den Namen öffnet die Anzeige")
+    row = 4
+    act = sorted(((k, v) for k, v in by.items() if meine.is_active(v)), key=lambda kv: -(kv[1][-1]["aufrufe"] or 0))
+    if not act:
+        ws.cell(row, 2, "Noch keine aktiven Anzeigen erfasst.").font = _font(color=GREY)
+        row += 2
+    for ad_id, rows in act:
+        cur = rows[-1]
+        c = ws.cell(row, 2, cur["titel"])
+        c.hyperlink = f"https://www.willhaben.at/iad/object?adId={ad_id}"
+        c.font = _font(size=14, bold=True, color=GREEN, underline="single")
+        rate = f"{100 * cur['gemerkt'] / cur['aufrufe']:.1f} %" if cur["aufrufe"] and cur["gemerkt"] is not None else "–"
+        ws.cell(row + 1, 2, f"{cur['aufrufe']} Aufrufe · {cur['gemerkt']}× gemerkt · Merk-Quote {rate} · "
+                            f"{cur['preis']} € · {cur['status']} · Start {cur['start'][:10]} · Ende {cur['ende'][:10]}"
+                ).font = _font(color=GREY)
+        top = row + 3
+        _head(ws, top, ["Tag", "Aufrufe", "gemerkt", "Preis €", "Ereignis"], [12, 10, 10, 9, 34])
+        evs = {}
+        for w, lbl, _ in meine.events(rows):
+            evs.setdefault(w[:10], []).append(lbl)
+        d = meine.daily(rows)
+        for i, (day, r) in enumerate(d, 1):
+            vals = [f"{day[8:10]}.{day[5:7]}.", r["aufrufe"], r["gemerkt"], r["preis"], ", ".join(evs.get(day, []))]
+            for j, v in enumerate(vals, 1):
+                cell = ws.cell(top + i, j, v)
+                cell.border = Border(bottom=LINE)
+                if j == 5 and v:
+                    cell.font = _font(bold=True, color="D9480F")
+        last = top + len(d)
+        ch = LineChart()
+        ch.title, ch.height, ch.width = None, 7, 16
+        ch.y_axis.title, ch.legend.position = "Aufrufe", "b"
+        ch.add_data(Reference(ws, min_col=2, min_row=top, max_row=last), titles_from_data=True)
+        ch.set_categories(Reference(ws, min_col=1, min_row=top + 1, max_row=last))
+        ch2 = LineChart()
+        ch2.add_data(Reference(ws, min_col=3, min_row=top, max_row=last), titles_from_data=True)
+        for sr in ch.series + ch2.series:
+            sr.smooth = False
+        ch2.y_axis.axId, ch2.y_axis.title, ch2.y_axis.crosses = 200, "gemerkt", "max"
+        ch += ch2
+        ws.add_chart(ch, f"G{top}")
+        row = max(last, row + 15) + 3
+    done = [(k, v[-1]) for k, v in by.items() if not meine.is_active(v)]
+    if done:
+        ws.cell(row, 1, "Verkauft / beendet").font = _font(size=14, bold=True)
+        _head(ws, row + 1, ["Start", "Aufrufe", "gemerkt", "Preis €", "Anzeige"], [12, 10, 10, 9, 34])
+        for i, (ad_id, r) in enumerate(sorted(done, key=lambda x: -(x[1]["aufrufe"] or 0)), row + 2):
+            for j, v in enumerate([r["start"][:10], r["aufrufe"], r["gemerkt"], r["preis"], r["titel"]], 1):
+                ws.cell(i, j, v).border = Border(bottom=LINE)
+            ws.cell(i, 5).hyperlink = f"https://www.willhaben.at/iad/object?adId={ad_id}"
+
+
 def write(checked, now_txt, variant="A", path=None):
     TRACK.clear()
     TRACK.update(tracking.load() or {})
@@ -562,7 +621,8 @@ def write(checked, now_txt, variant="A", path=None):
         # nur neu schreiben, wenn sich bewertete Räder geändert haben oder ein neuer Tag ist (Repo klein halten)
         import hashlib
         import json
-        extra = [_load_json(".watch_state.json", {}), len(_csv("defekt_unfall.csv")), len(_csv("watchlist_log.csv")), _watch_ids()]
+        extra = [_load_json(".watch_state.json", {}), len(_csv("defekt_unfall.csv")), len(_csv("watchlist_log.csv")), _watch_ids(),
+                 len(_csv("meine_anzeigen.csv"))]
         key = hashlib.sha1(json.dumps([variant, now_txt[:10], STAND, TRACK, extra] + [(r["id"], r["verdict"], r["calc"].get("value"))
                                                                              for r in rated], default=str).encode()).hexdigest()
         stamp = os.path.join(ROOT, ".excel_stamp")
@@ -581,6 +641,7 @@ def write(checked, now_txt, variant="A", path=None):
     sheet_watch(wb.create_sheet())
     sheet_defekt(wb.create_sheet(), checked)
     sheet_out(wb.create_sheet(), out)
+    sheet_meine(wb.create_sheet())
     wb.active = 1
     wb.save(path or os.path.join(ROOT, "BEWERTUNG.xlsx"))
 
