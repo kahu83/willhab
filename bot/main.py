@@ -891,7 +891,7 @@ def run_visiontest():
 
 
 MODELLTEST_BIS = os.environ.get("MODELLTEST_BIS", "2026-12-25")  # Hannes 18.12.: eine Woche täglich
-MODELLTEST_N = int(os.environ.get("MODELLTEST_N", "10"))
+MODELLTEST_N = int(os.environ.get("MODELLTEST_N", "5"))
 MODELLTEST_CSV = "modellvergleich.csv"
 MODELLTEST_MD = os.path.join(ROOT, "MODELLVERGLEICH.md")
 SONNET = "claude-sonnet-5-5"
@@ -964,7 +964,7 @@ def run_modelltest():
     if not lines:
         return
     old = open(MODELLTEST_MD, encoding="utf-8").read() if os.path.exists(MODELLTEST_MD) else \
-        "# Modellvergleich Haiku vs. Sonnet (Opus urteilt)\n\nTäglich bis zu 10 Fotoprüfungen, bis " + MODELLTEST_BIS + ".\n\n"
+        "# Modellvergleich Haiku vs. Sonnet (Opus urteilt)\n\nTäglich bis zu 5 Fotoprüfungen, bis " + MODELLTEST_BIS + ".\n\n"
     head, _, rest = old.partition("\n## ")
     block = f"## {today}: Haiku {stats['A']} · Sonnet {stats['B']} · gleich {stats.get('gleich', 0)}\n\n" + "\n".join(lines)
     with open(MODELLTEST_MD, "w", encoding="utf-8") as fh:
