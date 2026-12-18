@@ -1,6 +1,6 @@
 # Bewertungsprotokoll – jedes geprüfte E-Bike
 
-Stand 2026-12-18 05:08 · 801 Räder geprüft · 45 mit Schätzwert · 756 aussortiert
+Stand 2026-12-18 05:17 · 801 Räder geprüft · 45 mit Schätzwert · 756 aussortiert
 
 **Methode:** Neupreis (UVP aus Spezifikation, sonst geschätzt nach Motor/Marke/Akku) − Kaufrabatt je Modelljahr → Alterswertverlust (Restwert 0,75 × 0,87^(Alter−1)) → Privatverkauf −15 % → Kilometer (<2.000 +5 %, ≤7.000 ±0, ≤15.000 −7,5 %, darüber −15 %) → Bosch System 2 −5 % → Zustand/Schäden → Durchsicht −5 % = Formelwert. Marktcheck: nur private, intakte Räder gleicher Marke, gleicher Radtyp und Motorklasse, Baujahr ±2; ab 8 Vergleichen gilt Median × 0,9 als Marktwert – Obergrenze, und bei Markt ≥ 1,5 × Formel gibt es einen 💡-Hinweis. Deal ab 25 %, Alarm ab 35 % unter Schätzwert. Details: BEWERTUNG.xlsx, Blatt 1.
 
