@@ -30017,5 +30017,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "791960042": {
+  "id": "791960042",
+  "erfasst": "2026-12-18 05:08",
+  "geprueft": "2026-12-18 05:08",
+  "title": "EPAC-E-City-Fahrrad - Elektrofahrrad (Designed in Germany)",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/epac-e-city-fahrrad-elektrofahrrad-designed-in-germany-791960042/",
+  "price": 550.0,
+  "entfernung_km": 87.2,
+  "ort": "Lichtenau im Waldviertel",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-18",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2019,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Prophete (EPAC)",
+   "modell": "Prophete EPAC E-City",
+   "modelljahr": 2019,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 461,
+   "uvp_eur": null,
+   "laufleistung_km": 179,
+   "schaeden": "Keine klaren Schäden erkennbar, leichte Gebrauchsspuren am Lack",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "e-novation-Mittelmotor (250 W, 25 km/h) und SideClick-Akku (12,8 Ah/461 Wh) laut Bedienungsanleitung; Modelljahr unsicher, da die Anleitung den Aktionszeitraum 03/2020 nennt, und Kilometerstand nur aus dem Verkäufertext."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }

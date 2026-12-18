@@ -1,6 +1,6 @@
 # Bewertungsprotokoll – jedes geprüfte E-Bike
 
-Stand 2026-12-18 05:03 · 800 Räder geprüft · 45 mit Schätzwert · 755 aussortiert
+Stand 2026-12-18 05:08 · 801 Räder geprüft · 45 mit Schätzwert · 756 aussortiert
 
 **Methode:** Neupreis (UVP aus Spezifikation, sonst geschätzt nach Motor/Marke/Akku) − Kaufrabatt je Modelljahr → Alterswertverlust (Restwert 0,75 × 0,87^(Alter−1)) → Privatverkauf −15 % → Kilometer (<2.000 +5 %, ≤7.000 ±0, ≤15.000 −7,5 %, darüber −15 %) → Bosch System 2 −5 % → Zustand/Schäden → Durchsicht −5 % = Formelwert. Marktcheck: nur private, intakte Räder gleicher Marke, gleicher Radtyp und Motorklasse, Baujahr ±2; ab 8 Vergleichen gilt Median × 0,9 als Marktwert – Obergrenze, und bei Markt ≥ 1,5 × Formel gibt es einen 💡-Hinweis. Deal ab 25 %, Alarm ab 35 % unter Schätzwert. Details: BEWERTUNG.xlsx, Blatt 1.
 
@@ -1028,6 +1028,7 @@ Geprüft 2026-12-04 01:43 · Graz (141.4 km) · Gebraucht
 
 | Geprüft | Anzeige | Preis | Grund | erkannt |
 |---|---|---|---|---|
+| 2026-12-18 05:08 | [EPAC-E-City-Fahrrad - Elektrofahrrad (Designed in Germany)](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/epac-e-city-fahrrad-elektrofahrrad-designed-in-germany-791960042/) | 550 € | Motor laut Foto/Spezifikation: andere | Prophete (EPAC) Prophete EPAC E-City 2019 andere |
 | 2026-12-17 23:29 | [Ebike focus](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ebike-focus-1807288990/) | 360 € | kein Bosch-/Brose-Motor erkennbar | Focus unbekannt (Focus-Trekking/Tour-Modell vermutet, Variante nicht bestimmbar) unbekannt |
 | 2026-12-17 23:29 | [Damen E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/damen-e-bike-1015961103/) | 550 € | Modelljahr unbekannt |  |
 | 2026-12-17 23:29 | [Dyu f3d](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/dyu-f3d-1752729108/) | 300 € | kein Bosch-/Brose-Motor erkennbar |  |
