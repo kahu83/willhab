@@ -225,7 +225,7 @@
   "online_seit": "2026-12-04",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "24 % über Schätzwert",
+  "grund": "13 % über Schätzwert",
   "defekt": false,
   "jahr": 2022,
   "jahr_quelle": "Foto/Spezifikation",
@@ -256,25 +256,25 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 20,
    "strassenpreis": 2559,
-   "altersabschlag_pct": 51,
-   "haendlerwert": 1264,
+   "altersabschlag_pct": 46,
+   "haendlerwert": 1382,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 51,
-   "intact_value": 1074,
+   "servicekosten": 56,
+   "intact_value": 1175,
    "condition_factor": 1.0,
-   "value": 969,
+   "value": 1060,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 969,
+   "formelwert": 1060,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": -24,
+  "rabatt_pct": -13,
   "thumb": true
  },
  "1440481206": {
@@ -833,8 +833,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-04",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "bewertet",
-  "grund": "27 % unter Schätzwert",
+  "verdict": "Alarm ≥35%",
+  "grund": "46 % unter Schätzwert",
   "defekt": false,
   "jahr": 2019,
   "jahr_quelle": "Foto/Spezifikation",
@@ -865,25 +865,25 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 10,
    "strassenpreis": 3870,
-   "altersabschlag_pct": 67,
-   "haendlerwert": 1259,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1681,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": -7.5,
    "system_abschlag_pct": -5,
-   "servicekosten": 47,
-   "intact_value": 1070,
+   "servicekosten": 63,
+   "intact_value": 1429,
    "condition_factor": 1.0,
-   "value": 893,
+   "value": 1193,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 893,
+   "formelwert": 1193,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": 27,
+  "rabatt_pct": 46,
   "thumb": true
  },
  "1699123236": {
@@ -1012,7 +1012,7 @@
   "online_seit": "2026-12-04",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "20 % über Schätzwert",
+  "grund": "9 % über Schätzwert",
   "defekt": false,
   "jahr": 2022,
   "jahr_quelle": "Foto/Spezifikation",
@@ -1043,25 +1043,25 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 20,
    "strassenpreis": 1399,
-   "altersabschlag_pct": 51,
-   "haendlerwert": 691,
+   "altersabschlag_pct": 46,
+   "haendlerwert": 756,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": 0,
-   "servicekosten": 31,
-   "intact_value": 587,
+   "servicekosten": 34,
+   "intact_value": 643,
    "condition_factor": 1.05,
-   "value": 585,
+   "value": 641,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 585,
+   "formelwert": 641,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": -20,
+  "rabatt_pct": -9,
   "thumb": true
  },
  "1916310675": {
@@ -1228,8 +1228,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-04",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "bewertet",
-  "grund": "10 % über Schätzwert",
+  "verdict": "Markt-Hinweis",
+  "grund": "6 % unter Schätzwert",
   "defekt": false,
   "jahr": 2021,
   "jahr_quelle": "Foto/Spezifikation",
@@ -1260,39 +1260,27 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 3894,
-   "altersabschlag_pct": 57,
-   "haendlerwert": 1673,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1956,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": -15.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 57,
-   "intact_value": 1422,
+   "servicekosten": 67,
+   "intact_value": 1663,
    "condition_factor": 1.0,
-   "value": 1091,
-   "comparables": 17,
-   "comparable_median": 1665,
+   "value": 1276,
+   "comparables": 12,
+   "comparable_median": 1710,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1091,
+   "formelwert": 1276,
    "markt_interessant": true,
    "vergleiche": [
-    {
-     "preis": 940.0,
-     "titel": "KTM MACINA CROSS XT 11 CX5 E-BIKE",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-970177709/"
-    },
     {
      "preis": 1350.0,
      "titel": "KTM Macina Cross zu verkaufen",
      "jahr": 2020,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-zu-verkaufen-1060870063/"
-    },
-    {
-     "preis": 1450.0,
-     "titel": "KTM Macina Cross XT 11 CX5 E-Bike (RH 56 cm) - Top Zustand, wenig km, ",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-rh-56-cm-top-zustand-wenig-km-grosses-service-inkl-neuteilen-880836204/"
     },
     {
      "preis": 1500.0,
@@ -1308,21 +1296,9 @@
     },
     {
      "preis": 1650.0,
-     "titel": "Verkaufe KTM Macina Sport XT 11",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-11-1894049300/"
-    },
-    {
-     "preis": 1650.0,
      "titel": "KTM Macina Team 292",
      "jahr": 2021,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-team-292-959110384/"
-    },
-    {
-     "preis": 1700.0,
-     "titel": "Verkaufe KTM Macina Sport XT 5",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-5-1856581840/"
     },
     {
      "preis": 1850.0,
@@ -1349,12 +1325,6 @@
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-tour-p510-nur-ca-300-km-1484230607/"
     },
     {
-     "preis": 2400.0,
-     "titel": "KTM Macina Style 730",
-     "jahr": 2023,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-style-730-1719075160/"
-    },
-    {
      "preis": 2490.0,
      "titel": "KTM Macina Sport ABS E-Bike - 119 km - Bosch CX 625 Wh - Gr. S / 46 cm",
      "jahr": 2021,
@@ -1365,11 +1335,23 @@
      "titel": "KTM Macina Chacana 29.12 E-Bike",
      "jahr": 2021,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-chacana-29-12-e-bike-1054201003/"
+    },
+    {
+     "preis": 2650.0,
+     "titel": "KTM Macina Prowler Master 2022 | Carbon | Bosch CX | 750Wh | XT | Serv",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-prowler-master-2022-carbon-bosch-cx-750wh-xt-service-neu-1622365708/"
+    },
+    {
+     "preis": 3000.0,
+     "titel": "\"KTM Macina E-Bike - 3 km - Bj. 2022 - NP 4.400 € - wie neu\"",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/-ktm-macina-e-bike-3-km-bj-2022-np-4-400-wie-neu-994006167/"
     }
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": -10,
+  "rabatt_pct": 6,
   "thumb": true
  },
  "1809596795": {
@@ -1675,8 +1657,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-04",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "bewertet",
-  "grund": "21 % unter Schätzwert",
+  "verdict": "Alarm ≥35%",
+  "grund": "37 % unter Schätzwert",
   "defekt": false,
   "jahr": 2020,
   "jahr_quelle": "Foto/Spezifikation",
@@ -1707,25 +1689,25 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 5,
    "strassenpreis": 2660,
-   "altersabschlag_pct": 63,
-   "haendlerwert": 994,
+   "altersabschlag_pct": 53,
+   "haendlerwert": 1243,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 40,
-   "intact_value": 845,
+   "servicekosten": 50,
+   "intact_value": 1057,
    "condition_factor": 1.0,
-   "value": 763,
+   "value": 954,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 763,
+   "formelwert": 954,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": 21,
+  "rabatt_pct": 37,
   "thumb": true
  },
  "1356343948": {
@@ -1867,7 +1849,7 @@
   "online_seit": "2026-12-04",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "12 % über Schätzwert",
+  "grund": "16 % unter Schätzwert",
   "defekt": false,
   "jahr": 2019,
   "jahr_quelle": "Foto/Spezifikation",
@@ -1898,28 +1880,22 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 10,
    "strassenpreis": 3059,
-   "altersabschlag_pct": 67,
-   "haendlerwert": 995,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1329,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 5.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 42,
-   "intact_value": 846,
+   "servicekosten": 56,
+   "intact_value": 1130,
    "condition_factor": 1.0,
-   "value": 802,
-   "comparables": 2,
+   "value": 1071,
+   "comparables": 1,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 802,
+   "formelwert": 1071,
    "markt_interessant": false,
    "vergleiche": [
-    {
-     "preis": 860.0,
-     "titel": "DIAMANT Retro E-Bike | Bosch 400 Wh | unter 2.000 km | sehr gepflegt",
-     "jahr": 2017,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/diamant-retro-e-bike-bosch-400-wh-unter-2-000-km-sehr-gepflegt-833055058/"
-    },
     {
      "preis": 1350.0,
      "titel": "Damen eBike Diamant Juna +",
@@ -1929,7 +1905,7 @@
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": -12,
+  "rabatt_pct": 16,
   "thumb": true
  },
  "1382177178": {
@@ -2260,8 +2236,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-11-24",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "Markt-Hinweis",
-  "grund": "37 % über Schätzwert",
+  "verdict": "bewertet",
+  "grund": "3 % über Schätzwert",
   "defekt": false,
   "jahr": 2019,
   "jahr_quelle": "Foto/Spezifikation",
@@ -2292,20 +2268,20 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 10,
    "strassenpreis": 2969,
-   "altersabschlag_pct": 67,
-   "haendlerwert": 966,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1290,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": -7.5,
    "system_abschlag_pct": -5,
-   "servicekosten": 36,
-   "intact_value": 821,
+   "servicekosten": 48,
+   "intact_value": 1096,
    "condition_factor": 1.0,
-   "value": 685,
-   "comparables": 16,
-   "comparable_median": 1440,
+   "value": 915,
+   "comparables": 9,
+   "comparable_median": 1215,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 685,
+   "formelwert": 915,
    "markt_interessant": true,
    "vergleiche": [
     {
@@ -2351,57 +2327,21 @@
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-scout-271-1548795915/"
     },
     {
-     "preis": 1550.0,
-     "titel": "KTM Macina 291 Race",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-291-race-1622855637/"
-    },
-    {
      "preis": 1650.0,
      "titel": "Verkaufe KTM Macina Sport XT 11",
      "jahr": 2019,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-11-1894049300/"
     },
     {
-     "preis": 1650.0,
-     "titel": "KTM Macina Team 292",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-team-292-959110384/"
-    },
-    {
      "preis": 1700.0,
      "titel": "Verkaufe KTM Macina Sport XT 5",
      "jahr": 2019,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-5-1856581840/"
-    },
-    {
-     "preis": 1850.0,
-     "titel": "KTM Macina Race 292",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-race-292-2077372129/"
-    },
-    {
-     "preis": 1900.0,
-     "titel": "KTM Macina Cross 610 E-Bike (28\") - Rahmengröße S (46 cm) - Bosch CX 8",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-610-e-bike-28-rahmengroesse-s-46-cm-bosch-cx-85nm-625wh-top-zustand-nur-982-km-2003631027/"
-    },
-    {
-     "preis": 1900.0,
-     "titel": "KTM Macina Cross 610 E-Bike | 625Wh Akku | Top Zustand (nur 1.738 km)",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-610-e-bike-625wh-akku-top-zustand-nur-1-738-km-1294987672/"
-    },
-    {
-     "preis": 2490.0,
-     "titel": "KTM Macina Sport ABS E-Bike - 119 km - Bosch CX 625 Wh - Gr. S / 46 cm",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-sport-abs-e-bike-119-km-bosch-cx-625-wh-gr-s-46-cm-top-zustand-1071329956/"
     }
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": -37,
+  "rabatt_pct": -3,
   "thumb": true
  },
  "1769006862": {
@@ -2455,7 +2395,7 @@
   "online_seit": "2026-12-04",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "Markt-Hinweis",
-  "grund": "7 % unter Schätzwert",
+  "grund": "21 % unter Schätzwert",
   "defekt": false,
   "jahr": 2021,
   "jahr_quelle": "Foto/Spezifikation",
@@ -2486,20 +2426,20 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 2849,
-   "altersabschlag_pct": 57,
-   "haendlerwert": 1224,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1431,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 49,
-   "intact_value": 1041,
+   "servicekosten": 58,
+   "intact_value": 1216,
    "condition_factor": 1.0,
-   "value": 940,
-   "comparables": 10,
-   "comparable_median": 1485,
+   "value": 1097,
+   "comparables": 8,
+   "comparable_median": 1598,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 940,
+   "formelwert": 1097,
    "markt_interessant": true,
    "vergleiche": [
     {
@@ -2515,22 +2455,10 @@
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-zu-verkaufen-1060870063/"
     },
     {
-     "preis": 1450.0,
-     "titel": "KTM Macina Cross XT 11 CX5 E-Bike (RH 56 cm) - Top Zustand, wenig km, ",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-rh-56-cm-top-zustand-wenig-km-grosses-service-inkl-neuteilen-880836204/"
-    },
-    {
      "preis": 1500.0,
      "titel": "KTM Macina Cross 610H E-Cross/ Trekking Bike",
      "jahr": 2021,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-610h-e-cross-trekking-bike-857157124/"
-    },
-    {
-     "preis": 1650.0,
-     "titel": "Verkaufe KTM Macina Sport XT 11",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-11-1894049300/"
     },
     {
      "preis": 1650.0,
@@ -2565,7 +2493,7 @@
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": 7,
+  "rabatt_pct": 21,
   "thumb": true
  },
  "1993294535": {
@@ -3391,7 +3319,7 @@
   "online_seit": "2026-12-05",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "Markt-Hinweis",
-  "grund": "1 % über Schätzwert",
+  "grund": "14 % unter Schätzwert",
   "defekt": false,
   "jahr": 2021,
   "jahr_quelle": "Foto/Spezifikation",
@@ -3422,74 +3350,68 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 5,
    "strassenpreis": 3605,
-   "altersabschlag_pct": 57,
-   "haendlerwert": 1549,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1811,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 63,
-   "intact_value": 1317,
+   "servicekosten": 73,
+   "intact_value": 1539,
    "condition_factor": 1.0,
-   "value": 1188,
-   "comparables": 8,
-   "comparable_median": 2138,
+   "value": 1389,
+   "comparables": 7,
+   "comparable_median": 2024,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1188,
+   "formelwert": 1389,
    "markt_interessant": true,
    "vergleiche": [
     {
-     "preis": 2050.0,
-     "titel": "E-Bike CUBE Reaction Hybrid Race 750",
-     "jahr": 2023,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-cube-reaction-hybrid-race-750-852299133/"
+     "preis": 1200.0,
+     "titel": "Cube (Neuwertig/ Körpergöße 1.40)",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-neuwertig-koerpergoesse-1-40-1379444787/"
     },
     {
-     "preis": 2200.0,
-     "titel": "Cube Reaction Hybrid SL",
-     "jahr": 2023,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-sl-1448580475/"
+     "preis": 1600.0,
+     "titel": "CUBE Touring Pro Hybrid E-Bike l 625Wh Akku",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-touring-pro-hybrid-e-bike-l-625wh-akku-1425279156/"
     },
     {
-     "preis": 2200.0,
-     "titel": "E-Bike, Cube Reaction Hybrid Race, Gr. L, Bj. 2023, Bosch XC 750",
-     "jahr": 2023,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-cube-reaction-hybrid-race-gr-l-bj-2023-bosch-xc-750-1378897914/"
+     "preis": 2150.0,
+     "titel": "Cube Kathmandu Hybrid Pro 625 (2022) - Gr. L / 58 - Perfektes Familien",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-kathmandu-hybrid-pro-625-2022-gr-l-58-perfektes-familien-packwunder-1886582377/"
     },
     {
-     "preis": 2300.0,
-     "titel": "Cube Reaction Hybrid ONE 625 - Small - Easy Entry - RH 16\" - grey blac",
-     "jahr": 2023,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-one-625-small-easy-entry-rh-16-grey-black-2023-860417827/"
-    },
-    {
-     "preis": 2450.0,
-     "titel": "Cube Reaction Hybrid Race 750 e-bike",
-     "jahr": 2023,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-race-750-e-bike-1073746747/"
+     "preis": 2249.0,
+     "titel": "CUBE KATHMANDU HYBRID EXC 625",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-kathmandu-hybrid-exc-625-2131352171/"
     },
     {
      "preis": 2500.0,
-     "titel": "Cube Reaction Hybrid Pro 500 Damenfahrrad Rahmengröße M. Passend für 1",
-     "jahr": 2023,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-pro-500-damenfahrrad-rahmengroesse-m-passend-fuer-168-175-cm-koerpergroesse-1699329292/"
+     "titel": "Top gepflegtes E-Bike CUBE Stereo Hybrid 160 HPC SL 625, (20\"L) 27,5",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/top-gepflegtes-e-bike-cube-stereo-hybrid-160-hpc-sl-625-20-l-27-5-1039242064/"
     },
     {
-     "preis": 2650.0,
-     "titel": "Cube Reaction Hybrid Pro 500 Damenfahrrad mit Kindersitz Rahmengröße M",
-     "jahr": 2023,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-pro-500-damenfahrrad-mit-kindersitz-rahmengroesse-m-passend-fuer-168-175-cm-koerpergroesse-1892168143/"
+     "preis": 2600.0,
+     "titel": "CUBE Stereo Hybrid 140 HPC TM 750 - 29 Zoll - Größe L - frisch servici",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-stereo-hybrid-140-hpc-tm-750-29-zoll-groesse-l-frisch-serviciert-983949813/"
     },
     {
-     "preis": 2890.0,
-     "titel": "Cube Reaction Tiefeinsteiger",
-     "jahr": 2023,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-tiefeinsteiger-1043940351/"
+     "preis": 2850.0,
+     "titel": "CUBE Stereo Hybrid 160 HPC SL 750 (2022)",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-stereo-hybrid-160-hpc-sl-750-2022-1855051680/"
     }
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": -1,
+  "rabatt_pct": 14,
   "thumb": true
  },
  "1243383741": {
@@ -5642,7 +5564,7 @@
   "online_seit": "2026-12-06",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "23 % über Schätzwert",
+  "grund": "5 % über Schätzwert",
   "defekt": false,
   "jahr": 2021,
   "jahr_quelle": "Foto/Spezifikation",
@@ -5673,20 +5595,20 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 2840,
-   "altersabschlag_pct": 57,
-   "haendlerwert": 1220,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1427,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 49,
-   "intact_value": 1037,
+   "servicekosten": 58,
+   "intact_value": 1213,
    "condition_factor": 1.0,
-   "value": 936,
+   "value": 1094,
    "comparables": 1,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 936,
+   "formelwert": 1094,
    "markt_interessant": false,
    "vergleiche": [
     {
@@ -5698,7 +5620,7 @@
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": -23,
+  "rabatt_pct": -5,
   "thumb": true
  },
  "1543312903": {
@@ -6042,8 +5964,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-06",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "bewertet",
-  "grund": "6 % unter Schätzwert",
+  "verdict": "Deal ≥25%",
+  "grund": "29 % unter Schätzwert",
   "defekt": false,
   "jahr": 2019,
   "jahr_quelle": "Foto/Spezifikation",
@@ -6074,25 +5996,25 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 10,
    "strassenpreis": 4450,
-   "altersabschlag_pct": 67,
-   "haendlerwert": 1447,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1933,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 5.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 61,
-   "intact_value": 1230,
+   "servicekosten": 82,
+   "intact_value": 1643,
    "condition_factor": 1.0,
-   "value": 1166,
+   "value": 1557,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1166,
+   "formelwert": 1557,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": 6,
+  "rabatt_pct": 29,
   "thumb": true
  },
  "1954711185": {
@@ -6222,7 +6144,7 @@
   "online_seit": "2026-12-06",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "15 % unter Schätzwert",
+  "grund": "16 % unter Schätzwert",
   "defekt": false,
   "jahr": 2024,
   "jahr_quelle": "Foto/Spezifikation",
@@ -6253,25 +6175,25 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 15,
    "strassenpreis": 2550,
-   "altersabschlag_pct": 35,
-   "haendlerwert": 1664,
+   "altersabschlag_pct": 34,
+   "haendlerwert": 1683,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 5.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 74,
-   "intact_value": 1414,
+   "servicekosten": 75,
+   "intact_value": 1431,
    "condition_factor": 1.05,
-   "value": 1407,
+   "value": 1424,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1407,
+   "formelwert": 1424,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": 15,
+  "rabatt_pct": 16,
   "thumb": true
  },
  "1491779696": {
@@ -7071,7 +6993,7 @@
   "online_seit": "2026-12-07",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "140 % über Schätzwert",
+  "grund": "92 % über Schätzwert",
   "defekt": false,
   "jahr": 2020,
   "jahr_quelle": "Text (Hinweis)",
@@ -7102,25 +7024,25 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 854,
-   "altersabschlag_pct": 63,
-   "haendlerwert": 319,
+   "altersabschlag_pct": 53,
+   "haendlerwert": 399,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": 0,
-   "servicekosten": 14,
-   "intact_value": 271,
+   "servicekosten": 18,
+   "intact_value": 339,
    "condition_factor": 1.05,
-   "value": 271,
+   "value": 338,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 271,
+   "formelwert": 338,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": -140,
+  "rabatt_pct": -92,
   "thumb": true
  },
  "907163704": {
@@ -7477,7 +7399,7 @@
   "online_seit": "2026-12-07",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "9 % über Schätzwert",
+  "grund": "7 % über Schätzwert",
   "defekt": false,
   "jahr": 2023,
   "jahr_quelle": "Foto/Spezifikation",
@@ -7508,25 +7430,25 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 25,
    "strassenpreis": 2099,
-   "altersabschlag_pct": 43,
-   "haendlerwert": 1192,
+   "altersabschlag_pct": 42,
+   "haendlerwert": 1219,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 51,
-   "intact_value": 1013,
+   "servicekosten": 52,
+   "intact_value": 1036,
    "condition_factor": 1.05,
-   "value": 959,
+   "value": 981,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 959,
+   "formelwert": 981,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": -9,
+  "rabatt_pct": -7,
   "thumb": true
  },
  "830080002": {
@@ -7819,8 +7741,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-07",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "bewertet",
-  "grund": "15 % unter Schätzwert",
+  "verdict": "Deal ≥25%",
+  "grund": "32 % unter Schätzwert",
   "defekt": false,
   "jahr": 2020,
   "jahr_quelle": "Foto/Spezifikation",
@@ -7851,25 +7773,25 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 4084,
-   "altersabschlag_pct": 63,
-   "haendlerwert": 1527,
+   "altersabschlag_pct": 53,
+   "haendlerwert": 1908,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 5.0,
    "system_abschlag_pct": 0,
-   "servicekosten": 68,
-   "intact_value": 1298,
+   "servicekosten": 85,
+   "intact_value": 1622,
    "condition_factor": 1.0,
-   "value": 1295,
+   "value": 1618,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1295,
+   "formelwert": 1618,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": 15,
+  "rabatt_pct": 32,
   "thumb": true
  },
  "1764836156": {
@@ -8429,7 +8351,7 @@
   "online_seit": "2026-12-07",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "0 % unter Schätzwert",
+  "grund": "20 % unter Schätzwert",
   "defekt": false,
   "jahr": 2020,
   "jahr_quelle": "Text (Hinweis)",
@@ -8460,25 +8382,25 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 5,
    "strassenpreis": 3843,
-   "altersabschlag_pct": 63,
-   "haendlerwert": 1436,
+   "altersabschlag_pct": 53,
+   "haendlerwert": 1795,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 58,
-   "intact_value": 1221,
+   "servicekosten": 72,
+   "intact_value": 1526,
    "condition_factor": 1.0,
-   "value": 1102,
+   "value": 1378,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1102,
+   "formelwert": 1378,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": 0,
+  "rabatt_pct": 20,
   "thumb": true
  },
  "1475763239": {
@@ -8961,8 +8883,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-07",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "bewertet",
-  "grund": "26 % über Schätzwert",
+  "verdict": "Markt-Hinweis",
+  "grund": "7 % über Schätzwert",
   "defekt": false,
   "jahr": 2021,
   "jahr_quelle": "Foto/Spezifikation",
@@ -8993,39 +8915,27 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 3134,
-   "altersabschlag_pct": 57,
-   "haendlerwert": 1347,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1574,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": -7.5,
    "system_abschlag_pct": -5,
-   "servicekosten": 50,
-   "intact_value": 1145,
+   "servicekosten": 59,
+   "intact_value": 1338,
    "condition_factor": 1.0,
-   "value": 956,
-   "comparables": 17,
-   "comparable_median": 1665,
+   "value": 1117,
+   "comparables": 12,
+   "comparable_median": 1710,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 956,
+   "formelwert": 1117,
    "markt_interessant": true,
    "vergleiche": [
-    {
-     "preis": 940.0,
-     "titel": "KTM MACINA CROSS XT 11 CX5 E-BIKE",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-970177709/"
-    },
     {
      "preis": 1350.0,
      "titel": "KTM Macina Cross zu verkaufen",
      "jahr": 2020,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-zu-verkaufen-1060870063/"
-    },
-    {
-     "preis": 1450.0,
-     "titel": "KTM Macina Cross XT 11 CX5 E-Bike (RH 56 cm) - Top Zustand, wenig km, ",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-rh-56-cm-top-zustand-wenig-km-grosses-service-inkl-neuteilen-880836204/"
     },
     {
      "preis": 1500.0,
@@ -9041,21 +8951,9 @@
     },
     {
      "preis": 1650.0,
-     "titel": "Verkaufe KTM Macina Sport XT 11",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-11-1894049300/"
-    },
-    {
-     "preis": 1650.0,
      "titel": "KTM Macina Team 292",
      "jahr": 2021,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-team-292-959110384/"
-    },
-    {
-     "preis": 1700.0,
-     "titel": "Verkaufe KTM Macina Sport XT 5",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-5-1856581840/"
     },
     {
      "preis": 1850.0,
@@ -9082,12 +8980,6 @@
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-tour-p510-nur-ca-300-km-1484230607/"
     },
     {
-     "preis": 2400.0,
-     "titel": "KTM Macina Style 730",
-     "jahr": 2023,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-style-730-1719075160/"
-    },
-    {
      "preis": 2490.0,
      "titel": "KTM Macina Sport ABS E-Bike - 119 km - Bosch CX 625 Wh - Gr. S / 46 cm",
      "jahr": 2021,
@@ -9098,11 +8990,23 @@
      "titel": "KTM Macina Chacana 29.12 E-Bike",
      "jahr": 2021,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-chacana-29-12-e-bike-1054201003/"
+    },
+    {
+     "preis": 2650.0,
+     "titel": "KTM Macina Prowler Master 2022 | Carbon | Bosch CX | 750Wh | XT | Serv",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-prowler-master-2022-carbon-bosch-cx-750wh-xt-service-neu-1622365708/"
+    },
+    {
+     "preis": 3000.0,
+     "titel": "\"KTM Macina E-Bike - 3 km - Bj. 2022 - NP 4.400 € - wie neu\"",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/-ktm-macina-e-bike-3-km-bj-2022-np-4-400-wie-neu-994006167/"
     }
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": -26,
+  "rabatt_pct": -7,
   "thumb": true
  },
  "2028247636": {
@@ -9320,7 +9224,7 @@
   "online_seit": "2026-12-07",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "34 % über Schätzwert",
+  "grund": "23 % über Schätzwert",
   "defekt": false,
   "jahr": 2022,
   "jahr_quelle": "Foto/Spezifikation",
@@ -9351,25 +9255,25 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 20,
    "strassenpreis": 1399,
-   "altersabschlag_pct": 51,
-   "haendlerwert": 691,
+   "altersabschlag_pct": 46,
+   "haendlerwert": 756,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": 0,
-   "servicekosten": 29,
-   "intact_value": 587,
+   "servicekosten": 32,
+   "intact_value": 643,
    "condition_factor": 1.0,
-   "value": 558,
+   "value": 611,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 558,
+   "formelwert": 611,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": -34,
+  "rabatt_pct": -23,
   "thumb": true
  },
  "796551828": {
@@ -9385,7 +9289,7 @@
   "online_seit": "2026-12-07",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "Markt-Hinweis",
-  "grund": "19 % über Schätzwert",
+  "grund": "11 % unter Schätzwert",
   "defekt": false,
   "jahr": 2019,
   "jahr_quelle": "Foto/Spezifikation",
@@ -9416,20 +9320,20 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 10,
    "strassenpreis": 2519,
-   "altersabschlag_pct": 67,
-   "haendlerwert": 819,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1094,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 33,
-   "intact_value": 696,
+   "servicekosten": 44,
+   "intact_value": 930,
    "condition_factor": 1.0,
-   "value": 628,
-   "comparables": 17,
-   "comparable_median": 1395,
+   "value": 840,
+   "comparables": 10,
+   "comparable_median": 1102,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 628,
+   "formelwert": 840,
    "markt_interessant": true,
    "vergleiche": [
     {
@@ -9481,51 +9385,21 @@
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-scout-271-1548795915/"
     },
     {
-     "preis": 1550.0,
-     "titel": "KTM Macina 291 Race",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-291-race-1622855637/"
-    },
-    {
      "preis": 1650.0,
      "titel": "Verkaufe KTM Macina Sport XT 11",
      "jahr": 2019,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-11-1894049300/"
     },
     {
-     "preis": 1650.0,
-     "titel": "KTM Macina Team 292",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-team-292-959110384/"
-    },
-    {
      "preis": 1700.0,
      "titel": "Verkaufe KTM Macina Sport XT 5",
      "jahr": 2019,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-5-1856581840/"
-    },
-    {
-     "preis": 1850.0,
-     "titel": "KTM Macina Race 292",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-race-292-2077372129/"
-    },
-    {
-     "preis": 1900.0,
-     "titel": "KTM Macina Cross 610 E-Bike (28\") - Rahmengröße S (46 cm) - Bosch CX 8",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-610-e-bike-28-rahmengroesse-s-46-cm-bosch-cx-85nm-625wh-top-zustand-nur-982-km-2003631027/"
-    },
-    {
-     "preis": 1900.0,
-     "titel": "KTM Macina Cross 610 E-Bike | 625Wh Akku | Top Zustand (nur 1.738 km)",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-610-e-bike-625wh-akku-top-zustand-nur-1-738-km-1294987672/"
     }
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": -19,
+  "rabatt_pct": 11,
   "thumb": true
  },
  "2102869371": {
@@ -12254,7 +12128,7 @@
   "online_seit": "2026-12-08",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "3 % unter Schätzwert",
+  "grund": "17 % unter Schätzwert",
   "defekt": false,
   "jahr": 2021,
   "jahr_quelle": "Text",
@@ -12272,20 +12146,20 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 5,
    "strassenpreis": 3605,
-   "altersabschlag_pct": 57,
-   "haendlerwert": 1549,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1811,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 63,
-   "intact_value": 1317,
+   "servicekosten": 73,
+   "intact_value": 1539,
    "condition_factor": 1.0,
-   "value": 1188,
-   "comparables": 9,
-   "comparable_median": 1485,
+   "value": 1389,
+   "comparables": 7,
+   "comparable_median": 1710,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1188,
+   "formelwert": 1389,
    "markt_interessant": false,
    "vergleiche": [
     {
@@ -12295,22 +12169,10 @@
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-zu-verkaufen-1060870063/"
     },
     {
-     "preis": 1450.0,
-     "titel": "KTM Macina Cross XT 11 CX5 E-Bike (RH 56 cm) - Top Zustand, wenig km, ",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-rh-56-cm-top-zustand-wenig-km-grosses-service-inkl-neuteilen-880836204/"
-    },
-    {
      "preis": 1500.0,
      "titel": "KTM Macina Cross 610H E-Cross/ Trekking Bike",
      "jahr": 2021,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-610h-e-cross-trekking-bike-857157124/"
-    },
-    {
-     "preis": 1650.0,
-     "titel": "Verkaufe KTM Macina Sport XT 11",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-11-1894049300/"
     },
     {
      "preis": 1650.0,
@@ -12345,7 +12207,7 @@
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": 3,
+  "rabatt_pct": 17,
   "thumb": true
  },
  "780764910": {
@@ -13103,7 +12965,7 @@
   "online_seit": "2026-12-09",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "74 % über Schätzwert",
+  "grund": "30 % über Schätzwert",
   "defekt": false,
   "jahr": 2019,
   "jahr_quelle": "Foto/Spezifikation",
@@ -13134,28 +12996,22 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 10,
    "strassenpreis": 2069,
-   "altersabschlag_pct": 67,
-   "haendlerwert": 673,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 899,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 27,
-   "intact_value": 572,
+   "servicekosten": 36,
+   "intact_value": 764,
    "condition_factor": 1.0,
-   "value": 516,
-   "comparables": 6,
+   "value": 690,
+   "comparables": 2,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 516,
+   "formelwert": 690,
    "markt_interessant": false,
    "vergleiche": [
-    {
-     "preis": 1200.0,
-     "titel": "Cube E bike(ab 1.40m)",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-ab-1-40m-1261667596/"
-    },
     {
      "preis": 1200.0,
      "titel": "Cube (Neuwertig/ Körpergöße 1.40)",
@@ -13163,33 +13019,15 @@
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-neuwertig-koerpergoesse-1-40-1379444787/"
     },
     {
-     "preis": 1300.0,
-     "titel": "cube E-Bike touring hybrid pro 625 herren",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-touring-hybrid-pro-625-herren-1830145592/"
-    },
-    {
      "preis": 1600.0,
      "titel": "CUBE Touring Pro Hybrid E-Bike l 625Wh Akku",
      "jahr": 2020,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-touring-pro-hybrid-e-bike-l-625wh-akku-1425279156/"
-    },
-    {
-     "preis": 2249.0,
-     "titel": "CUBE KATHMANDU HYBRID EXC 625",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-kathmandu-hybrid-exc-625-2131352171/"
-    },
-    {
-     "preis": 2500.0,
-     "titel": "Top gepflegtes E-Bike CUBE Stereo Hybrid 160 HPC SL 625, (20\"L) 27,5",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/top-gepflegtes-e-bike-cube-stereo-hybrid-160-hpc-sl-625-20-l-27-5-1039242064/"
     }
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": -74,
+  "rabatt_pct": -30,
   "thumb": true
  },
  "2026634976": {
@@ -13483,7 +13321,7 @@
   "online_seit": "2026-12-09",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "10 % über Schätzwert",
+  "grund": "6 % unter Schätzwert",
   "defekt": false,
   "jahr": 2021,
   "jahr_quelle": "Foto/Spezifikation",
@@ -13514,25 +13352,25 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 2089,
-   "altersabschlag_pct": 57,
-   "haendlerwert": 898,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1049,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": 0,
-   "servicekosten": 38,
-   "intact_value": 763,
+   "servicekosten": 45,
+   "intact_value": 892,
    "condition_factor": 1.0,
-   "value": 725,
+   "value": 847,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 725,
+   "formelwert": 847,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": -10,
+  "rabatt_pct": 6,
   "thumb": true
  },
  "1643175362": {
@@ -13737,7 +13575,7 @@
   "online_seit": "2026-12-09",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "13 % unter Schätzwert",
+  "grund": "20 % unter Schätzwert",
   "defekt": false,
   "jahr": 2022,
   "jahr_quelle": "Foto/Spezifikation",
@@ -13768,44 +13606,32 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 20,
    "strassenpreis": 3440,
-   "altersabschlag_pct": 51,
-   "haendlerwert": 1699,
+   "altersabschlag_pct": 46,
+   "haendlerwert": 1858,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 5.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 72,
-   "intact_value": 1444,
+   "servicekosten": 79,
+   "intact_value": 1579,
    "condition_factor": 1.0,
-   "value": 1368,
-   "comparables": 3,
+   "value": 1496,
+   "comparables": 1,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1368,
+   "formelwert": 1496,
    "markt_interessant": false,
    "vergleiche": [
-    {
-     "preis": 1699.0,
-     "titel": "Genesis ePro 2.3 eBike 29\" 750wh nur 1040km, Rechnung vorhanden 85nm",
-     "jahr": 2024,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/genesis-epro-2-3-ebike-29-750wh-nur-1040km-rechnung-vorhanden-85nm-1819371130/"
-    },
     {
      "preis": 1990.0,
      "titel": "Genesis X-Touring 4.1 E-Bike, Gr. XL, Bosch Performance CX, nur 272 km",
      "jahr": 2022,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/genesis-x-touring-4-1-e-bike-gr-xl-bosch-performance-cx-nur-272-km-neuwertig-1199112737/"
-    },
-    {
-     "preis": 2100.0,
-     "titel": "Damen E-Bike Genesis E-Cross 2.3 Lady - Bosch 750 Wh - nur 969 km - se",
-     "jahr": 2024,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/damen-e-bike-genesis-e-cross-2-3-lady-bosch-750-wh-nur-969-km-sehr-gepflegt-1394992982/"
     }
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": 13,
+  "rabatt_pct": 20,
   "thumb": true
  },
  "1776985968": {
@@ -14262,8 +14088,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-09",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "bewertet",
-  "grund": "9 % unter Schätzwert",
+  "verdict": "Deal ≥25%",
+  "grund": "27 % unter Schätzwert",
   "defekt": false,
   "jahr": 2020,
   "jahr_quelle": "Text (Hinweis)",
@@ -14294,20 +14120,20 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 5,
    "strassenpreis": 3843,
-   "altersabschlag_pct": 63,
-   "haendlerwert": 1436,
+   "altersabschlag_pct": 53,
+   "haendlerwert": 1795,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 58,
-   "intact_value": 1221,
+   "servicekosten": 72,
+   "intact_value": 1526,
    "condition_factor": 1.0,
-   "value": 1102,
+   "value": 1378,
    "comparables": 1,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1102,
+   "formelwert": 1378,
    "markt_interessant": false,
    "vergleiche": [
     {
@@ -14319,7 +14145,7 @@
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": 9,
+  "rabatt_pct": 27,
   "thumb": true
  },
  "1157751607": {
@@ -14587,8 +14413,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-09",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "bewertet",
-  "grund": "2 % unter Schätzwert",
+  "verdict": "Deal ≥25%",
+  "grund": "26 % unter Schätzwert",
   "defekt": false,
   "jahr": 2019,
   "jahr_quelle": "Foto/Spezifikation",
@@ -14619,25 +14445,25 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 10,
    "strassenpreis": 3870,
-   "altersabschlag_pct": 67,
-   "haendlerwert": 1259,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1681,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 51,
-   "intact_value": 1070,
+   "servicekosten": 68,
+   "intact_value": 1429,
    "condition_factor": 1.0,
-   "value": 966,
+   "value": 1290,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 966,
+   "formelwert": 1290,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": 2,
+  "rabatt_pct": 26,
   "thumb": true
  },
  "1064332999": {
@@ -15210,7 +15036,7 @@
   "online_seit": "2026-12-10",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "Markt-Hinweis",
-  "grund": "22 % über Schätzwert",
+  "grund": "2 % unter Schätzwert",
   "defekt": false,
   "jahr": 2020,
   "jahr_quelle": "Foto/Spezifikation",
@@ -15241,20 +15067,20 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 2564,
-   "altersabschlag_pct": 63,
-   "haendlerwert": 958,
+   "altersabschlag_pct": 53,
+   "haendlerwert": 1198,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 39,
-   "intact_value": 815,
+   "servicekosten": 48,
+   "intact_value": 1018,
    "condition_factor": 1.0,
-   "value": 735,
-   "comparables": 20,
+   "value": 919,
+   "comparables": 13,
    "comparable_median": 1485,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 735,
+   "formelwert": 919,
    "markt_interessant": true,
    "vergleiche": [
     {
@@ -15262,30 +15088,6 @@
      "titel": "KTM MACINA CROSS XT 11 CX5 E-BIKE",
      "jahr": 2019,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-970177709/"
-    },
-    {
-     "preis": 950.0,
-     "titel": "KTM E-bike",
-     "jahr": 2018,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-904191372/"
-    },
-    {
-     "preis": 999.0,
-     "titel": "TOP - KTM-E-Bike Macina Sport 28\", RH 51 cm, Trekking",
-     "jahr": 2018,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/top-ktm-e-bike-macina-sport-28-rh-51-cm-trekking-1533710356/"
-    },
-    {
-     "preis": 1050.0,
-     "titel": "KTM Macina City 8 RT E-Bike (Bosch, Rücktritt)",
-     "jahr": 2018,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-city-8-rt-e-bike-bosch-ruecktritt-1511910602/"
-    },
-    {
-     "preis": 1099.0,
-     "titel": "KTM E-Bike Macina Race 293",
-     "jahr": 2018,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-macina-race-293-1399415471/"
     },
     {
      "preis": 1350.0,
@@ -15346,11 +15148,23 @@
      "titel": "KTM Macina Cross 610 E-Bike | 625Wh Akku | Top Zustand (nur 1.738 km)",
      "jahr": 2021,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-610-e-bike-625wh-akku-top-zustand-nur-1-738-km-1294987672/"
+    },
+    {
+     "preis": 2490.0,
+     "titel": "KTM Macina Sport ABS E-Bike - 119 km - Bosch CX 625 Wh - Gr. S / 46 cm",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-sport-abs-e-bike-119-km-bosch-cx-625-wh-gr-s-46-cm-top-zustand-1071329956/"
+    },
+    {
+     "preis": 2500.0,
+     "titel": "KTM Macina Chacana 29.12 E-Bike",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-chacana-29-12-e-bike-1054201003/"
     }
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": -22,
+  "rabatt_pct": 2,
   "thumb": true
  },
  "1362961546": {
@@ -15859,8 +15673,8 @@
   "zustand": "Neuwertig",
   "online_seit": "2026-12-10",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "Alarm ≥45%",
-  "grund": "45 % unter Schätzwert",
+  "verdict": "Alarm ≥35%",
+  "grund": "56 % unter Schätzwert",
   "defekt": false,
   "jahr": 2020,
   "jahr_quelle": "Foto/Spezifikation",
@@ -15891,25 +15705,25 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 5,
    "strassenpreis": 2731,
-   "altersabschlag_pct": 63,
-   "haendlerwert": 1021,
+   "altersabschlag_pct": 53,
+   "haendlerwert": 1276,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 43,
-   "intact_value": 868,
+   "servicekosten": 54,
+   "intact_value": 1085,
    "condition_factor": 1.05,
-   "value": 823,
+   "value": 1028,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 823,
+   "formelwert": 1028,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": 45,
+  "rabatt_pct": 56,
   "thumb": true
  },
  "1875316243": {
@@ -15925,7 +15739,7 @@
   "online_seit": "2026-12-10",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "78 % über Schätzwert",
+  "grund": "33 % über Schätzwert",
   "defekt": false,
   "jahr": 2019,
   "jahr_quelle": "Foto/Spezifikation",
@@ -15956,20 +15770,20 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 10,
    "strassenpreis": 2249,
-   "altersabschlag_pct": 67,
-   "haendlerwert": 731,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 977,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 30,
-   "intact_value": 622,
+   "servicekosten": 39,
+   "intact_value": 830,
    "condition_factor": 1.0,
-   "value": 561,
-   "comparables": 17,
-   "comparable_median": 1395,
+   "value": 750,
+   "comparables": 10,
+   "comparable_median": 1102,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 561,
+   "formelwert": 750,
    "markt_interessant": true,
    "vergleiche": [
     {
@@ -16021,51 +15835,21 @@
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-scout-271-1548795915/"
     },
     {
-     "preis": 1550.0,
-     "titel": "KTM Macina 291 Race",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-291-race-1622855637/"
-    },
-    {
      "preis": 1650.0,
      "titel": "Verkaufe KTM Macina Sport XT 11",
      "jahr": 2019,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-11-1894049300/"
     },
     {
-     "preis": 1650.0,
-     "titel": "KTM Macina Team 292",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-team-292-959110384/"
-    },
-    {
      "preis": 1700.0,
      "titel": "Verkaufe KTM Macina Sport XT 5",
      "jahr": 2019,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-5-1856581840/"
-    },
-    {
-     "preis": 1850.0,
-     "titel": "KTM Macina Race 292",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-race-292-2077372129/"
-    },
-    {
-     "preis": 1900.0,
-     "titel": "KTM Macina Cross 610 E-Bike (28\") - Rahmengröße S (46 cm) - Bosch CX 8",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-610-e-bike-28-rahmengroesse-s-46-cm-bosch-cx-85nm-625wh-top-zustand-nur-982-km-2003631027/"
-    },
-    {
-     "preis": 1900.0,
-     "titel": "KTM Macina Cross 610 E-Bike | 625Wh Akku | Top Zustand (nur 1.738 km)",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-610-e-bike-625wh-akku-top-zustand-nur-1-738-km-1294987672/"
     }
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": -78,
+  "rabatt_pct": -33,
   "thumb": true
  },
  "2008528569": {
@@ -17055,8 +16839,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-10",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "bewertet",
-  "grund": "24 % unter Schätzwert",
+  "verdict": "Alarm ≥35%",
+  "grund": "39 % unter Schätzwert",
   "defekt": true,
   "jahr": 2020,
   "jahr_quelle": "Foto/Spezifikation",
@@ -17087,20 +16871,20 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 4370,
-   "altersabschlag_pct": 63,
-   "haendlerwert": 1634,
+   "altersabschlag_pct": 53,
+   "haendlerwert": 2042,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": 0,
-   "servicekosten": 56,
-   "intact_value": 1389,
+   "servicekosten": 69,
+   "intact_value": 1736,
    "condition_factor": 0.8,
-   "value": 1055,
-   "comparables": 3,
+   "value": 1320,
+   "comparables": 2,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1055,
+   "formelwert": 1320,
    "markt_interessant": false,
    "vergleiche": [
     {
@@ -17114,19 +16898,13 @@
      "titel": "E-Bike Conway L",
      "jahr": 2021,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-conway-l-1331921268/"
-    },
-    {
-     "preis": 1750.0,
-     "titel": "Conway Cairon SUV 527 E-Bike Gr. M",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/conway-cairon-suv-527-e-bike-gr-m-1760815626/"
     }
    ]
   },
   "zustand_notizen": [
    "Defekt/Unfall allgemein (-20%)"
   ],
-  "rabatt_pct": 24,
+  "rabatt_pct": 39,
   "thumb": true
  },
  "819770547": {
@@ -17709,7 +17487,7 @@
   "online_seit": "2026-12-11",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "12 % unter Schätzwert",
+  "grund": "20 % unter Schätzwert",
   "defekt": false,
   "jahr": 2022,
   "jahr_quelle": "Text (Hinweis)",
@@ -17740,20 +17518,20 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 20,
    "strassenpreis": 3036,
-   "altersabschlag_pct": 51,
-   "haendlerwert": 1499,
+   "altersabschlag_pct": 46,
+   "haendlerwert": 1640,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": 0,
-   "servicekosten": 67,
-   "intact_value": 1274,
+   "servicekosten": 73,
+   "intact_value": 1394,
    "condition_factor": 1.05,
-   "value": 1271,
-   "comparables": 2,
+   "value": 1391,
+   "comparables": 1,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1271,
+   "formelwert": 1391,
    "markt_interessant": false,
    "vergleiche": [
     {
@@ -17761,17 +17539,11 @@
      "titel": "E-Bike Husqvarna EC2 City",
      "jahr": 2021,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-husqvarna-ec2-city-1621121942/"
-    },
-    {
-     "preis": 1790.0,
-     "titel": "Husqvarna Tourer T2 Bj 2024 nur 97km Laufleistung E-Bike Tiefeinsteige",
-     "jahr": 2024,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/husqvarna-tourer-t2-bj-2024-nur-97km-laufleistung-e-bike-tiefeinsteiger-962974155/"
     }
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": 12,
+  "rabatt_pct": 20,
   "thumb": true
  },
  "1944086810": {
@@ -18116,7 +17888,7 @@
   "online_seit": "2026-12-11",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "15 % über Schätzwert",
+  "grund": "8 % unter Schätzwert",
   "defekt": false,
   "jahr": 2020,
   "jahr_quelle": "Foto/Spezifikation",
@@ -18147,51 +17919,27 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 3609,
-   "altersabschlag_pct": 63,
-   "haendlerwert": 1349,
+   "altersabschlag_pct": 53,
+   "haendlerwert": 1686,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": -7.5,
    "system_abschlag_pct": -5,
-   "servicekosten": 50,
-   "intact_value": 1147,
+   "servicekosten": 63,
+   "intact_value": 1433,
    "condition_factor": 1.0,
-   "value": 958,
-   "comparables": 20,
+   "value": 1196,
+   "comparables": 13,
    "comparable_median": 1485,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 958,
-   "markt_interessant": true,
+   "formelwert": 1196,
+   "markt_interessant": false,
    "vergleiche": [
     {
      "preis": 940.0,
      "titel": "KTM MACINA CROSS XT 11 CX5 E-BIKE",
      "jahr": 2019,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-970177709/"
-    },
-    {
-     "preis": 950.0,
-     "titel": "KTM E-bike",
-     "jahr": 2018,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-904191372/"
-    },
-    {
-     "preis": 999.0,
-     "titel": "TOP - KTM-E-Bike Macina Sport 28\", RH 51 cm, Trekking",
-     "jahr": 2018,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/top-ktm-e-bike-macina-sport-28-rh-51-cm-trekking-1533710356/"
-    },
-    {
-     "preis": 1050.0,
-     "titel": "KTM Macina City 8 RT E-Bike (Bosch, Rücktritt)",
-     "jahr": 2018,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-city-8-rt-e-bike-bosch-ruecktritt-1511910602/"
-    },
-    {
-     "preis": 1099.0,
-     "titel": "KTM E-Bike Macina Race 293",
-     "jahr": 2018,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-macina-race-293-1399415471/"
     },
     {
      "preis": 1350.0,
@@ -18252,11 +18000,23 @@
      "titel": "KTM Macina Cross 610 E-Bike | 625Wh Akku | Top Zustand (nur 1.738 km)",
      "jahr": 2021,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-610-e-bike-625wh-akku-top-zustand-nur-1-738-km-1294987672/"
+    },
+    {
+     "preis": 2490.0,
+     "titel": "KTM Macina Sport ABS E-Bike - 119 km - Bosch CX 625 Wh - Gr. S / 46 cm",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-sport-abs-e-bike-119-km-bosch-cx-625-wh-gr-s-46-cm-top-zustand-1071329956/"
+    },
+    {
+     "preis": 2500.0,
+     "titel": "KTM Macina Chacana 29.12 E-Bike",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-chacana-29-12-e-bike-1054201003/"
     }
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": -15,
+  "rabatt_pct": 8,
   "thumb": true
  },
  "1126953673": {
@@ -18347,8 +18107,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-11",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "bewertet",
-  "grund": "14 % unter Schätzwert",
+  "verdict": "Deal ≥25%",
+  "grund": "27 % unter Schätzwert",
   "defekt": false,
   "jahr": 2021,
   "jahr_quelle": "Foto/Spezifikation",
@@ -18379,20 +18139,20 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 3039,
-   "altersabschlag_pct": 57,
-   "haendlerwert": 1306,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1527,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 5.0,
    "system_abschlag_pct": 0,
-   "servicekosten": 58,
-   "intact_value": 1110,
+   "servicekosten": 68,
+   "intact_value": 1298,
    "condition_factor": 1.0,
-   "value": 1108,
+   "value": 1295,
    "comparables": 1,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1108,
+   "formelwert": 1295,
    "markt_interessant": false,
    "vergleiche": [
     {
@@ -18404,7 +18164,7 @@
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": 14,
+  "rabatt_pct": 27,
   "thumb": true
  },
  "1149043613": {
@@ -18572,7 +18332,7 @@
   "online_seit": "2026-12-11",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "11 % über Schätzwert",
+  "grund": "11 % unter Schätzwert",
   "defekt": false,
   "jahr": 2020,
   "jahr_quelle": "Foto/Spezifikation",
@@ -18603,25 +18363,25 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 2659,
-   "altersabschlag_pct": 63,
-   "haendlerwert": 994,
+   "altersabschlag_pct": 53,
+   "haendlerwert": 1242,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 40,
-   "intact_value": 845,
+   "servicekosten": 50,
+   "intact_value": 1056,
    "condition_factor": 1.0,
-   "value": 763,
+   "value": 953,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 763,
+   "formelwert": 953,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": -11,
+  "rabatt_pct": 11,
   "thumb": true
  },
  "2056816101": {
@@ -19559,7 +19319,7 @@
   "online_seit": "2026-12-11",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "6 % über Schätzwert",
+  "grund": "21 % unter Schätzwert",
   "defekt": true,
   "jahr": 2019,
   "jahr_quelle": "Foto/Spezifikation",
@@ -19590,28 +19350,22 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 10,
    "strassenpreis": 2699,
-   "altersabschlag_pct": 67,
-   "haendlerwert": 878,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1173,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 25,
-   "intact_value": 746,
+   "servicekosten": 33,
+   "intact_value": 997,
    "condition_factor": 0.7,
-   "value": 471,
-   "comparables": 7,
+   "value": 630,
+   "comparables": 3,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 471,
+   "formelwert": 630,
    "markt_interessant": false,
    "vergleiche": [
-    {
-     "preis": 1200.0,
-     "titel": "Cube E bike(ab 1.40m)",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-ab-1-40m-1261667596/"
-    },
     {
      "preis": 1200.0,
      "titel": "Cube (Neuwertig/ Körpergöße 1.40)",
@@ -19629,31 +19383,13 @@
      "titel": "Cube Kathmandu Hybrid 45km/ h S-Pedelec 625",
      "jahr": 2020,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-kathmandu-hybrid-45km-h-s-pedelec-625-901366544/"
-    },
-    {
-     "preis": 1890.0,
-     "titel": "Cube Kathmandu Hybrid SLT 625 - Easy Entry 46 cm - UVP: 4.249, -",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-kathmandu-hybrid-slt-625-easy-entry-46-cm-uvp-4-249-1008028995/"
-    },
-    {
-     "preis": 2249.0,
-     "titel": "CUBE KATHMANDU HYBRID EXC 625",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-kathmandu-hybrid-exc-625-2131352171/"
-    },
-    {
-     "preis": 2500.0,
-     "titel": "Top gepflegtes E-Bike CUBE Stereo Hybrid 160 HPC SL 625, (20\"L) 27,5",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/top-gepflegtes-e-bike-cube-stereo-hybrid-160-hpc-sl-625-20-l-27-5-1039242064/"
     }
    ]
   },
   "zustand_notizen": [
    "Motor defekt (-30%)"
   ],
-  "rabatt_pct": -6,
+  "rabatt_pct": 21,
   "thumb": true
  },
  "1291051138": {
@@ -20641,7 +20377,7 @@
   "online_seit": "2026-12-12",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "70 % über Schätzwert",
+  "grund": "27 % über Schätzwert",
   "defekt": false,
   "jahr": 2019,
   "jahr_quelle": "Foto/Spezifikation",
@@ -20672,20 +20408,20 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 10,
    "strassenpreis": 3059,
-   "altersabschlag_pct": 67,
-   "haendlerwert": 995,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1329,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": -7.5,
    "system_abschlag_pct": -5,
-   "servicekosten": 37,
-   "intact_value": 846,
+   "servicekosten": 50,
+   "intact_value": 1130,
    "condition_factor": 1.0,
-   "value": 706,
-   "comparables": 3,
+   "value": 943,
+   "comparables": 2,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 706,
+   "formelwert": 943,
    "markt_interessant": false,
    "vergleiche": [
     {
@@ -20696,12 +20432,6 @@
     },
     {
      "preis": 2700.0,
-     "titel": "E-Bike Haibike SDURO FullSeven Life LT 7.0",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-haibike-sduro-fullseven-life-lt-7-0-1523214551/"
-    },
-    {
-     "preis": 2700.0,
      "titel": "Haibike SDuro FullSeven LT 7.0",
      "jahr": 2020,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-sduro-fullseven-lt-7-0-1955026183/"
@@ -20709,7 +20439,7 @@
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": -70,
+  "rabatt_pct": -27,
   "thumb": true
  },
  "996001719": {
@@ -21104,7 +20834,7 @@
   "online_seit": "2026-12-12",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "11 % über Schätzwert",
+  "grund": "17 % unter Schätzwert",
   "defekt": false,
   "jahr": 2019,
   "jahr_quelle": "Foto/Spezifikation",
@@ -21135,25 +20865,25 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 10,
    "strassenpreis": 2700,
-   "altersabschlag_pct": 67,
-   "haendlerwert": 878,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1173,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 35,
-   "intact_value": 746,
+   "servicekosten": 47,
+   "intact_value": 997,
    "condition_factor": 1.0,
-   "value": 674,
+   "value": 900,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 674,
+   "formelwert": 900,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": -11,
+  "rabatt_pct": 17,
   "thumb": true
  },
  "1211781619": {
@@ -21169,7 +20899,7 @@
   "online_seit": "2026-12-12",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "19 % über Schätzwert",
+  "grund": "2 % über Schätzwert",
   "defekt": false,
   "jahr": 2021,
   "jahr_quelle": "Foto/Spezifikation",
@@ -21200,27 +20930,27 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 5,
    "strassenpreis": 2850,
-   "altersabschlag_pct": 57,
-   "haendlerwert": 1225,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1432,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 5.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 44,
-   "intact_value": 1041,
+   "servicekosten": 52,
+   "intact_value": 1217,
    "condition_factor": 0.85,
-   "value": 839,
+   "value": 980,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 839,
+   "formelwert": 980,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [
    "Defekt/Unfall allgemein (-20%)"
   ],
-  "rabatt_pct": -19,
+  "rabatt_pct": -2,
   "thumb": true
  },
  "1545222997": {
@@ -22475,8 +22205,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-13",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "Deal ≥30%",
-  "grund": "34 % unter Schätzwert",
+  "verdict": "Alarm ≥35%",
+  "grund": "40 % unter Schätzwert",
   "defekt": false,
   "jahr": 2022,
   "jahr_quelle": "Foto/Spezifikation",
@@ -22507,25 +22237,25 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 20,
    "strassenpreis": 2399,
-   "altersabschlag_pct": 51,
-   "haendlerwert": 1185,
+   "altersabschlag_pct": 46,
+   "haendlerwert": 1296,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 48,
-   "intact_value": 1007,
+   "servicekosten": 52,
+   "intact_value": 1102,
    "condition_factor": 1.0,
-   "value": 909,
+   "value": 995,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 909,
+   "formelwert": 995,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": 34,
+  "rabatt_pct": 40,
   "thumb": true
  },
  "1819451314": {
@@ -22540,8 +22270,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-13",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "bewertet",
-  "grund": "16 % unter Schätzwert",
+  "verdict": "Alarm ≥35%",
+  "grund": "37 % unter Schätzwert",
   "defekt": false,
   "jahr": 2019,
   "jahr_quelle": "Foto/Spezifikation",
@@ -22572,20 +22302,20 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 10,
    "strassenpreis": 4450,
-   "altersabschlag_pct": 67,
-   "haendlerwert": 1447,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1933,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 58,
-   "intact_value": 1230,
+   "servicekosten": 78,
+   "intact_value": 1643,
    "condition_factor": 1.0,
-   "value": 1110,
-   "comparables": 6,
+   "value": 1483,
+   "comparables": 3,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1110,
+   "formelwert": 1483,
    "markt_interessant": false,
    "vergleiche": [
     {
@@ -22593,12 +22323,6 @@
      "titel": "CUBE Access Hybrid Pro 500 - Sehr gepflegt, wenig gefahren",
      "jahr": 2019,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-access-hybrid-pro-500-sehr-gepflegt-wenig-gefahren-1566732973/"
-    },
-    {
-     "preis": 1200.0,
-     "titel": "Cube E bike(ab 1.40m)",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-ab-1-40m-1261667596/"
     },
     {
      "preis": 1200.0,
@@ -22611,23 +22335,11 @@
      "titel": "CUBE Touring Pro Hybrid E-Bike l 625Wh Akku",
      "jahr": 2020,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-touring-pro-hybrid-e-bike-l-625wh-akku-1425279156/"
-    },
-    {
-     "preis": 2249.0,
-     "titel": "CUBE KATHMANDU HYBRID EXC 625",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-kathmandu-hybrid-exc-625-2131352171/"
-    },
-    {
-     "preis": 2500.0,
-     "titel": "Top gepflegtes E-Bike CUBE Stereo Hybrid 160 HPC SL 625, (20\"L) 27,5",
-     "jahr": 2021,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/top-gepflegtes-e-bike-cube-stereo-hybrid-160-hpc-sl-625-20-l-27-5-1039242064/"
     }
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": 16,
+  "rabatt_pct": 37,
   "thumb": true
  },
  "976926192": {
@@ -23136,8 +22848,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-13",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "bewertet",
-  "grund": "7 % unter Schätzwert",
+  "verdict": "Deal ≥25%",
+  "grund": "26 % unter Schätzwert",
   "defekt": false,
   "jahr": 2020,
   "jahr_quelle": "Foto/Spezifikation",
@@ -23168,27 +22880,27 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 5319,
-   "altersabschlag_pct": 63,
-   "haendlerwert": 1988,
+   "altersabschlag_pct": 53,
+   "haendlerwert": 2485,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": 0,
-   "servicekosten": 68,
-   "intact_value": 1690,
+   "servicekosten": 84,
+   "intact_value": 2112,
    "condition_factor": 0.8,
-   "value": 1284,
+   "value": 1606,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1284,
+   "formelwert": 1606,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [
    "Defekt/Unfall allgemein (-20%)"
   ],
-  "rabatt_pct": 7,
+  "rabatt_pct": 26,
   "thumb": true
  },
  "1334246822": {
@@ -24064,7 +23776,7 @@
   "online_seit": "2026-12-14",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "3 % über Schätzwert",
+  "grund": "11 % unter Schätzwert",
   "defekt": false,
   "jahr": 2021,
   "jahr_quelle": "Foto/Spezifikation",
@@ -24095,25 +23807,25 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 5,
    "strassenpreis": 2375,
-   "altersabschlag_pct": 57,
-   "haendlerwert": 1020,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1193,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 5.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 43,
-   "intact_value": 867,
+   "servicekosten": 51,
+   "intact_value": 1014,
    "condition_factor": 1.0,
-   "value": 822,
+   "value": 960,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 822,
+   "formelwert": 960,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": -3,
+  "rabatt_pct": 11,
   "thumb": true
  },
  "1166006495": {
@@ -24711,7 +24423,7 @@
   "online_seit": "2026-12-15",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "Markt-Hinweis",
-  "grund": "17 % über Schätzwert",
+  "grund": "0 % über Schätzwert",
   "defekt": false,
   "jahr": 2021,
   "jahr_quelle": "Foto/Spezifikation",
@@ -24742,39 +24454,27 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 2849,
-   "altersabschlag_pct": 57,
-   "haendlerwert": 1224,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1431,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 49,
-   "intact_value": 1041,
+   "servicekosten": 58,
+   "intact_value": 1216,
    "condition_factor": 1.0,
-   "value": 940,
-   "comparables": 17,
-   "comparable_median": 1665,
+   "value": 1097,
+   "comparables": 12,
+   "comparable_median": 1710,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 940,
+   "formelwert": 1097,
    "markt_interessant": true,
    "vergleiche": [
-    {
-     "preis": 940.0,
-     "titel": "KTM MACINA CROSS XT 11 CX5 E-BIKE",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-970177709/"
-    },
     {
      "preis": 1350.0,
      "titel": "KTM Macina Cross zu verkaufen",
      "jahr": 2020,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-zu-verkaufen-1060870063/"
-    },
-    {
-     "preis": 1450.0,
-     "titel": "KTM Macina Cross XT 11 CX5 E-Bike (RH 56 cm) - Top Zustand, wenig km, ",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-rh-56-cm-top-zustand-wenig-km-grosses-service-inkl-neuteilen-880836204/"
     },
     {
      "preis": 1500.0,
@@ -24790,21 +24490,9 @@
     },
     {
      "preis": 1650.0,
-     "titel": "Verkaufe KTM Macina Sport XT 11",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-11-1894049300/"
-    },
-    {
-     "preis": 1650.0,
      "titel": "KTM Macina Team 292",
      "jahr": 2021,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-team-292-959110384/"
-    },
-    {
-     "preis": 1700.0,
-     "titel": "Verkaufe KTM Macina Sport XT 5",
-     "jahr": 2019,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-5-1856581840/"
     },
     {
      "preis": 1850.0,
@@ -24831,12 +24519,6 @@
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-tour-p510-nur-ca-300-km-1484230607/"
     },
     {
-     "preis": 2400.0,
-     "titel": "KTM Macina Style 730",
-     "jahr": 2023,
-     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-style-730-1719075160/"
-    },
-    {
      "preis": 2490.0,
      "titel": "KTM Macina Sport ABS E-Bike - 119 km - Bosch CX 625 Wh - Gr. S / 46 cm",
      "jahr": 2021,
@@ -24847,11 +24529,23 @@
      "titel": "KTM Macina Chacana 29.12 E-Bike",
      "jahr": 2021,
      "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-chacana-29-12-e-bike-1054201003/"
+    },
+    {
+     "preis": 2650.0,
+     "titel": "KTM Macina Prowler Master 2022 | Carbon | Bosch CX | 750Wh | XT | Serv",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-prowler-master-2022-carbon-bosch-cx-750wh-xt-service-neu-1622365708/"
+    },
+    {
+     "preis": 3000.0,
+     "titel": "\"KTM Macina E-Bike - 3 km - Bj. 2022 - NP 4.400 € - wie neu\"",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/-ktm-macina-e-bike-3-km-bj-2022-np-4-400-wie-neu-994006167/"
     }
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": -17,
+  "rabatt_pct": 0,
   "thumb": true
  },
  "1550597523": {
@@ -27039,8 +26733,8 @@
   "zustand": "Gebraucht",
   "online_seit": "2026-12-16",
   "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "bewertet",
-  "grund": "28 % unter Schätzwert",
+  "verdict": "Alarm ≥35%",
+  "grund": "46 % unter Schätzwert",
   "defekt": false,
   "jahr": 2019,
   "jahr_quelle": "Foto/Spezifikation",
@@ -27071,20 +26765,20 @@
    "uvp_quelle": "geschätzt",
    "kaufrabatt_pct": 10,
    "strassenpreis": 4450,
-   "altersabschlag_pct": 67,
-   "haendlerwert": 1447,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1933,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": -5,
-   "servicekosten": 58,
-   "intact_value": 1230,
+   "servicekosten": 78,
+   "intact_value": 1643,
    "condition_factor": 1.0,
-   "value": 1110,
+   "value": 1483,
    "comparables": 3,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1110,
+   "formelwert": 1483,
    "markt_interessant": false,
    "vergleiche": [
     {
@@ -27108,7 +26802,7 @@
    ]
   },
   "zustand_notizen": [],
-  "rabatt_pct": 28,
+  "rabatt_pct": 46,
   "thumb": true
  },
  "1123287616": {
@@ -28452,7 +28146,7 @@
   "online_seit": "2026-12-16",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "4 % unter Schätzwert",
+  "grund": "18 % unter Schätzwert",
   "defekt": false,
   "jahr": 2021,
   "jahr_quelle": "Foto/Spezifikation",
@@ -28483,25 +28177,25 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 2171,
-   "altersabschlag_pct": 57,
-   "haendlerwert": 933,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1091,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 5.0,
    "system_abschlag_pct": 0,
-   "servicekosten": 44,
-   "intact_value": 793,
+   "servicekosten": 51,
+   "intact_value": 927,
    "condition_factor": 1.05,
-   "value": 830,
+   "value": 971,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 830,
+   "formelwert": 971,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": 4,
+  "rabatt_pct": 18,
   "thumb": true
  },
  "1621121942": {
@@ -29756,7 +29450,7 @@
   "online_seit": "2026-12-17",
   "kategorie": "Fahrräder › E-Bikes",
   "verdict": "bewertet",
-  "grund": "12 % unter Schätzwert",
+  "grund": "24 % unter Schätzwert",
   "defekt": false,
   "jahr": 2021,
   "jahr_quelle": "Foto/Spezifikation",
@@ -29787,25 +29481,25 @@
    "uvp_quelle": "Spezifikation",
    "kaufrabatt_pct": 5,
    "strassenpreis": 3419,
-   "altersabschlag_pct": 57,
-   "haendlerwert": 1469,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1717,
    "privatabschlag_pct": 15,
    "km_abschlag_pct": 0.0,
    "system_abschlag_pct": 0,
-   "servicekosten": 62,
-   "intact_value": 1249,
+   "servicekosten": 73,
+   "intact_value": 1459,
    "condition_factor": 1.0,
-   "value": 1187,
+   "value": 1386,
    "comparables": 0,
    "comparable_median": null,
    "gedeckelt": false,
    "service_pct": 5,
-   "formelwert": 1187,
+   "formelwert": 1386,
    "markt_interessant": false,
    "vergleiche": []
   },
   "zustand_notizen": [],
-  "rabatt_pct": 12,
+  "rabatt_pct": 24,
   "thumb": true
  },
  "1457666585": {

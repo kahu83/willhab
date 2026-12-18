@@ -1,8 +1,8 @@
 # Bewertungsprotokoll – jedes geprüfte E-Bike
 
-Stand 2026-12-18 05:00 · 800 Räder geprüft · 45 mit Schätzwert · 755 aussortiert
+Stand 2026-12-18 05:03 · 800 Räder geprüft · 45 mit Schätzwert · 755 aussortiert
 
-**Methode:** Neupreis (UVP aus Spezifikation, sonst geschätzt nach Motor/Marke/Akku) − Kaufrabatt je Modelljahr → Alterswertverlust (Restwert 0,75 × 0,87^(Alter−1)) → Privatverkauf −15 % → Kilometer (<2.000 +5 %, ≤7.000 ±0, ≤15.000 −7,5 %, darüber −15 %) → Bosch System 2 −5 % → Zustand/Schäden → Durchsicht −5 % = Formelwert. Marktcheck: nur private, intakte Räder gleicher Marke, gleicher Radtyp und Motorklasse, Baujahr ±2; ab 8 Vergleichen gilt Median × 0,9 als Marktwert – Obergrenze, und bei Markt ≥ 1,5 × Formel gibt es einen 💡-Hinweis. Deal ab 30 %, Alarm ab 45 % unter Schätzwert. Details: BEWERTUNG.xlsx, Blatt 1.
+**Methode:** Neupreis (UVP aus Spezifikation, sonst geschätzt nach Motor/Marke/Akku) − Kaufrabatt je Modelljahr → Alterswertverlust (Restwert 0,75 × 0,87^(Alter−1)) → Privatverkauf −15 % → Kilometer (<2.000 +5 %, ≤7.000 ±0, ≤15.000 −7,5 %, darüber −15 %) → Bosch System 2 −5 % → Zustand/Schäden → Durchsicht −5 % = Formelwert. Marktcheck: nur private, intakte Räder gleicher Marke, gleicher Radtyp und Motorklasse, Baujahr ±2; ab 8 Vergleichen gilt Median × 0,9 als Marktwert – Obergrenze, und bei Markt ≥ 1,5 × Formel gibt es einen 💡-Hinweis. Deal ab 25 %, Alarm ab 35 % unter Schätzwert. Details: BEWERTUNG.xlsx, Blatt 1.
 
 ## Räder mit Schätzwert (neueste zuerst)
 
@@ -18,15 +18,15 @@ Geprüft 2026-12-17 19:40 · Wien (142.8 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 3.599 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2021) → Straßenpreis 3.419 € |
-| 3. Alterswertverlust | −57 % (5 Jahre) → Händlerwert 1.469 € |
-| 4. Privatverkauf | −15 % → 1.249 € |
+| 3. Alterswertverlust | −50 % (5 Jahre) → Händlerwert 1.717 € |
+| 4. Privatverkauf | −15 % → 1.459 € |
 | 5. Kilometer | +0 % (2672 km) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −62 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **1.187 €** |
-| Angebotspreis | 1.050 € → **12 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −73 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.386 €** |
+| Angebotspreis | 1.050 € → **24 % unter Schätzwert** |
 
 ### [Fischer Cita 5.0i Damen E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-cita-5-0i-damen-e-bike-1169280567/) – 800 € · bewertet
 
@@ -41,17 +41,17 @@ Geprüft 2026-12-17 01:31 · Wolkersdorf im Weinviertel (162.3 km) · Neuwertig
 |---|---|
 | 1. Neupreis (UVP) | 2.285 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2021) → Straßenpreis 2.171 € |
-| 3. Alterswertverlust | −57 % (5 Jahre) → Händlerwert 933 € |
-| 4. Privatverkauf | −15 % → 793 € |
+| 3. Alterswertverlust | −50 % (5 Jahre) → Händlerwert 1.091 € |
+| 4. Privatverkauf | −15 % → 927 € |
 | 5. Kilometer | +5 % (1044 km) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −5 % = −44 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **830 €** |
-| Angebotspreis | 800 € → **4 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −51 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **971 €** |
+| Angebotspreis | 800 € → **18 % unter Schätzwert** |
 
-### [Ghost Teru](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ghost-teru-1599974354/) – 800 € · bewertet
+### [Ghost Teru](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ghost-teru-1599974354/) – 800 € · Alarm ≥35%
 
 Geprüft 2026-12-16 19:21 · Hochfilzen (147.4 km) · Gebraucht
 
@@ -64,15 +64,15 @@ Geprüft 2026-12-16 19:21 · Hochfilzen (147.4 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 4.945 € (geschätzt; Antrieb Performance Line CX, Marke ghost, Akku 500 Wh) |
 | 2. Kaufrabatt | −10 % (üblich für Modelljahr 2019) → Straßenpreis 4.450 € |
-| 3. Alterswertverlust | −67 % (7 Jahre) → Händlerwert 1.447 € |
-| 4. Privatverkauf | −15 % → 1.230 € |
+| 3. Alterswertverlust | −57 % (7 Jahre) → Händlerwert 1.933 € |
+| 4. Privatverkauf | −15 % → 1.643 € |
 | 5. Kilometer | +0 % (3333 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −58 € |
-| 9. Marktcheck | nur 3 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **1.110 €** |
-| Angebotspreis | 800 € → **28 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −78 € |
+| 9. Marktcheck | nur 3 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.483 €** |
+| Angebotspreis | 800 € → **46 % unter Schätzwert** |
 
 ### [E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1680002836/) – 1.100 € · Markt-Hinweis
 
@@ -86,15 +86,15 @@ Geprüft 2026-12-15 16:48 · Lambach (36.8 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 2.999 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2021) → Straßenpreis 2.849 € |
-| 3. Alterswertverlust | −57 % (5 Jahre) → Händlerwert 1.224 € |
-| 4. Privatverkauf | −15 % → 1.041 € |
+| 3. Alterswertverlust | −50 % (5 Jahre) → Händlerwert 1.431 € |
+| 4. Privatverkauf | −15 % → 1.216 € |
 | 5. Kilometer | +0 % (2064 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −49 € |
-| 9. Marktcheck | Median von 17 vergleichbaren Privatangeboten × 0,9 = 1.665 € → Markt deutlich höher als Formel: interessant! |
-| **Schätzwert** | **940 €** |
-| Angebotspreis | 1.100 € → **17 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −58 € |
+| 9. Marktcheck | Median von 12 vergleichbaren Privatangeboten × 0,9 = 1.710 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **1.097 €** |
+| Angebotspreis | 1.100 € → **0 % über Schätzwert** |
 
 ### [E-Bike Genesis](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-genesis-1829486426/) – 850 € · bewertet
 
@@ -109,17 +109,17 @@ Geprüft 2026-12-14 22:45 · Deutschlandsberg (159.0 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 2.500 € (geschätzt; Antrieb Active Line, Marke Standard, Akku ? Wh) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2021) → Straßenpreis 2.375 € |
-| 3. Alterswertverlust | −57 % (5 Jahre) → Händlerwert 1.020 € |
-| 4. Privatverkauf | −15 % → 867 € |
+| 3. Alterswertverlust | −50 % (5 Jahre) → Händlerwert 1.193 € |
+| 4. Privatverkauf | −15 % → 1.014 € |
 | 5. Kilometer | +5 % (500 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −43 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **822 €** |
-| Angebotspreis | 850 € → **3 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −51 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **960 €** |
+| Angebotspreis | 850 € → **11 % unter Schätzwert** |
 
-### [Bulls E-Stream Evo AM4 Fully](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bulls-e-stream-evo-am4-fully-1713033843/) – 1.190 € · bewertet
+### [Bulls E-Stream Evo AM4 Fully](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bulls-e-stream-evo-am4-fully-1713033843/) – 1.190 € · Deal ≥25%
 
 Geprüft 2026-12-14 05:49 · Marchtrenk (22.3 km) · Gebraucht
 
@@ -132,17 +132,17 @@ Geprüft 2026-12-14 05:49 · Marchtrenk (22.3 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 5.599 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2020) → Straßenpreis 5.319 € |
-| 3. Alterswertverlust | −63 % (6 Jahre) → Händlerwert 1.988 € |
-| 4. Privatverkauf | −15 % → 1.690 € |
+| 3. Alterswertverlust | −53 % (6 Jahre) → Händlerwert 2.485 € |
+| 4. Privatverkauf | −15 % → 2.112 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 0.8 (Defekt/Unfall allgemein (-20%)) |
-| 8. Service/Durchsicht | −5 % = −68 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **1.284 €** |
-| Angebotspreis | 1.190 € → **7 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −84 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.606 €** |
+| Angebotspreis | 1.190 € → **26 % unter Schätzwert** |
 
-### [E- Bike Pegasus Solero E8 - Bosch 500Wh](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-pegasus-solero-e8-bosch-500wh-950678877/) – 600 € · Deal ≥30%
+### [E- Bike Pegasus Solero E8 - Bosch 500Wh](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-pegasus-solero-e8-bosch-500wh-950678877/) – 600 € · Alarm ≥35%
 
 Geprüft 2026-12-13 14:53 · Wien (153.2 km) · Gebraucht
 
@@ -155,17 +155,17 @@ Geprüft 2026-12-13 14:53 · Wien (153.2 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 2.999 € (Spezifikation) |
 | 2. Kaufrabatt | −20 % (üblich für Modelljahr 2022) → Straßenpreis 2.399 € |
-| 3. Alterswertverlust | −51 % (4 Jahre) → Händlerwert 1.185 € |
-| 4. Privatverkauf | −15 % → 1.007 € |
+| 3. Alterswertverlust | −46 % (4 Jahre) → Händlerwert 1.296 € |
+| 4. Privatverkauf | −15 % → 1.102 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −48 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **909 €** |
-| Angebotspreis | 600 € → **34 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −52 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **995 €** |
+| Angebotspreis | 600 € → **40 % unter Schätzwert** |
 
-### [E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1819451314/) – 929 € · bewertet
+### [E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1819451314/) – 929 € · Alarm ≥35%
 
 Geprüft 2026-12-13 14:53 · Attnang-Puchheim (48.0 km) · Gebraucht
 
@@ -177,15 +177,15 @@ Geprüft 2026-12-13 14:53 · Attnang-Puchheim (48.0 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 4.945 € (geschätzt; Antrieb Performance Line CX, Marke cube, Akku 500 Wh) |
 | 2. Kaufrabatt | −10 % (üblich für Modelljahr 2019) → Straßenpreis 4.450 € |
-| 3. Alterswertverlust | −67 % (7 Jahre) → Händlerwert 1.447 € |
-| 4. Privatverkauf | −15 % → 1.230 € |
+| 3. Alterswertverlust | −57 % (7 Jahre) → Händlerwert 1.933 € |
+| 4. Privatverkauf | −15 % → 1.643 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −58 € |
-| 9. Marktcheck | nur 6 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **1.110 €** |
-| Angebotspreis | 929 € → **16 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −78 € |
+| 9. Marktcheck | nur 3 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.483 €** |
+| Angebotspreis | 929 € → **37 % unter Schätzwert** |
 
 ### [E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1134016988/) – 750 € · bewertet
 
@@ -199,15 +199,15 @@ Geprüft 2026-12-13 01:37 · Wien (147.8 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 3.000 € (geschätzt; Antrieb Bosch (Linie unbekannt), Marke Standard, Akku ? Wh) |
 | 2. Kaufrabatt | −10 % (üblich für Modelljahr 2019) → Straßenpreis 2.700 € |
-| 3. Alterswertverlust | −67 % (7 Jahre) → Händlerwert 878 € |
-| 4. Privatverkauf | −15 % → 746 € |
+| 3. Alterswertverlust | −57 % (7 Jahre) → Händlerwert 1.173 € |
+| 4. Privatverkauf | −15 % → 997 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −35 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **674 €** |
-| Angebotspreis | 750 € → **11 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −47 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **900 €** |
+| Angebotspreis | 750 € → **17 % unter Schätzwert** |
 
 ### [Damen E-BIKE](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/damen-e-bike-1211781619/) – 1.000 € · bewertet
 
@@ -222,15 +222,15 @@ Geprüft 2026-12-13 01:37 · Wilhelmsburg (91.9 km) · Neuwertig
 |---|---|
 | 1. Neupreis (UVP) | 3.000 € (geschätzt; Antrieb Bosch (Linie unbekannt), Marke Standard, Akku ? Wh) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2021) → Straßenpreis 2.850 € |
-| 3. Alterswertverlust | −57 % (5 Jahre) → Händlerwert 1.225 € |
-| 4. Privatverkauf | −15 % → 1.041 € |
+| 3. Alterswertverlust | −50 % (5 Jahre) → Händlerwert 1.432 € |
+| 4. Privatverkauf | −15 % → 1.217 € |
 | 5. Kilometer | +5 % (173 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 0.85 (Defekt/Unfall allgemein (-20%)) |
-| 8. Service/Durchsicht | −5 % = −44 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **839 €** |
-| Angebotspreis | 1.000 € → **19 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −52 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **980 €** |
+| Angebotspreis | 1.000 € → **2 % über Schätzwert** |
 
 ### [E-Bike, Haibike SDURO HardSeven Life 8.0](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-haibike-sduro-hardseven-life-8-0-2079665185/) – 1.200 € · bewertet
 
@@ -245,15 +245,15 @@ Geprüft 2026-12-12 09:35 · Kuchl (105.3 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 3.399 € (Spezifikation) |
 | 2. Kaufrabatt | −10 % (üblich für Modelljahr 2019) → Straßenpreis 3.059 € |
-| 3. Alterswertverlust | −67 % (7 Jahre) → Händlerwert 995 € |
-| 4. Privatverkauf | −15 % → 846 € |
+| 3. Alterswertverlust | −57 % (7 Jahre) → Händlerwert 1.329 € |
+| 4. Privatverkauf | −15 % → 1.130 € |
 | 5. Kilometer | -7.5 % (8695 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −37 € |
-| 9. Marktcheck | nur 3 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **706 €** |
-| Angebotspreis | 1.200 € → **70 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −50 € |
+| 9. Marktcheck | nur 2 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **943 €** |
+| Angebotspreis | 1.200 € → **27 % über Schätzwert** |
 
 ### [E-Bike Cube Kathmandu Hybrid EXC](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-cube-kathmandu-hybrid-exc-2073587420/) – 500 € · bewertet
 
@@ -268,15 +268,15 @@ Geprüft 2026-12-11 18:39 · Salzburg (106.6 km) · Defekt · **defekt/Unfall**
 |---|---|
 | 1. Neupreis (UVP) | 2.999 € (Spezifikation) |
 | 2. Kaufrabatt | −10 % (üblich für Modelljahr 2019) → Straßenpreis 2.699 € |
-| 3. Alterswertverlust | −67 % (7 Jahre) → Händlerwert 878 € |
-| 4. Privatverkauf | −15 % → 746 € |
+| 3. Alterswertverlust | −57 % (7 Jahre) → Händlerwert 1.173 € |
+| 4. Privatverkauf | −15 % → 997 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 0.7 (Motor defekt (-30%)) |
-| 8. Service/Durchsicht | −5 % = −25 € |
-| 9. Marktcheck | nur 7 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **471 €** |
-| Angebotspreis | 500 € → **6 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −33 € |
+| 9. Marktcheck | nur 3 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **630 €** |
+| Angebotspreis | 500 € → **21 % unter Schätzwert** |
 
 ### [City/ Trekking-E-Bike W I N O R A Sinus IX 1 0 inkl. Fahrradtasche](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/city-trekking-e-bike-w-i-n-o-r-a-sinus-ix-1-0-inkl-fahrradtasche-1148266414/) – 850 € · bewertet
 
@@ -291,17 +291,17 @@ Geprüft 2026-12-11 09:54 · Liezen (58.8 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 2.799 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2020) → Straßenpreis 2.659 € |
-| 3. Alterswertverlust | −63 % (6 Jahre) → Händlerwert 994 € |
-| 4. Privatverkauf | −15 % → 845 € |
+| 3. Alterswertverlust | −53 % (6 Jahre) → Händlerwert 1.242 € |
+| 4. Privatverkauf | −15 % → 1.056 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −40 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **763 €** |
-| Angebotspreis | 850 € → **11 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −50 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **953 €** |
+| Angebotspreis | 850 € → **11 % unter Schätzwert** |
 
-### [Bulls E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bulls-e-bike-1467033498/) – 950 € · bewertet
+### [Bulls E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bulls-e-bike-1467033498/) – 950 € · Deal ≥25%
 
 Geprüft 2026-12-11 09:08 · Ried in der Riedmark (23.6 km) · Gebraucht
 
@@ -313,15 +313,15 @@ Geprüft 2026-12-11 09:08 · Ried in der Riedmark (23.6 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 3.199 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2021) → Straßenpreis 3.039 € |
-| 3. Alterswertverlust | −57 % (5 Jahre) → Händlerwert 1.306 € |
-| 4. Privatverkauf | −15 % → 1.110 € |
+| 3. Alterswertverlust | −50 % (5 Jahre) → Händlerwert 1.527 € |
+| 4. Privatverkauf | −15 % → 1.298 € |
 | 5. Kilometer | +5 % (1350 km) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −58 € |
-| 9. Marktcheck | nur 1 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **1.108 €** |
-| Angebotspreis | 950 € → **14 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −68 € |
+| 9. Marktcheck | nur 1 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.295 €** |
+| Angebotspreis | 950 € → **27 % unter Schätzwert** |
 
 ### [Ktm E-bike Macina Team 291 48/29](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-macina-team-291-48-29-1709886261/) – 1.100 € · bewertet
 
@@ -336,15 +336,15 @@ Geprüft 2026-12-11 08:31 · St. Pölten (94.0 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 3.799 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2020) → Straßenpreis 3.609 € |
-| 3. Alterswertverlust | −63 % (6 Jahre) → Händlerwert 1.349 € |
-| 4. Privatverkauf | −15 % → 1.147 € |
+| 3. Alterswertverlust | −53 % (6 Jahre) → Händlerwert 1.686 € |
+| 4. Privatverkauf | −15 % → 1.433 € |
 | 5. Kilometer | -7.5 % (11422 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −50 € |
-| 9. Marktcheck | Median von 20 vergleichbaren Privatangeboten × 0,9 = 1.485 € → Markt deutlich höher als Formel: interessant! |
-| **Schätzwert** | **958 €** |
-| Angebotspreis | 1.100 € → **15 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −63 € |
+| 9. Marktcheck | Median von 13 vergleichbaren Privatangeboten × 0,9 = 1.485 € → passt zur Formel |
+| **Schätzwert** | **1.196 €** |
+| Angebotspreis | 1.100 € → **8 % unter Schätzwert** |
 
 ### [Husqvarna Tourer E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/husqvarna-tourer-e-bike-1581190703/) – 1.115 € · bewertet
 
@@ -358,17 +358,17 @@ Geprüft 2026-12-11 06:07 · Mooskirchen (141.0 km) · Neuwertig
 |---|---|
 | 1. Neupreis (UVP) | 3.795 € (geschätzt; Antrieb Performance Line, Marke husqvarna, Akku 500 Wh) |
 | 2. Kaufrabatt | −20 % (üblich für Modelljahr 2022) → Straßenpreis 3.036 € |
-| 3. Alterswertverlust | −51 % (4 Jahre) → Händlerwert 1.499 € |
-| 4. Privatverkauf | −15 % → 1.274 € |
+| 3. Alterswertverlust | −46 % (4 Jahre) → Händlerwert 1.640 € |
+| 4. Privatverkauf | −15 % → 1.394 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −5 % = −67 € |
-| 9. Marktcheck | nur 2 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **1.271 €** |
-| Angebotspreis | 1.115 € → **12 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −73 € |
+| 9. Marktcheck | nur 1 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.391 €** |
+| Angebotspreis | 1.115 € → **20 % unter Schätzwert** |
 
-### [Verkaufe ein Conway Xyron 427 (Rahmen beschädigt)](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ein-conway-xyron-427-rahmen-beschaedigt-1137911904/) – 800 € · bewertet
+### [Verkaufe ein Conway Xyron 427 (Rahmen beschädigt)](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ein-conway-xyron-427-rahmen-beschaedigt-1137911904/) – 800 € · Alarm ≥35%
 
 Geprüft 2026-12-10 16:32 · Hartberg (149.6 km) · Gebraucht · **defekt/Unfall**
 
@@ -381,15 +381,15 @@ Geprüft 2026-12-10 16:32 · Hartberg (149.6 km) · Gebraucht · **defekt/Unfall
 |---|---|
 | 1. Neupreis (UVP) | 4.600 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2020) → Straßenpreis 4.370 € |
-| 3. Alterswertverlust | −63 % (6 Jahre) → Händlerwert 1.634 € |
-| 4. Privatverkauf | −15 % → 1.389 € |
+| 3. Alterswertverlust | −53 % (6 Jahre) → Händlerwert 2.042 € |
+| 4. Privatverkauf | −15 % → 1.736 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 0.8 (Defekt/Unfall allgemein (-20%)) |
-| 8. Service/Durchsicht | −5 % = −56 € |
-| 9. Marktcheck | nur 3 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **1.055 €** |
-| Angebotspreis | 800 € → **24 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −69 € |
+| 9. Marktcheck | nur 2 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.320 €** |
+| Angebotspreis | 800 € → **39 % unter Schätzwert** |
 
 ### [KTM - Macina CROSS 9 CX5](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-9-cx5-1875316243/) – 1.000 € · bewertet
 
@@ -404,17 +404,17 @@ Geprüft 2026-12-10 08:57 · Heidenreichstein (102.8 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 2.499 € (Spezifikation) |
 | 2. Kaufrabatt | −10 % (üblich für Modelljahr 2019) → Straßenpreis 2.249 € |
-| 3. Alterswertverlust | −67 % (7 Jahre) → Händlerwert 731 € |
-| 4. Privatverkauf | −15 % → 622 € |
+| 3. Alterswertverlust | −57 % (7 Jahre) → Händlerwert 977 € |
+| 4. Privatverkauf | −15 % → 830 € |
 | 5. Kilometer | +0 % (4969 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −30 € |
-| 9. Marktcheck | Median von 17 vergleichbaren Privatangeboten × 0,9 = 1.395 € → Markt deutlich höher als Formel: interessant! |
-| **Schätzwert** | **561 €** |
-| Angebotspreis | 1.000 € → **78 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −39 € |
+| 9. Marktcheck | Median von 10 vergleichbaren Privatangeboten × 0,9 = 1.102 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **750 €** |
+| Angebotspreis | 1.000 € → **33 % über Schätzwert** |
 
-### [E bike sinus](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-sinus-1955553059/) – 450 € · Alarm ≥45%
+### [E bike sinus](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-sinus-1955553059/) – 450 € · Alarm ≥35%
 
 Geprüft 2026-12-10 08:48 · Golling an der Salzach (106.6 km) · Neuwertig
 
@@ -427,15 +427,15 @@ Geprüft 2026-12-10 08:48 · Golling an der Salzach (106.6 km) · Neuwertig
 |---|---|
 | 1. Neupreis (UVP) | 2.875 € (geschätzt; Antrieb Active Line, Marke winora, Akku ? Wh) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2020) → Straßenpreis 2.731 € |
-| 3. Alterswertverlust | −63 % (6 Jahre) → Händlerwert 1.021 € |
-| 4. Privatverkauf | −15 % → 868 € |
+| 3. Alterswertverlust | −53 % (6 Jahre) → Händlerwert 1.276 € |
+| 4. Privatverkauf | −15 % → 1.085 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −5 % = −43 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **823 €** |
-| Angebotspreis | 450 € → **45 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −54 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.028 €** |
+| Angebotspreis | 450 € → **56 % unter Schätzwert** |
 
 ### [E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1953571489/) – 900 € · Markt-Hinweis
 
@@ -450,17 +450,17 @@ Geprüft 2026-12-10 06:19 · Aigen-Schlägl (67.8 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 2.699 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2020) → Straßenpreis 2.564 € |
-| 3. Alterswertverlust | −63 % (6 Jahre) → Händlerwert 958 € |
-| 4. Privatverkauf | −15 % → 815 € |
+| 3. Alterswertverlust | −53 % (6 Jahre) → Händlerwert 1.198 € |
+| 4. Privatverkauf | −15 % → 1.018 € |
 | 5. Kilometer | +0 % (5590 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −39 € |
-| 9. Marktcheck | Median von 20 vergleichbaren Privatangeboten × 0,9 = 1.485 € → Markt deutlich höher als Formel: interessant! |
-| **Schätzwert** | **735 €** |
-| Angebotspreis | 900 € → **22 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −48 € |
+| 9. Marktcheck | Median von 13 vergleichbaren Privatangeboten × 0,9 = 1.485 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **919 €** |
+| Angebotspreis | 900 € → **2 % unter Schätzwert** |
 
-### [E-Mountainbike LIQBIKE LIQROCK (BJ 2019) - 29 Zoll, RH 47 cm, Bosch Performance CX, 500 Wh](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-mountainbike-liqbike-liqrock-bj-2019-29-zoll-rh-47-cm-bosch-performance-cx-500-wh-2072707470/) – 950 € · bewertet
+### [E-Mountainbike LIQBIKE LIQROCK (BJ 2019) - 29 Zoll, RH 47 cm, Bosch Performance CX, 500 Wh](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-mountainbike-liqbike-liqrock-bj-2019-29-zoll-rh-47-cm-bosch-performance-cx-500-wh-2072707470/) – 950 € · Deal ≥25%
 
 Geprüft 2026-12-09 16:55 · Eberschwang (60.4 km) · Gebraucht
 
@@ -472,17 +472,17 @@ Geprüft 2026-12-09 16:55 · Eberschwang (60.4 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 4.300 € (geschätzt; Antrieb Performance Line CX, Marke Standard, Akku 500 Wh) |
 | 2. Kaufrabatt | −10 % (üblich für Modelljahr 2019) → Straßenpreis 3.870 € |
-| 3. Alterswertverlust | −67 % (7 Jahre) → Händlerwert 1.259 € |
-| 4. Privatverkauf | −15 % → 1.070 € |
+| 3. Alterswertverlust | −57 % (7 Jahre) → Händlerwert 1.681 € |
+| 4. Privatverkauf | −15 % → 1.429 € |
 | 5. Kilometer | +0 % (4600 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −51 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **966 €** |
-| Angebotspreis | 950 € → **2 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −68 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.290 €** |
+| Angebotspreis | 950 € → **26 % unter Schätzwert** |
 
-### [Hibike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hibike-1918001473/) – 1.000 € · bewertet
+### [Hibike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hibike-1918001473/) – 1.000 € · Deal ≥25%
 
 Geprüft 2026-12-09 14:46 · Graz (140.0 km) · Gebraucht
 
@@ -495,15 +495,15 @@ Geprüft 2026-12-09 14:46 · Graz (140.0 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 4.045 € (geschätzt; Antrieb Performance Line, Marke haibike, Akku 625 Wh) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2020) → Straßenpreis 3.843 € |
-| 3. Alterswertverlust | −63 % (6 Jahre) → Händlerwert 1.436 € |
-| 4. Privatverkauf | −15 % → 1.221 € |
+| 3. Alterswertverlust | −53 % (6 Jahre) → Händlerwert 1.795 € |
+| 4. Privatverkauf | −15 % → 1.526 € |
 | 5. Kilometer | +0 % (5000 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −58 € |
-| 9. Marktcheck | nur 1 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **1.102 €** |
-| Angebotspreis | 1.000 € → **9 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −72 € |
+| 9. Marktcheck | nur 1 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.378 €** |
+| Angebotspreis | 1.000 € → **27 % unter Schätzwert** |
 
 ### [Genesis E-Cross 2.2 PT Gent](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/genesis-e-cross-2-2-pt-gent-1149604186/) – 1.190 € · bewertet
 
@@ -518,15 +518,15 @@ Geprüft 2026-12-09 09:29 · Linz (27.1 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 4.300 € (geschätzt; Antrieb Performance Line CX, Marke Standard, Akku 500 Wh) |
 | 2. Kaufrabatt | −20 % (üblich für Modelljahr 2022) → Straßenpreis 3.440 € |
-| 3. Alterswertverlust | −51 % (4 Jahre) → Händlerwert 1.699 € |
-| 4. Privatverkauf | −15 % → 1.444 € |
+| 3. Alterswertverlust | −46 % (4 Jahre) → Händlerwert 1.858 € |
+| 4. Privatverkauf | −15 % → 1.579 € |
 | 5. Kilometer | +5 % (1799 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −72 € |
-| 9. Marktcheck | nur 3 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **1.368 €** |
-| Angebotspreis | 1.190 € → **13 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −79 € |
+| 9. Marktcheck | nur 1 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.496 €** |
+| Angebotspreis | 1.190 € → **20 % unter Schätzwert** |
 
 ### [FISCHER CITA 6. oi eBike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-cita-6-oi-ebike-1816041239/) – 800 € · bewertet
 
@@ -541,15 +541,15 @@ Geprüft 2026-12-09 08:34 · Graz (140.5 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 2.199 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2021) → Straßenpreis 2.089 € |
-| 3. Alterswertverlust | −57 % (5 Jahre) → Händlerwert 898 € |
-| 4. Privatverkauf | −15 % → 763 € |
+| 3. Alterswertverlust | −50 % (5 Jahre) → Händlerwert 1.049 € |
+| 4. Privatverkauf | −15 % → 892 € |
 | 5. Kilometer | +0 % (4242 km) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −38 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **725 €** |
-| Angebotspreis | 800 € → **10 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −45 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **847 €** |
+| Angebotspreis | 800 € → **6 % unter Schätzwert** |
 
 ### [Damen Fahrrad Cube 500](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/damen-fahrrad-cube-500-1720873745/) – 900 € · bewertet
 
@@ -564,15 +564,15 @@ Geprüft 2026-12-09 06:34 · Wolfern (0.9 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 2.299 € (Spezifikation) |
 | 2. Kaufrabatt | −10 % (üblich für Modelljahr 2019) → Straßenpreis 2.069 € |
-| 3. Alterswertverlust | −67 % (7 Jahre) → Händlerwert 673 € |
-| 4. Privatverkauf | −15 % → 572 € |
+| 3. Alterswertverlust | −57 % (7 Jahre) → Händlerwert 899 € |
+| 4. Privatverkauf | −15 % → 764 € |
 | 5. Kilometer | +0 % (2963 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −27 € |
-| 9. Marktcheck | nur 6 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **516 €** |
-| Angebotspreis | 900 € → **74 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −36 € |
+| 9. Marktcheck | nur 2 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **690 €** |
+| Angebotspreis | 900 € → **30 % über Schätzwert** |
 
 ### [E-Bike KTM Macina Central 5 RT 2021 Größe S, Fahrrad mit Tiefeinstieg](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-macina-central-5-rt-2021-groesse-s-fahrrad-mit-tiefeinstieg-1406456550/) – 1.149 € · bewertet
 
@@ -584,15 +584,15 @@ Geprüft 2026-12-08 18:57 · Lengau (79.1 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 3.795 € (geschätzt; Antrieb Performance Line, Marke ktm, Akku ? Wh) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2021) → Straßenpreis 3.605 € |
-| 3. Alterswertverlust | −57 % (5 Jahre) → Händlerwert 1.549 € |
-| 4. Privatverkauf | −15 % → 1.317 € |
+| 3. Alterswertverlust | −50 % (5 Jahre) → Händlerwert 1.811 € |
+| 4. Privatverkauf | −15 % → 1.539 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −63 € |
-| 9. Marktcheck | Median von 9 vergleichbaren Privatangeboten × 0,9 = 1.485 € → passt zur Formel |
-| **Schätzwert** | **1.188 €** |
-| Angebotspreis | 1.149 € → **3 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −73 € |
+| 9. Marktcheck | Median von 7 vergleichbaren Privatangeboten × 0,9 = 1.710 € → passt zur Formel |
+| **Schätzwert** | **1.389 €** |
+| Angebotspreis | 1.149 € → **17 % unter Schätzwert** |
 
 ### [Rockrider E-Mountainbike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/rockrider-e-mountainbike-857310979/) – 750 € · bewertet
 
@@ -607,15 +607,15 @@ Geprüft 2026-12-07 18:22 · Wien (155.5 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 1.749 € (Spezifikation) |
 | 2. Kaufrabatt | −20 % (üblich für Modelljahr 2022) → Straßenpreis 1.399 € |
-| 3. Alterswertverlust | −51 % (4 Jahre) → Händlerwert 691 € |
-| 4. Privatverkauf | −15 % → 587 € |
+| 3. Alterswertverlust | −46 % (4 Jahre) → Händlerwert 756 € |
+| 4. Privatverkauf | −15 % → 643 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −29 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **558 €** |
-| Angebotspreis | 750 € → **34 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −32 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **611 €** |
+| Angebotspreis | 750 € → **23 % über Schätzwert** |
 
 ### [E Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-796551828/) – 750 € · Markt-Hinweis
 
@@ -630,17 +630,17 @@ Geprüft 2026-12-07 18:22 · Baden (138.7 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 2.799 € (Spezifikation) |
 | 2. Kaufrabatt | −10 % (üblich für Modelljahr 2019) → Straßenpreis 2.519 € |
-| 3. Alterswertverlust | −67 % (7 Jahre) → Händlerwert 819 € |
-| 4. Privatverkauf | −15 % → 696 € |
+| 3. Alterswertverlust | −57 % (7 Jahre) → Händlerwert 1.094 € |
+| 4. Privatverkauf | −15 % → 930 € |
 | 5. Kilometer | +0 % (2320 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −33 € |
-| 9. Marktcheck | Median von 17 vergleichbaren Privatangeboten × 0,9 = 1.395 € → Markt deutlich höher als Formel: interessant! |
-| **Schätzwert** | **628 €** |
-| Angebotspreis | 750 € → **19 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −44 € |
+| 9. Marktcheck | Median von 10 vergleichbaren Privatangeboten × 0,9 = 1.102 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **840 €** |
+| Angebotspreis | 750 € → **11 % unter Schätzwert** |
 
-### [KTM Elektrorad Herren](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-elektrorad-herren-906918793/) – 1.200 € · bewertet
+### [KTM Elektrorad Herren](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-elektrorad-herren-906918793/) – 1.200 € · Markt-Hinweis
 
 Geprüft 2026-12-07 16:17 · Scheibbs (60.0 km) · Gebraucht
 
@@ -653,15 +653,15 @@ Geprüft 2026-12-07 16:17 · Scheibbs (60.0 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 3.299 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2021) → Straßenpreis 3.134 € |
-| 3. Alterswertverlust | −57 % (5 Jahre) → Händlerwert 1.347 € |
-| 4. Privatverkauf | −15 % → 1.145 € |
+| 3. Alterswertverlust | −50 % (5 Jahre) → Händlerwert 1.574 € |
+| 4. Privatverkauf | −15 % → 1.338 € |
 | 5. Kilometer | -7.5 % (9313 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −50 € |
-| 9. Marktcheck | Median von 17 vergleichbaren Privatangeboten × 0,9 = 1.665 € → Markt deutlich höher als Formel: interessant! |
-| **Schätzwert** | **956 €** |
-| Angebotspreis | 1.200 € → **26 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −59 € |
+| 9. Marktcheck | Median von 12 vergleichbaren Privatangeboten × 0,9 = 1.710 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **1.117 €** |
+| Angebotspreis | 1.200 € → **7 % über Schätzwert** |
 
 ### [E-Bike Kalkhof](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-kalkhof-1577120750/) – 1.100 € · bewertet
 
@@ -676,17 +676,17 @@ Geprüft 2026-12-07 11:36 · Kapfenberg (100.1 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 4.045 € (geschätzt; Antrieb Performance Line, Marke kalkhoff, Akku 625 Wh) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2020) → Straßenpreis 3.843 € |
-| 3. Alterswertverlust | −63 % (6 Jahre) → Händlerwert 1.436 € |
-| 4. Privatverkauf | −15 % → 1.221 € |
+| 3. Alterswertverlust | −53 % (6 Jahre) → Händlerwert 1.795 € |
+| 4. Privatverkauf | −15 % → 1.526 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −58 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **1.102 €** |
-| Angebotspreis | 1.100 € → **0 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −72 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.378 €** |
+| Angebotspreis | 1.100 € → **20 % unter Schätzwert** |
 
-### [FANTIC INTEGRA FAT Sport Größe L E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fantic-integra-fat-sport-groesse-l-e-bike-1264997567/) – 1.100 € · bewertet
+### [FANTIC INTEGRA FAT Sport Größe L E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fantic-integra-fat-sport-groesse-l-e-bike-1264997567/) – 1.100 € · Deal ≥25%
 
 Geprüft 2026-12-07 08:59 · Wien (146.2 km) · Gebraucht
 
@@ -698,15 +698,15 @@ Geprüft 2026-12-07 08:59 · Wien (146.2 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 4.299 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2020) → Straßenpreis 4.084 € |
-| 3. Alterswertverlust | −63 % (6 Jahre) → Händlerwert 1.527 € |
-| 4. Privatverkauf | −15 % → 1.298 € |
+| 3. Alterswertverlust | −53 % (6 Jahre) → Händlerwert 1.908 € |
+| 4. Privatverkauf | −15 % → 1.622 € |
 | 5. Kilometer | +5 % (1400 km) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −68 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **1.295 €** |
-| Angebotspreis | 1.100 € → **15 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −85 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.618 €** |
+| Angebotspreis | 1.100 € → **32 % unter Schätzwert** |
 
 ### [Triumph E Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/triumph-e-bike-1036831206/) – 1.050 € · bewertet
 
@@ -721,15 +721,15 @@ Geprüft 2026-12-07 07:44 · Dorfbeuern (100.4 km) · Neuwertig
 |---|---|
 | 1. Neupreis (UVP) | 2.799 € (Spezifikation) |
 | 2. Kaufrabatt | −25 % (üblich für Modelljahr 2023) → Straßenpreis 2.099 € |
-| 3. Alterswertverlust | −43 % (3 Jahre) → Händlerwert 1.192 € |
-| 4. Privatverkauf | −15 % → 1.013 € |
+| 3. Alterswertverlust | −42 % (3 Jahre) → Händlerwert 1.219 € |
+| 4. Privatverkauf | −15 % → 1.036 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −5 % = −51 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **959 €** |
-| Angebotspreis | 1.050 € → **9 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −52 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **981 €** |
+| Angebotspreis | 1.050 € → **7 % über Schätzwert** |
 
 ### [Nagelneue Bosch PowerTube 625 mit Ladegerät](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nagelneue-bosch-powertube-625-mit-ladegeraet-1938520454/) – 650 € · bewertet
 
@@ -744,15 +744,15 @@ Geprüft 2026-12-07 02:37 · Wien (146.1 km) · Neuwertig
 |---|---|
 | 1. Neupreis (UVP) | 899 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2020) → Straßenpreis 854 € |
-| 3. Alterswertverlust | −63 % (6 Jahre) → Händlerwert 319 € |
-| 4. Privatverkauf | −15 % → 271 € |
+| 3. Alterswertverlust | −53 % (6 Jahre) → Händlerwert 399 € |
+| 4. Privatverkauf | −15 % → 339 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −5 % = −14 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **271 €** |
-| Angebotspreis | 650 € → **140 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −18 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **338 €** |
+| Angebotspreis | 650 € → **92 % über Schätzwert** |
 
 ### [Bosch X-Fact 500Wh](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bosch-x-fact-500wh-1123754010/) – 1.200 € · bewertet
 
@@ -766,17 +766,17 @@ Geprüft 2026-12-06 14:31 · Marchtrenk (22.3 km) · Neuwertig
 |---|---|
 | 1. Neupreis (UVP) | 3.000 € (geschätzt; Antrieb Bosch (Linie unbekannt), Marke Standard, Akku 500 Wh) |
 | 2. Kaufrabatt | −15 % (üblich für Modelljahr 2024) → Straßenpreis 2.550 € |
-| 3. Alterswertverlust | −35 % (2 Jahre) → Händlerwert 1.664 € |
-| 4. Privatverkauf | −15 % → 1.414 € |
+| 3. Alterswertverlust | −34 % (2 Jahre) → Händlerwert 1.683 € |
+| 4. Privatverkauf | −15 % → 1.431 € |
 | 5. Kilometer | +5 % (120 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −5 % = −74 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **1.407 €** |
-| Angebotspreis | 1.200 € → **15 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −75 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.424 €** |
+| Angebotspreis | 1.200 € → **16 % unter Schätzwert** |
 
-### [E-Bike Centurion Backfire XL 58](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-centurion-backfire-xl-58-1121525010/) – 1.100 € · bewertet
+### [E-Bike Centurion Backfire XL 58](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-centurion-backfire-xl-58-1121525010/) – 1.100 € · Deal ≥25%
 
 Geprüft 2026-12-06 12:32 · Michaelerberg-Pruggern (86.8 km) · Gebraucht
 
@@ -789,15 +789,15 @@ Geprüft 2026-12-06 12:32 · Michaelerberg-Pruggern (86.8 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 4.945 € (geschätzt; Antrieb Performance Line CX, Marke centurion, Akku 500 Wh) |
 | 2. Kaufrabatt | −10 % (üblich für Modelljahr 2019) → Straßenpreis 4.450 € |
-| 3. Alterswertverlust | −67 % (7 Jahre) → Händlerwert 1.447 € |
-| 4. Privatverkauf | −15 % → 1.230 € |
+| 3. Alterswertverlust | −57 % (7 Jahre) → Händlerwert 1.933 € |
+| 4. Privatverkauf | −15 % → 1.643 € |
 | 5. Kilometer | +5 % (981 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −61 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **1.166 €** |
-| Angebotspreis | 1.100 € → **6 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −82 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.557 €** |
+| Angebotspreis | 1.100 € → **29 % unter Schätzwert** |
 
 ### [Genesis E-Touring 2.0](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/genesis-e-touring-2-0-1191890450/) – 1.150 € · bewertet
 
@@ -811,15 +811,15 @@ Geprüft 2026-12-06 09:59 · Lanzenkirchen (144.8 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 2.990 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2021) → Straßenpreis 2.840 € |
-| 3. Alterswertverlust | −57 % (5 Jahre) → Händlerwert 1.220 € |
-| 4. Privatverkauf | −15 % → 1.037 € |
+| 3. Alterswertverlust | −50 % (5 Jahre) → Händlerwert 1.427 € |
+| 4. Privatverkauf | −15 % → 1.213 € |
 | 5. Kilometer | +0 % (6717 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −49 € |
-| 9. Marktcheck | nur 1 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **936 €** |
-| Angebotspreis | 1.150 € → **23 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −58 € |
+| 9. Marktcheck | nur 1 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.094 €** |
+| Angebotspreis | 1.150 € → **5 % über Schätzwert** |
 
 ### [Cube E bike(ab 1.40m)](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-ab-1-40m-1261667596/) – 1.200 € · Markt-Hinweis
 
@@ -833,15 +833,15 @@ Geprüft 2026-12-05 09:15 · St. Pölten (94.0 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 3.795 € (geschätzt; Antrieb Performance Line, Marke cube, Akku 500 Wh) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2021) → Straßenpreis 3.605 € |
-| 3. Alterswertverlust | −57 % (5 Jahre) → Händlerwert 1.549 € |
-| 4. Privatverkauf | −15 % → 1.317 € |
+| 3. Alterswertverlust | −50 % (5 Jahre) → Händlerwert 1.811 € |
+| 4. Privatverkauf | −15 % → 1.539 € |
 | 5. Kilometer | +0 % (3000 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −63 € |
-| 9. Marktcheck | Median von 8 vergleichbaren Privatangeboten × 0,9 = 2.138 € → Markt deutlich höher als Formel: interessant! |
-| **Schätzwert** | **1.188 €** |
-| Angebotspreis | 1.200 € → **1 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −73 € |
+| 9. Marktcheck | Median von 7 vergleichbaren Privatangeboten × 0,9 = 2.024 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **1.389 €** |
+| Angebotspreis | 1.200 € → **14 % unter Schätzwert** |
 
 ### [Gelegenheit - KTM Macina Cross P610](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gelegenheit-ktm-macina-cross-p610-1627652374/) – 870 € · Markt-Hinweis
 
@@ -856,17 +856,17 @@ Geprüft 2026-12-04 18:28 · Wien (141.9 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 2.999 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2021) → Straßenpreis 2.849 € |
-| 3. Alterswertverlust | −57 % (5 Jahre) → Händlerwert 1.224 € |
-| 4. Privatverkauf | −15 % → 1.041 € |
+| 3. Alterswertverlust | −50 % (5 Jahre) → Händlerwert 1.431 € |
+| 4. Privatverkauf | −15 % → 1.216 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −49 € |
-| 9. Marktcheck | Median von 10 vergleichbaren Privatangeboten × 0,9 = 1.485 € → Markt deutlich höher als Formel: interessant! |
-| **Schätzwert** | **940 €** |
-| Angebotspreis | 870 € → **7 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −58 € |
+| 9. Marktcheck | Median von 8 vergleichbaren Privatangeboten × 0,9 = 1.598 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **1.097 €** |
+| Angebotspreis | 870 € → **21 % unter Schätzwert** |
 
-### [KTM MACINA CROSS XT 11 CX5 E-BIKE](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-970177709/) – 940 € · Markt-Hinweis
+### [KTM MACINA CROSS XT 11 CX5 E-BIKE](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-970177709/) – 940 € · bewertet
 
 Geprüft 2026-12-04 18:04 · Afritz am See (162.7 km) · Gebraucht
 
@@ -879,15 +879,15 @@ Geprüft 2026-12-04 18:04 · Afritz am See (162.7 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 3.299 € (Spezifikation) |
 | 2. Kaufrabatt | −10 % (üblich für Modelljahr 2019) → Straßenpreis 2.969 € |
-| 3. Alterswertverlust | −67 % (7 Jahre) → Händlerwert 966 € |
-| 4. Privatverkauf | −15 % → 821 € |
+| 3. Alterswertverlust | −57 % (7 Jahre) → Händlerwert 1.290 € |
+| 4. Privatverkauf | −15 % → 1.096 € |
 | 5. Kilometer | -7.5 % (11150 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −36 € |
-| 9. Marktcheck | Median von 16 vergleichbaren Privatangeboten × 0,9 = 1.440 € → Markt deutlich höher als Formel: interessant! |
-| **Schätzwert** | **685 €** |
-| Angebotspreis | 940 € → **37 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −48 € |
+| 9. Marktcheck | Median von 9 vergleichbaren Privatangeboten × 0,9 = 1.215 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **915 €** |
+| Angebotspreis | 940 € → **3 % über Schätzwert** |
 
 ### [E-Bike Diamant Onyx](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-diamant-onyx-1836317995/) – 900 € · bewertet
 
@@ -902,17 +902,17 @@ Geprüft 2026-12-04 14:25 · Seitenstetten (22.6 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 3.399 € (Spezifikation) |
 | 2. Kaufrabatt | −10 % (üblich für Modelljahr 2019) → Straßenpreis 3.059 € |
-| 3. Alterswertverlust | −67 % (7 Jahre) → Händlerwert 995 € |
-| 4. Privatverkauf | −15 % → 846 € |
+| 3. Alterswertverlust | −57 % (7 Jahre) → Händlerwert 1.329 € |
+| 4. Privatverkauf | −15 % → 1.130 € |
 | 5. Kilometer | +5 % (1800 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −42 € |
-| 9. Marktcheck | nur 2 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **802 €** |
-| Angebotspreis | 900 € → **12 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −56 € |
+| 9. Marktcheck | nur 1 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.071 €** |
+| Angebotspreis | 900 € → **16 % unter Schätzwert** |
 
-### [I: SY Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/i-sy-bike-924406578/) – 600 € · bewertet
+### [I: SY Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/i-sy-bike-924406578/) – 600 € · Alarm ≥35%
 
 Geprüft 2026-12-04 12:44 · Wien (149.9 km) · Gebraucht
 
@@ -925,17 +925,17 @@ Geprüft 2026-12-04 12:44 · Wien (149.9 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 2.800 € (geschätzt; Antrieb Active Line Plus, Marke Standard, Akku 500 Wh) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2020) → Straßenpreis 2.660 € |
-| 3. Alterswertverlust | −63 % (6 Jahre) → Händlerwert 994 € |
-| 4. Privatverkauf | −15 % → 845 € |
+| 3. Alterswertverlust | −53 % (6 Jahre) → Händlerwert 1.243 € |
+| 4. Privatverkauf | −15 % → 1.057 € |
 | 5. Kilometer | +0 % (6200 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −40 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **763 €** |
-| Angebotspreis | 600 € → **21 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −50 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **954 €** |
+| Angebotspreis | 600 € → **37 % unter Schätzwert** |
 
-### [E- Trekkingrad](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-trekkingrad-807760773/) – 1.200 € · bewertet
+### [E- Trekkingrad](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-trekkingrad-807760773/) – 1.200 € · Markt-Hinweis
 
 Geprüft 2026-12-04 10:39 · Wien (152.9 km) · Gebraucht
 
@@ -948,15 +948,15 @@ Geprüft 2026-12-04 10:39 · Wien (152.9 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 4.099 € (Spezifikation) |
 | 2. Kaufrabatt | −5 % (üblich für Modelljahr 2021) → Straßenpreis 3.894 € |
-| 3. Alterswertverlust | −57 % (5 Jahre) → Händlerwert 1.673 € |
-| 4. Privatverkauf | −15 % → 1.422 € |
+| 3. Alterswertverlust | −50 % (5 Jahre) → Händlerwert 1.956 € |
+| 4. Privatverkauf | −15 % → 1.663 € |
 | 5. Kilometer | -15 % (18000 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −57 € |
-| 9. Marktcheck | Median von 17 vergleichbaren Privatangeboten × 0,9 = 1.665 € → Markt deutlich höher als Formel: interessant! |
-| **Schätzwert** | **1.091 €** |
-| Angebotspreis | 1.200 € → **10 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −67 € |
+| 9. Marktcheck | Median von 12 vergleichbaren Privatangeboten × 0,9 = 1.710 € → Markt deutlich höher als Formel: interessant! |
+| **Schätzwert** | **1.276 €** |
+| Angebotspreis | 1.200 € → **6 % unter Schätzwert** |
 
 ### [Elektro Fahrrad ( E Bike )](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektro-fahrrad-e-bike-1467003863/) – 700 € · bewertet
 
@@ -970,17 +970,17 @@ Geprüft 2026-12-04 10:02 · Graz (138.4 km) · Neuwertig
 |---|---|
 | 1. Neupreis (UVP) | 1.749 € (Spezifikation) |
 | 2. Kaufrabatt | −20 % (üblich für Modelljahr 2022) → Straßenpreis 1.399 € |
-| 3. Alterswertverlust | −51 % (4 Jahre) → Händlerwert 691 € |
-| 4. Privatverkauf | −15 % → 587 € |
+| 3. Alterswertverlust | −46 % (4 Jahre) → Händlerwert 756 € |
+| 4. Privatverkauf | −15 % → 643 € |
 | 5. Kilometer | +0 % (km unbekannt) |
 | 6. Motorsystem | +0 % |
 | 7. Zustand | × 1.05 (neuwertig +5 %) |
-| 8. Service/Durchsicht | −5 % = −31 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **585 €** |
-| Angebotspreis | 700 € → **20 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −34 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **641 €** |
+| Angebotspreis | 700 € → **9 % über Schätzwert** |
 
-### [Stevens Trekking E-Bike Bosch Motor](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/stevens-trekking-e-bike-bosch-motor-1585838427/) – 650 € · bewertet
+### [Stevens Trekking E-Bike Bosch Motor](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/stevens-trekking-e-bike-bosch-motor-1585838427/) – 650 € · Alarm ≥35%
 
 Geprüft 2026-12-04 08:03 · Tiefgraben (81.7 km) · Gebraucht
 
@@ -992,15 +992,15 @@ Geprüft 2026-12-04 08:03 · Tiefgraben (81.7 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 4.300 € (geschätzt; Antrieb Performance Line CX, Marke Standard, Akku 500 Wh) |
 | 2. Kaufrabatt | −10 % (üblich für Modelljahr 2019) → Straßenpreis 3.870 € |
-| 3. Alterswertverlust | −67 % (7 Jahre) → Händlerwert 1.259 € |
-| 4. Privatverkauf | −15 % → 1.070 € |
+| 3. Alterswertverlust | −57 % (7 Jahre) → Händlerwert 1.681 € |
+| 4. Privatverkauf | −15 % → 1.429 € |
 | 5. Kilometer | -7.5 % (13345 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −47 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **893 €** |
-| Angebotspreis | 650 € → **27 % unter Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −63 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.193 €** |
+| Angebotspreis | 650 € → **46 % unter Schätzwert** |
 
 ### [Niu nqi sport](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/niu-nqi-sport-1004000482/) – 1.200 € · bewertet
 
@@ -1014,15 +1014,15 @@ Geprüft 2026-12-04 01:43 · Graz (141.4 km) · Gebraucht
 |---|---|
 | 1. Neupreis (UVP) | 3.199 € (Spezifikation) |
 | 2. Kaufrabatt | −20 % (üblich für Modelljahr 2022) → Straßenpreis 2.559 € |
-| 3. Alterswertverlust | −51 % (4 Jahre) → Händlerwert 1.264 € |
-| 4. Privatverkauf | −15 % → 1.074 € |
+| 3. Alterswertverlust | −46 % (4 Jahre) → Händlerwert 1.382 € |
+| 4. Privatverkauf | −15 % → 1.175 € |
 | 5. Kilometer | +0 % (4100 km) |
 | 6. Motorsystem | -5 % (Bosch System 2, kein Smart System) |
 | 7. Zustand | × 1.0 |
-| 8. Service/Durchsicht | −5 % = −51 € |
-| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 8 nötig) → kein Marktwert |
-| **Schätzwert** | **969 €** |
-| Angebotspreis | 1.200 € → **24 % über Schätzwert** |
+| 8. Service/Durchsicht | −5 % = −56 € |
+| 9. Marktcheck | nur 0 wirklich vergleichbare Privatangebote (mind. 5 nötig) → kein Marktwert |
+| **Schätzwert** | **1.060 €** |
+| Angebotspreis | 1.200 € → **13 % über Schätzwert** |
 
 ## Aussortierte Räder (ohne Schätzwert, mit Grund)
 
