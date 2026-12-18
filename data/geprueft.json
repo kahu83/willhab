@@ -30346,5 +30346,199 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1111906354": {
+  "id": "1111906354",
+  "erfasst": "2026-12-18 08:00",
+  "geprueft": "2026-12-18 08:00",
+  "title": "S-Pedelec",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/s-pedelec-1111906354/",
+  "price": 1000.0,
+  "entfernung_km": 95.9,
+  "ort": "Proleb",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-18",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Ecobike",
+   "modell": "RX500 (Mittelmotor-MTB, 840-Wh-Variante, S-Pedelec-Modus – Modell nur wahrscheinlich)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 840,
+   "uvp_eur": null,
+   "laufleistung_km": 900,
+   "schaeden": "keine sichtbaren Schäden",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Ecobike-MTB mit Ananda-Mittelmotor und 840-Wh-Akku laut Verkäufer; kein CoC vorhanden und Laufleistung nur vom Verkäufer angegeben, daher Vorsicht bei Kauf und Zulassung."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
+ },
+ "1752837261": {
+  "id": "1752837261",
+  "erfasst": "2026-12-18 08:00",
+  "geprueft": "2026-12-18 08:00",
+  "title": "Specialized E-Bike Vado 3.0 IGH, Rahmen L",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialized-e-bike-vado-3-0-igh-rahmen-l-1752837261/",
+  "price": 1400.0,
+  "entfernung_km": 143.7,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-18",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "Markt-Hinweis",
+  "grund": "22 % über Schätzwert",
+  "defekt": false,
+  "jahr": 2022,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Specialized",
+   "modell": "Turbo Vado 3.0 IGH (Rahmen L, schwarz)",
+   "modelljahr": 2022,
+   "motor_hersteller": "Specialized",
+   "bosch_linie": null,
+   "akku_wh": 530,
+   "uvp_eur": 3300,
+   "laufleistung_km": null,
+   "schaeden": "Kleine Kratzer und Lackschäden laut Verkäufer; auf Fotos keine eindeutigen Schäden erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modelljahr unsicher (Inserat: 3 Jahre alt, Spezifikation: 2022); UVP-Angaben der Quellen widersprechen sich (3.300 € bzw. 4.100 €); Kilometerstand fehlt."
+  },
+  "calc": {
+   "mileage": null,
+   "drive": "Specialized Turbo Vado/Como/Tero (Brose)",
+   "brand": null,
+   "battery_wh": 530,
+   "age": 4,
+   "year": 2022,
+   "uvp": 3300,
+   "uvp_quelle": "Spezifikation",
+   "kaufrabatt_pct": 20,
+   "strassenpreis": 2640,
+   "altersabschlag_pct": 46,
+   "haendlerwert": 1426,
+   "privatabschlag_pct": 15,
+   "km_abschlag_pct": 0.0,
+   "system_abschlag_pct": 0,
+   "service_pct": 5,
+   "servicekosten": 61,
+   "intact_value": 1212,
+   "condition_factor": 1.0,
+   "value": 1151,
+   "formelwert": 1151,
+   "comparables": 26,
+   "comparable_median": 2745,
+   "gedeckelt": false,
+   "vergleiche": [
+    {
+     "preis": 1299.0,
+     "titel": "Specialized Turbo Vado 4.0 ST XL",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialized-turbo-vado-4-0-st-xl-1062259694/"
+    },
+    {
+     "preis": 1500.0,
+     "titel": "Specialized Turbo Vado SL 4.0 - ultraleichtes E-Bike - 100 % Akkugesun",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialized-turbo-vado-sl-4-0-ultraleichtes-e-bike-100-akkugesundheit-1507655159/"
+    },
+    {
+     "preis": 1800.0,
+     "titel": "SPECIALIZED TURBO LEVO SL KIDS 24 (2023)",
+     "jahr": 2023,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialized-turbo-levo-sl-kids-24-2023-936830918/"
+    },
+    {
+     "preis": 1950.0,
+     "titel": "Specialized Turbo Levo SL Comp Alloy S1 2022",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialized-turbo-levo-sl-comp-alloy-s1-2022-1856244848/"
+    },
+    {
+     "preis": 2499.0,
+     "titel": "Specialized Turbo Levo Comp Carbon 2022 Gen3 S4",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialized-turbo-levo-comp-carbon-2022-gen3-s4-1955522504/"
+    },
+    {
+     "preis": 2500.0,
+     "titel": "Specialized Turbo Levo SL",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialized-turbo-levo-sl-1459435405/"
+    },
+    {
+     "preis": 2500.0,
+     "titel": "Top gepflegtes E-Bike Specialized Como Turbo 5 IGH Baujahr 2023/2024 G",
+     "jahr": 2023,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/top-gepflegtes-e-bike-specialized-como-turbo-5-igh-baujahr-2023-2024-groesse-m-968987319/"
+    },
+    {
+     "preis": 2600.0,
+     "titel": "Neuwertiges E-Bike Specialized Turbo Como 4.0 Größe S, BJ 2023 - nur 2",
+     "jahr": 2023,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/neuwertiges-e-bike-specialized-turbo-como-4-0-groesse-s-bj-2023-nur-225-km-akku-nur-4-geladen-1286402580/"
+    },
+    {
+     "preis": 2600.0,
+     "titel": "Neuwertiges E-Bike Specialized Turbo Vado 4.0 Größe M, BJ 2023 - nur 2",
+     "jahr": 2023,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/neuwertiges-e-bike-specialized-turbo-vado-4-0-groesse-m-bj-2023-nur-225b-km-akku-nur-4x-geladen-1680775948/"
+    },
+    {
+     "preis": 2660.0,
+     "titel": "Specialized Turbo Levo",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialized-turbo-levo-1959207378/"
+    },
+    {
+     "preis": 2699.0,
+     "titel": "Specialized Turbo Levo SL Expert Carbon - Gr. M",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialized-turbo-levo-sl-expert-carbon-gr-m-841567262/"
+    },
+    {
+     "preis": 2990.0,
+     "titel": "Specialized Turbo Levo Comp Aloy S3 700Wh Akku",
+     "jahr": 2023,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialized-turbo-levo-comp-aloy-s3-700wh-akku-1763358910/"
+    },
+    {
+     "preis": 3000.0,
+     "titel": "Specialized Turbo Levo",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialized-turbo-levo-2131034829/"
+    },
+    {
+     "preis": 3100.0,
+     "titel": "Specialized Turbo Levo SL Expert Carbon (2021) L",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialized-turbo-levo-sl-expert-carbon-2021-l-953839437/"
+    },
+    {
+     "preis": 3190.0,
+     "titel": "Specialized Turbo Kenevo SL Expert mit Carbon-Laufrädern und Range Ext",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/specialized-turbo-kenevo-sl-expert-mit-carbon-laufraedern-und-range-extender-914157612/"
+    }
+   ],
+   "markt_interessant": true
+  },
+  "zustand_notizen": [],
+  "rabatt_pct": -22,
+  "thumb": true
  }
 }
