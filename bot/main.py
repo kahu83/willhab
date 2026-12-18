@@ -1207,10 +1207,10 @@ if __name__ == "__main__":
     if cmd == "recheck":
         BACKFILL = True
         cmd = "search"
-    # Ohne Dauerschleife: Watchlist (6/12/18 Uhr Wien, um 18 Uhr vorher die Merkliste) läuft einmal pro Slot,
+    # Ohne Dauerschleife: Watchlist 1× täglich ab 18 Uhr Wien (vorher die Merkliste), einmal pro Tag,
     # entweder im Watch-Cron (Reserve) oder im ersten Suchlauf danach. Gemeinsamer Stempel data/.watch_slot.
     h_now = datetime.now(VIE).hour
-    slot = max([x for x in (6, 12, 18) if x <= h_now], default=None)
+    slot = 18 if h_now >= 18 else None   # Hannes 18.12.: Watchlist nur 1× täglich, fertig vor 19 Uhr
     slot_key = f"{datetime.now(VIE).strftime('%Y-%m-%d')}-{slot}"
     wstamp = os.path.join(ROOT, ".watch_slot")
     need_slot = (slot is not None and not BACKFILL and cmd in ("search", "watch")
