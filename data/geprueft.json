@@ -30207,5 +30207,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "999635462": {
+  "id": "999635462",
+  "erfasst": "2026-12-18 07:17",
+  "geprueft": "2026-12-18 07:17",
+  "title": "NEUER PREIS!: Bakfiets Cargobike Short Lastenrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/neuer-preis-bakfiets-cargobike-short-lastenrad-999635462/",
+  "price": 1500.0,
+  "entfernung_km": 146.1,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-18",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Shimano",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Bakfiets",
+   "modell": "Classic Short Steps (Bakfiets.nl E-CargoBike, Kurzbox)",
+   "modelljahr": null,
+   "motor_hersteller": "Shimano",
+   "bosch_linie": null,
+   "akku_wh": 418,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Gebrauchsspuren an Box und Lack, Verschmutzung; keine gravierenden Schäden erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell per Foto (Akku auf Gepäckträger, Kurzbox) als Classic Short Steps eingeordnet; Shimano-Motor und 418-Wh-Akku stammen aus Herstellerangaben, nicht aus Fotos."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
