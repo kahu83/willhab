@@ -30169,5 +30169,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1001590577": {
+  "id": "1001590577",
+  "erfasst": "2026-12-18 07:08",
+  "geprueft": "2026-12-18 07:08",
+  "title": "Single-Speed E Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/single-speed-e-bike-1001590577/",
+  "price": 900.0,
+  "entfernung_km": 132.9,
+  "ort": "Maria Alm am Steinernen Meer",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-18",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "MV Agusta",
+   "modell": "AMO R Single Speed (Olive)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 248,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Mahle x35 Hinterradnabenmotor (250 W, 40 Nm), Titel nennt Gr. M, Text nennt XL; Inserat angeblich UVP 3.290 €, Preis 900 € wirkt auffallend niedrig."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
