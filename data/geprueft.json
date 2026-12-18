@@ -30603,5 +30603,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "802512306": {
+  "id": "802512306",
+  "erfasst": "2026-12-18 08:49",
+  "geprueft": "2026-12-18 08:49",
+  "title": "Fiido Air ultraleichtes ebike ( Carbonrahmen ) & Fitnessuhr",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fiido-air-ultraleichtes-ebike-carbonrahmen-fitnessuhr-802512306/",
+  "price": 1249.0,
+  "entfernung_km": 27.0,
+  "ort": "Wels",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-18",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": 2024,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Fiido",
+   "modell": "Fiido Air (C31), Carbon, Singlespeed",
+   "modelljahr": 2024,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 208.8,
+   "uvp_eur": 1799,
+   "laufleistung_km": 450,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Mivice-M070-Heckmotor statt Bosch, Modelljahr 2024 nur aus Red-Dot-Hinweis abgeleitet, km-Angabe nur aus dem Verkäufertext."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
