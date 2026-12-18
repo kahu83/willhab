@@ -7,6 +7,7 @@ The result is a guide, not an appraisal.
 """
 import re
 import statistics
+import time
 from datetime import date
 
 import willhaben as wh
@@ -233,9 +234,16 @@ def rule_value(text, year, zustand="", new_price=None, mileage=None):
 GENERIC = {"bike", "ebike", "e-bike", "fahrrad", "defekt", "unfall", "bosch", "verkaufe", "elektro", "elektrofahrrad",
            "mit", "und", "brose", "für", "zoll", "herren", "damen", "motor", "akku", "neu", "gebraucht", "top",
            "zustand", "sehr", "gut", "unbekannt", "vermutlich", "variante", "nicht", "erkennbar", "line", "active",
-           "performance", "city", "trekking", "e-trekkingrad", "tiefeinsteiger", "rahmen", "größe", "groesse"}
-MTB_RE = re.compile(r"\bmtb\b|e-?mtb|mountain|fully|\bfs\b|hardtail|enduro|\btrail\b|\bpro\s*mtb|\bsx\b", re.I)
+           "performance", "city", "trekking", "e-trekkingrad", "tiefeinsteiger", "rahmen", "größe", "groesse",
+           # Radtyp-Wörter sind kein Modellname (sonst wird aus "E-MTB Centurion Backfire" das Modell "mtb")
+           "mtb", "emtb", "fully", "hardtail", "mountainbike", "e-mountainbike", "enduro", "trail", "pedelec", "turbo"}
+MTB_RE = re.compile(r"\bmtb\b|e-?mtb|mountain|fully|\bfs\b|hardtail|enduro|\btrail\b|\bpro\s*mtb|\bsx\b|"
+                    # bekannte E-MTB-Modellnamen (stehen oft ohne "MTB" im Titel)
+                    r"backfire|numinis|no\s*pogo|lhasa|kapoho|lycan|chacana|prowler|\blevo\b|\brail\b|powerfly|xyron|cairon|"
+                    r"ransom|genius|\bstrike\b|sduro|allmtn|alltrail|reaction\s*hybrid|stereo\s*hybrid|moterra|trance\s*e|"
+                    r"\bheckler\b|\bvala\b|\bwild\b|rise\s*h|\bfathom\s*e|hybrid\s*(hard|full)nine|copperhead|sam\s*evo", re.I)
 MIN_COMPARABLES = 5   # erst ab so vielen echten Vergleichen gilt der Median als belastbar (Hannes 18.12.)
+MAX_DETAIL_FETCH = 6  # höchstens so viele Vergleichsanzeigen ganz lesen (willhaben 429)
 YEAR_TOL = 1          # Vergleichsräder: Baujahr ±1
 CAP_FACTOR = 1.10     # Formel höchstens Marktwert +10 %
 HINT_FACTOR = 1.30    # 💡 wenn Markt ≥ 1,3 × Formel …
@@ -287,13 +295,17 @@ def comparable_median(ad_title, year, motor="bosch", text="", brand=None, model=
     my_type, my_drive, my_smart = bike_type(full), drive_class(full), smart_class(full)
     if brand == "bosch":   # Akku/Motor als Einzelteil, kein ganzes Rad
         return None, 0, []
-    found, seen = [], set()
-    model_word = None
-    for kw in ([brand] + words[:1], [brand]):
-        model_word = kw[1] if len(kw) > 1 else None
+    found, unsure, exact, seen, details = [], [], [], set(), 0
+    model_word = words[0] if words else None
+    variant = words[1] if len(words) > 1 and words[1] not in (brand, model_word) else None
+    # Pass 1: Marke + Modellfamilie (ohne Motor-Stichwort – viele Inserate nennen "Bosch" nicht im Titel).
+    #         Gleiches Modell ist der stärkste Hinweis: fehlendes Baujahr ist hier als Auffüllung erlaubt.
+    # Pass 2: nur Marke + Motor, dann streng (Radtyp gleich, Baujahr muss erkennbar sein).
+    passes = ([("model", [brand, model_word])] if model_word else []) + [("brand", [brand, motor])]
+    for mode, kw in passes:
         for zpath in ("/a/zustand-gebraucht-23", "/a/zustand-neuwertig-2546"):
             try:
-                _, ads = wh.search(path=wh.EBIKE_CAT + zpath, rows=90, keyword=" ".join(kw + [motor]))
+                _, ads = wh.search(path=wh.EBIKE_CAT + zpath, rows=90, keyword=" ".join(kw))
             except Exception:
                 continue
             for a in ads:
@@ -304,8 +316,13 @@ def comparable_median(ad_title, year, motor="bosch", text="", brand=None, model=
                 tl = t.lower()
                 if (a.get("dealer") or not p or p < 300 or p > 12000
                         or any(w in tl for w in ("defekt", "unfall", "bastler", "ersatzteil", "suche "))
-                        or brand not in a["title"].lower()
-                        or bike_type(t) != my_type):
+                        or brand not in tl):
+                    continue
+                if bike_type(t) != my_type:
+                    continue
+                if mode == "model" and model_word not in tl:
+                    continue
+                if mode == "brand" and brand not in a["title"].lower():
                     continue
                 dc = drive_class(t)
                 if my_drive and dc and dc != my_drive:
@@ -314,16 +331,31 @@ def comparable_median(ad_title, year, motor="bosch", text="", brand=None, model=
                 if my_smart and sc and sc != my_smart:
                     continue
                 y, hint = find_year(tl)
+                if year and not y and mode == "model" and details < MAX_DETAIL_FETCH:
+                    # Jahr steht nicht im Kurztext -> einmal die ganze Anzeige lesen
+                    details += 1
+                    try:
+                        dd = wh.detail(a["url"])
+                        y, hint = find_year(f"{a['title']}\n{dd.get('description') or ''}")
+                        time.sleep(1)
+                    except Exception:
+                        pass
                 if year:
-                    # Baujahr muss erkennbar sein (Titel/Text) und ±1 Jahr passen; Technik-Hinweise
-                    # (625/750 Wh, Smart System …) schließen deutlich neuere Räder aus
-                    if not y or abs(y - year) > YEAR_TOL or (hint and hint > year + YEAR_TOL):
+                    # Baujahr ±1; Technik-Hinweise (625/750 Wh, Smart System …) schließen deutlich neuere Räder aus.
+                    # Ohne erkennbares Jahr nur bei gleicher Modellfamilie (Pass 1).
+                    if (y and abs(y - year) > YEAR_TOL) or (hint and hint > year + YEAR_TOL) \
+                            or (not y and mode != "model"):
                         continue
-                if model_word and model_word not in tl:
-                    continue
-                found.append({"preis": p, "titel": a["title"][:70], "jahr": y, "link": a["url"]})
+                c = {"preis": p, "titel": a["title"][:70], "jahr": y, "link": a["url"]}
+                (found if y or not year else unsure).append(c)
+                if mode == "model" and variant and variant in tl and (y or not year):
+                    exact.append(c)
         if len(found) >= MIN_COMPARABLES:
             break
+    if len(exact) >= MIN_COMPARABLES:
+        found = exact        # genug Räder derselben Variante (z. B. "Vado 3.0", "Macina Touring") -> nur diese
+    elif len(found) < MIN_COMPARABLES:
+        found += unsure      # gleiche Modellfamilie ohne erkennbares Baujahr nur als Auffüllung
     if len(found) < MIN_COMPARABLES:
         return None, len(found), found
     # Angebotspreise liegen ~10 % über echten Verkaufspreisen
