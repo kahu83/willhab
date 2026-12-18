@@ -31223,5 +31223,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1349618643": {
+  "id": "1349618643",
+  "erfasst": "2026-12-18 12:30",
+  "geprueft": "2026-12-18 12:30",
+  "title": "Head e I-Peak RM",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/head-e-i-peak-rm-1349618643/",
+  "price": 950.0,
+  "entfernung_km": 155.7,
+  "ort": "Moosbrunn",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-18",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: Bafang",
+  "defekt": false,
+  "jahr": 2024,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "HEAD",
+   "modell": "e I-Peak RM (Herrenvariante, S-Ride-Ausstattung)",
+   "modelljahr": 2024,
+   "motor_hersteller": "Bafang",
+   "bosch_linie": null,
+   "akku_wh": 504,
+   "uvp_eur": 1687,
+   "laufleistung_km": 10,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Bafang RMG020-Hinterradmotor (45 Nm) mit Greenway-ZZ98-Akku (504 Wh); Laufleistung laut Verkäufertext, nicht am Display belegt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
