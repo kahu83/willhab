@@ -190,6 +190,8 @@ def svg_chart(rows, ev, w=720, h=256):
     if mp:
         line = " ".join(f"{x(r['zeit']):.1f},{ym(r['gemerkt']):.1f}" for r in mp)
         o.append(f'<polyline points="{line}" fill="none" stroke="#e67700" stroke-width="2" stroke-dasharray="1 0"/>')
+    for r in mp:
+        o.append(f'<circle cx="{x(r["zeit"]):.1f}" cy="{ym(r["gemerkt"]):.1f}" r="2.5" fill="#e67700"/>')
     for r in pts:
         o.append(f'<circle cx="{x(r["zeit"]):.1f}" cy="{yv(r["aufrufe"]):.1f}" r="2.5" fill="#2b8a3e">'
                  f'<title>{r["zeit"]}: {r["aufrufe"]} Aufrufe, {r["gemerkt"]} gemerkt</title></circle>')
@@ -214,10 +216,18 @@ def write_html():
     by = load_rows()
     now = datetime.now(VIE).strftime("%d.%m.%Y %H:%M")
     cards = []
-    order = sorted(by.items(), key=lambda kv: (kv[1][-1]["zeit"], kv[1][-1]["aufrufe"] or 0), reverse=True)
+    def active(rows):
+        return not re.search(r"verkauft|passiv|gelöscht|abgelaufen", rows[-1]["status"] + rows[-1]["titel"], re.I)
+    order = sorted(by.items(), key=lambda kv: (active(kv[1]), kv[1][-1]["zeit"], kv[1][-1]["aufrufe"] or 0), reverse=True)
+    done_rows = []
     latest_time = max((v[-1]["zeit"] for v in by.values()), default="")
     for ad_id, rows in order:
         cur, first = rows[-1], rows[0]
+        if not active(rows):
+            done_rows.append(f'<tr><td><a href="{wh.BASE}/iad/object?adId={ad_id}">{H.escape(cur["titel"])}</a></td>'
+                             f'<td>{H.escape(cur["status"])}</td><td>{cur["aufrufe"] if cur["aufrufe"] is not None else "–"}</td>'
+                             f'<td>{cur["gemerkt"] if cur["gemerkt"] is not None else "–"}</td><td>{cur["start"][:10]}</td></tr>')
+            continue
         ev = events(rows)
         gone = cur["zeit"] < latest_time
         pd = _per_day(rows, "aufrufe")
@@ -227,7 +237,8 @@ def write_html():
         except ValueError:
             age = None
         stats = [("Aufrufe", cur["aufrufe"]), ("gemerkt", cur["gemerkt"]),
-                 ("Aufrufe letzte 7 Tage", last7 if pd else "–"),
+                 ("Aufrufe letzte 7 Tage", last7 if pd else "ab morgen"),
+                 ("Ø Aufrufe/Tag", f"{cur['aufrufe']/max(age,1):.1f}" if age is not None and cur["aufrufe"] is not None else "–"),
                  ("Merk-Quote", f"{100*cur['gemerkt']/cur['aufrufe']:.1f} %" if cur["aufrufe"] and cur["gemerkt"] is not None else "–"),
                  ("Preis", f"{cur['preis']} €" if cur["preis"] is not None else "–"),
                  ("online seit", f"{age} Tagen" if age is not None else "–")]
@@ -247,9 +258,11 @@ main{{max-width:780px;margin:auto}}h1{{font-size:24px;margin:8px 0 2px}}.lead{{c
 h2{{font-size:18px;margin:0}}h2 a{{color:#1c7ed6;text-decoration:none}}.sub{{color:#868e96;font-size:13px;margin:2px 0 10px}}
 .tiles{{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin-bottom:8px}}
 .t{{background:#f1f3f5;border-radius:8px;padding:8px}}.t b{{display:block;font-size:20px}}.t span{{font-size:12px;color:#495057}}
+table{{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}}td,th{{text-align:left;padding:5px 6px;border-bottom:1px solid #f1f3f5}}td a{{color:#1c7ed6;text-decoration:none}}
 .ev{{font-size:13px;color:#495057;padding-left:18px;margin:6px 0 0}}</style></head><body><main>
 <h1>&#128200; Meine Anzeigen – Resonanz</h1><p class="lead">Aufrufe, Merker und Hochschieben pro Anzeige · Stand {now} · wird täglich um ca. 18 Uhr ergänzt</p>
-{''.join(cards) or '<p>Noch keine Daten.</p>'}
+{''.join(cards) or '<p>Noch keine aktiven Anzeigen.</p>'}
+{('<section class="c"><h2>Verkauft / beendet</h2><table><tr><th>Anzeige</th><th>Status</th><th>Aufrufe</th><th>gemerkt</th><th>Start</th></tr>' + ''.join(done_rows) + '</table></section>') if done_rows else ''}
 </main></body></html>"""
     with open(HTML_PATH, "w", encoding="utf-8") as f:
         f.write(page.encode("ascii", "xmlcharrefreplace").decode())
