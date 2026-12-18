@@ -40,7 +40,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           WH_COOKIE: ${{ secrets.WH_COOKIE }}
         run: |
-          if [ "${{ steps.pick.outputs.job }}" = "photos" ]; then python bot/photos.py; else python bot/main.py ${{ steps.pick.outputs.job }}; fi
+          if [ "${{ steps.pick.outputs.job }}" = "photos" ]; then python bot/photos.py; elif [ "${{ steps.pick.outputs.job }}" = "meine-explore" ]; then python bot/meine.py explore; else python bot/main.py ${{ steps.pick.outputs.job }}; fi
       - name: Ergebnisse speichern
         run: |
           git config user.name "willhaben-roboter"
