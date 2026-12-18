@@ -1143,28 +1143,33 @@ if __name__ == "__main__":
     if cmd == "recheck":
         BACKFILL = True
         cmd = "search"
-    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "bewertungen": write_bewertungen, "revalue": run_revalue, "modelltest": run_modelltest, "merkliste": run_merkliste,
-     "ping": lambda: push("Willhaben-Roboter 🚲", "Test: Hier kommen deine Schnäppchen-Alarme (≥45% unter Wert) an!",
-                          tags="tada")}[cmd]()
-    # Ohne Dauerschleife: Watchlist (6/12/18 Uhr Wien, um 18 Uhr vorher die Merkliste) hängt am ersten Suchlauf
-    # nach der Slot-Zeit. Der GitHub-Watch-Cron bleibt als Reserve und setzt denselben Stempel.
+    # Ohne Dauerschleife: Watchlist (6/12/18 Uhr Wien, um 18 Uhr vorher die Merkliste) läuft einmal pro Slot,
+    # entweder im Watch-Cron (Reserve) oder im ersten Suchlauf danach. Gemeinsamer Stempel data/.watch_slot.
     h_now = datetime.now(VIE).hour
     slot = max([x for x in (6, 12, 18) if x <= h_now], default=None)
     slot_key = f"{datetime.now(VIE).strftime('%Y-%m-%d')}-{slot}"
     wstamp = os.path.join(ROOT, ".watch_slot")
-    if slot is not None and not BACKFILL and cmd in ("search", "watch"):
-        if cmd == "watch":
-            with open(wstamp, "w") as fh:
-                fh.write(slot_key)
-        elif (open(wstamp).read().strip() if os.path.exists(wstamp) else "") != slot_key:
-            with open(wstamp, "w") as fh:
-                fh.write(slot_key)
-            if slot == 18:
-                try:
-                    run_merkliste()
-                except Exception as e:  # noqa: BLE001
-                    print("Merkliste fehlgeschlagen:", e)
+    need_slot = (slot is not None and not BACKFILL and cmd in ("search", "watch")
+                 and (open(wstamp).read().strip() if os.path.exists(wstamp) else "") != slot_key)
+
+    def slot_jobs(with_watch):
+        with open(wstamp, "w") as fh:
+            fh.write(slot_key)
+        if slot == 18:
+            try:
+                run_merkliste()
+            except Exception as e:  # noqa: BLE001
+                print("Merkliste fehlgeschlagen:", e)
+        if with_watch:
             run_watch()
+
+    if need_slot and cmd == "watch":
+        slot_jobs(with_watch=False)  # watch selbst läuft gleich im Dispatch
+    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "bewertungen": write_bewertungen, "revalue": run_revalue, "modelltest": run_modelltest, "merkliste": run_merkliste,
+     "ping": lambda: push("Willhaben-Roboter 🚲", "Test: Hier kommen deine Schnäppchen-Alarme (≥45% unter Wert) an!",
+                          tags="tada")}[cmd]()
+    if need_slot and cmd == "search":
+        slot_jobs(with_watch=True)
     # Modellvergleich einmal täglich ab 19 Uhr Wien im ersten Suchlauf (GitHubs eigener Zeitplan ist unzuverlässig)
     if cmd == "search" and not BACKFILL and datetime.now(VIE).hour >= 19:
         stamp = os.path.join(ROOT, ".modelltest_stamp")
