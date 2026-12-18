@@ -165,6 +165,7 @@ def bike_report(d, est=None, note=""):
 
 # ---------------------------------------------------------------- watchlist add via ntfy
 CHECKED = os.path.join(ROOT, "geprueft.json")
+EXCEL_LAYOUT = "A"   # Layout Blatt "Bewertung": A Liste, B Karten, C Rechenweg-Spalten
 BACKFILL = False  # recheck mode: only record, no pushes / csv / watchlist / state
 
 
@@ -192,10 +193,139 @@ def record_check(d, verdict, reason, year=None, year_src="", vis=None, est=None,
     }
     if d.get("images"):
         ensure_thumb(d["id"], d["images"][0])
-    if len(data) > 800:
-        for k in sorted(data, key=lambda k: data[k].get("geprueft", ""))[:-800]:
+    # bewertete Räder bleiben dauerhaft, aussortierte nur die letzten 800
+    out = [k for k in data if data[k].get("verdict") == "aussortiert"]
+    if len(out) > 800:
+        for k in sorted(out, key=lambda k: data[k].get("geprueft", ""))[:-800]:
             data.pop(k)
     save(CHECKED, data)
+
+
+def _e(x):
+    return eur(x) if x is not None else "?"
+
+
+def explain_price(r):
+    """Markdown-Rechenweg für ein geprüftes Rad (aus geprueft.json)."""
+    c, v = r.get("calc") or {}, r.get("vision") or {}
+    L = []
+    if v:
+        L.append(f"- **Erkannt (Fotos/Spezifikation, Sicherheit {v.get('sicherheit') or '?'}):** "
+                 f"{v.get('marke') or '?'} {v.get('modell') or ''}, Modelljahr {v.get('modelljahr') or '?'}, "
+                 f"Motor {((v.get('motor_hersteller') or '?') + ' ' + (v.get('bosch_linie') or '')).strip()}, "
+                 f"Akku {str(v.get('akku_wh')) + ' Wh' if v.get('akku_wh') else '?'}, UVP {_e(v.get('uvp_eur'))}")
+        if v.get("notiz"):
+            L.append(f"  - Notiz: {v['notiz']}")
+        if v.get("schaeden"):
+            L.append(f"  - Schäden laut Foto/Text: {v['schaeden']}")
+    L.append(f"- **Modelljahr:** {r.get('jahr') or '?'} (Quelle: {r.get('jahr_quelle') or '?'})"
+             f" · **Laufleistung:** {str(r['laufleistung_km']) + ' km' if r.get('laufleistung_km') else 'unbekannt'}")
+    if not c:
+        return L
+    y = c.get("year")
+    km = c.get("mileage")
+    steps = [
+        ("1. Neupreis (UVP)", f"{_e(c.get('uvp'))} ({c.get('uvp_quelle')}"
+         + ("" if c.get("uvp_quelle") == "Spezifikation" else f"; Antrieb {c.get('drive')}, Marke {c.get('brand') or 'Standard'}"
+            f", Akku {c.get('battery_wh') or '?'} Wh") + ")"),
+        ("2. Kaufrabatt", f"−{c.get('kaufrabatt_pct')} % (üblich für Modelljahr {y}) → Straßenpreis {_e(c.get('strassenpreis'))}"),
+        ("3. Alterswertverlust", f"−{c.get('altersabschlag_pct')} % ({c.get('age')} Jahre) → Händlerwert {_e(c.get('haendlerwert'))}"),
+        ("4. Privatverkauf", f"−{c.get('privatabschlag_pct')} % → {_e(c.get('intact_value'))}"),
+        ("5. Kilometer", f"{c.get('km_abschlag_pct') or 0:+g} % ({f'{km} km' if km else 'km unbekannt'})"),
+        ("6. Motorsystem", f"{c.get('system_abschlag_pct') or 0:+d} %" + (" (Bosch System 2, kein Smart System)" if c.get("system_abschlag_pct") else "")),
+        ("7. Zustand", f"× {c.get('condition_factor')}" + (f" ({'; '.join(r.get('zustand_notizen') or [])})" if r.get("zustand_notizen") else
+                                                       " (neuwertig +5 %)" if c.get("condition_factor") == 1.05 else "")),
+        ("8. Service/Durchsicht", f"−{c.get('service_pct', 5)} % = −{_e(c.get('servicekosten'))}"),
+    ]
+    steps.append(("9. Marktcheck", market_text(c)))
+    L += ["", "| Schritt | Rechnung |", "|---|---|"] + [f"| {a} | {b} |" for a, b in steps]
+    L.append(f"| **Schätzwert** | **{_e(c.get('value'))}** |")
+    if r.get("price"):
+        L.append(f"| Angebotspreis | {_e(r['price'])} → **{r.get('grund')}** |")
+    return L
+
+
+def run_revalue():
+    """Bewertete Räder aus geprueft.json mit aktueller Methode neu rechnen (5 % Durchsicht, neue Vergleichssuche)."""
+    data = load(CHECKED, {})
+    for r in data.values():
+        c = r.get("calc")
+        if not c:
+            continue
+        v = r.get("vision") or {}
+        before = c["intact_value"] * (1 + c["km_abschlag_pct"] / 100) * (1 + c["system_abschlag_pct"] / 100) * c["condition_factor"]
+        c["service_pct"] = round(val.SERVICE_PCT * 100)
+        c["servicekosten"] = round(before * val.SERVICE_PCT)
+        c["value"] = c["formelwert"] = max(50, round(before - c["servicekosten"]))
+        motor = "specialized" if "Brose" in (c.get("drive") or "") else "bosch"
+        med, n, comps = val.comparable_median(r["title"], c.get("year"), motor, text=f"{c.get('drive')} {v.get('modell') or ''}",
+                                              brand=v.get("marke"), model=v.get("modell"), exclude_id=r["id"])
+        time.sleep(1)
+        c.update(comparables=n, comparable_median=med, gedeckelt=False, markt_interessant=False,
+                 vergleiche=sorted(comps, key=lambda x: x["preis"])[:15])
+        if med:
+            mv = med * c["condition_factor"]
+            if c["value"] > mv:
+                c["value"], c["gedeckelt"] = round(mv), True
+            elif mv >= c["value"] * 1.5:
+                c["markt_interessant"] = True
+        disc = 1 - r["price"] / c["value"] if r.get("price") else None
+        if disc is not None:
+            hint = c["markt_interessant"] and disc < DEAL and r["price"] <= (med or 0) * c["condition_factor"] * 0.7
+            r["rabatt_pct"] = round(disc * 100)
+            r["verdict"] = "Alarm ≥45%" if disc >= ALERT else "Deal ≥30%" if disc >= DEAL else "Markt-Hinweis" if hint else "bewertet"
+            r["grund"] = f"{round(disc * 100)} % unter Schätzwert" if disc >= 0 else f"{round(-disc * 100)} % über Schätzwert"
+        print(f"{r['title'][:40]:40} {eur(r.get('price')):>8} Formel {eur(c['formelwert']):>8} Markt {eur(med):>8} ({n}) -> {r['verdict']}")
+    save(CHECKED, data)
+    write_bewertungen()
+
+
+def market_text(c):
+    n, med = c.get("comparables") or 0, c.get("comparable_median")
+    if not med:
+        return f"nur {n} wirklich vergleichbare Privatangebote (mind. {val.MIN_COMPARABLES} nötig) → kein Marktwert"
+    t = f"Median von {n} vergleichbaren Privatangeboten × 0,9 = {_e(med)}"
+    if c.get("gedeckelt"):
+        return t + " → Wert auf Marktniveau gedeckelt"
+    if c.get("markt_interessant"):
+        return t + " → Markt deutlich höher als Formel: interessant!"
+    return t + " → passt zur Formel"
+
+
+def write_bewertungen():
+    """data/BEWERTUNGEN.md: jedes geprüfte Rad mit Begründung bzw. Rechenweg zum Schätzwert."""
+    data = load(CHECKED, {})
+    rows = sorted(data.values(), key=lambda r: r.get("geprueft", ""), reverse=True)
+    rated = [r for r in rows if r.get("calc")]
+    out = [r for r in rows if not r.get("calc")]
+    L = ["# Bewertungsprotokoll – jedes geprüfte E-Bike", "",
+         f"Stand {now()} · {len(rows)} Räder geprüft · {len(rated)} mit Schätzwert · {len(out)} aussortiert", "",
+         "**Methode:** Neupreis (UVP aus Spezifikation, sonst geschätzt nach Motor/Marke/Akku) − Kaufrabatt je Modelljahr "
+         "→ Alterswertverlust (Restwert 0,75 × 0,87^(Alter−1)) → Privatverkauf −15 % → Kilometer (<2.000 +5 %, ≤7.000 ±0, "
+         "≤15.000 −7,5 %, darüber −15 %) → Bosch System 2 −5 % → Zustand/Schäden → Durchsicht −5 % = Formelwert. "
+         "Marktcheck: nur private, intakte Räder gleicher Marke, gleicher Radtyp und Motorklasse, Baujahr ±2; ab 8 Vergleichen "
+         "gilt Median × 0,9 als Marktwert – Obergrenze, und bei Markt ≥ 1,5 × Formel gibt es einen 💡-Hinweis. "
+         "Deal ab 30 %, Alarm ab 45 % unter Schätzwert. Details: BEWERTUNG.xlsx, Blatt 1.", "",
+         "## Räder mit Schätzwert (neueste zuerst)", ""]
+    for r in rated:
+        L += [f"### [{r['title']}]({r['url']}) – {_e(r.get('price'))} · {r['verdict']}", "",
+              f"Geprüft {r.get('geprueft')} · {r.get('ort') or '?'} ({r.get('entfernung_km') or '?'} km) · {r.get('zustand') or ''}"
+              + (" · **defekt/Unfall**" if r.get("defekt") else ""), ""]
+        L += explain_price(r) + [""]
+    L += ["## Aussortierte Räder (ohne Schätzwert, mit Grund)", "",
+          "| Geprüft | Anzeige | Preis | Grund | erkannt |", "|---|---|---|---|---|"]
+    for r in out:
+        v = r.get("vision") or {}
+        seen = " ".join(str(x) for x in (v.get("marke"), v.get("modell"), v.get("modelljahr"), v.get("motor_hersteller")) if x)
+        t = r["title"].replace("|", "/").replace("[", "(").replace("]", ")")[:60]
+        L.append(f"| {r.get('geprueft', '')[:16]} | [{t}]({r['url']}) | {_e(r.get('price'))} | {r.get('grund')} | {seen.replace('|', '/')} |")
+    with open(os.path.join(ROOT, "BEWERTUNGEN.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(L) + "\n")
+    try:
+        import excel_report
+        excel_report.write(data, now(), os.environ.get("EXCEL_LAYOUT", EXCEL_LAYOUT))
+    except Exception as ex:  # Excel darf den Suchlauf nie stoppen
+        print("Excel-Bericht fehlgeschlagen:", ex)
 
 
 def poll_add_topic(state):
@@ -362,12 +492,15 @@ def run_search():
             odo = None
         odo = odo or val.find_mileage(full)
         est = val.estimate(d["title"], d["description"] + extra, d.get("zustand", ""), y,
-                           new_price=(vis or {}).get("uvp_eur"), mileage=odo)
+                           new_price=(vis or {}).get("uvp_eur"), mileage=odo,
+                           brand=(vis or {}).get("marke"), model=(vis or {}).get("modell"), ad_id=d["id"])
         if not est["value"]:
             rec("aussortiert", "kein Schätzwert möglich", est=est, odo=odo)
             continue
         disc = 1 - d["price"] / est["value"]
-        rec("Alarm ≥45%" if disc >= ALERT else "Deal ≥30%" if disc >= DEAL else "bewertet",
+        mv = (est.get("comparable_median") or 0) * est["condition_factor"]
+        hint = est.get("markt_interessant") and disc < DEAL and d["price"] <= mv * 0.7
+        rec("Alarm ≥45%" if disc >= ALERT else "Deal ≥30%" if disc >= DEAL else "Markt-Hinweis" if hint else "bewertet",
             f"{round(disc * 100)} % unter Schätzwert" if disc >= 0 else f"{round(-disc * 100)} % über Schätzwert",
             est=est, disc=disc, odo=odo)
         if BACKFILL:
@@ -386,6 +519,11 @@ def run_search():
             append_csv("deals.csv", DEAL_HEADER, deal_row(d, est, disc, y, odo, model_txt))
             bike_report(d, est, note=("Deal ≥30%. " + note).strip())
             add_to_watchlist(d["id"], f"Deal {round(disc * 100)}%: {d['title'][:40]}")
+        if hint:
+            push("💡 Könnte interessant sein",
+                 f"{model_txt or d['title']}\n{eur(d['price'])} · Formel {eur(est['value'])}, aber {est['comparables']} "
+                 f"vergleichbare Privatangebote im Median {eur(est['comparable_median'])}\n"
+                 f"Bj {y} · {d['km']} km entfernt – bitte selbst ansehen", url=d["url"], prio="default", tags="bulb")
         if disc >= ALERT:
             stats["alert"] += 1
             push(f"🔥 {round(disc * 100)}% unter Wert!",
@@ -397,6 +535,7 @@ def run_search():
     if len(seen) > 30000:
         for k in sorted(seen, key=lambda k: seen[k])[:-20000]:
             seen.pop(k)
+    write_bewertungen()
     if BACKFILL:
         print("Nachtrag fertig:", len(load(CHECKED, {})), "geprüfte Räder")
         return
@@ -752,6 +891,89 @@ def run_visiontest():
         print(f"RESULT|{ad_id}|{d['price']}|{json.dumps(v, ensure_ascii=False)}|{est and est['value']}")
 
 
+MODELLTEST_BIS = os.environ.get("MODELLTEST_BIS", "2026-12-25")  # Hannes 18.12.: eine Woche täglich
+MODELLTEST_N = int(os.environ.get("MODELLTEST_N", "5"))
+MODELLTEST_CSV = "modellvergleich.csv"
+MODELLTEST_MD = os.path.join(ROOT, "MODELLVERGLEICH.md")
+SONNET = "claude-sonnet-5-5"
+
+
+def _short(v):
+    if not v:
+        return "–"
+    motor = " ".join(x for x in (v.get("motor_hersteller"), v.get("bosch_linie")) if x)
+    return (f"{v.get('marke') or '?'} {v.get('modell') or '?'}, Bj. {v.get('modelljahr') or '?'}, {motor or '?'}, "
+            f"UVP {eur(v.get('uvp_eur'))}, {v.get('laufleistung_km') or '?'} km")
+
+
+def run_modelltest():
+    """Täglicher Vergleich (bis MODELLTEST_BIS): Fotoprüfungen der letzten 24 h von Haiku nochmal mit Sonnet,
+    Opus beurteilt beide. Schreibt data/modellvergleich.csv + data/MODELLVERGLEICH.md, kurzer Push."""
+    today = datetime.now(VIE).strftime("%Y-%m-%d")
+    if today > MODELLTEST_BIS:
+        print("Modellvergleich beendet am", MODELLTEST_BIS)
+        return
+    if not vision.enabled():
+        print("kein API-Schlüssel")
+        return
+    data = load(CHECKED, {})
+    done = {r.split(";")[1] for r in open(os.path.join(ROOT, MODELLTEST_CSV), encoding="utf-8").read().splitlines()[1:]} \
+        if os.path.exists(os.path.join(ROOT, MODELLTEST_CSV)) else set()
+    since = (datetime.now(VIE) - timedelta(hours=24)).strftime("%Y-%m-%d %H:%M")
+    cands = [r for r in data.values() if r.get("vision") and (r.get("geprueft") or "") >= since and r["id"] not in done]
+    cands.sort(key=lambda r: (r.get("verdict") == "aussortiert", r.get("geprueft", "")))  # bewertete zuerst
+    cands = cands[:MODELLTEST_N]
+    print(f"Modellvergleich {today}: {len(cands)} Räder")
+    stats = {"A": 0, "B": 0, "gleich": 0}
+    lines = []
+    for r in cands:
+        d = wh.detail(r["id"])
+        time.sleep(1)
+        if d.get("status") == "geloescht":
+            continue
+        a = r["vision"]  # Haiku, aus der Suche
+        b = vision.analyze(d, model=SONNET)
+        if not b:
+            continue
+        j = vision.judge(d, a, b) or {}
+        full = f"{d['title']}\n{d['description']}"
+        def val_of(v):
+            try:
+                return val.rule_value(full, v.get("modelljahr"), d.get("zustand", ""), new_price=v.get("uvp_eur"),
+                                      mileage=v.get("laufleistung_km")).get("value")
+            except Exception as e:  # noqa: BLE001
+                print("rule_value:", e)
+                return None
+        wa, wb = val_of(a), val_of(b)
+        sieger = j.get("sieger", "?")
+        stats[sieger] = stats.get(sieger, 0) + 1
+        f = j.get("felder") or {}
+        append_csv(MODELLTEST_CSV, ["datum", "id", "titel", "preis", "haiku", "sonnet", "wert_haiku", "wert_sonnet",
+                                    "sieger", "modell", "modelljahr", "motor", "uvp", "laufleistung", "preisrelevant",
+                                    "opus_kommentar", "tokens_sonnet", "tokens_opus"],
+                   [today, r["id"], d["title"], d["price"], _short(a), _short(b), wa, wb,
+                    {"A": "Haiku", "B": "Sonnet"}.get(sieger, sieger), f.get("modell"), f.get("modelljahr"), f.get("motor"),
+                    f.get("uvp"), f.get("laufleistung"), j.get("preisrelevant"), j.get("kommentar"),
+                    b.get("_tokens"), j.get("_tokens")])
+        name = lambda x: {"A": "Haiku", "B": "Sonnet", None: "?"}.get(x, x)
+        lines += [f"### [{d['title']}]({d['url']}) – {eur(d['price'])}",
+                  f"- **Haiku:** {_short(a)} → Formelwert {eur(wa)}",
+                  f"- **Sonnet:** {_short(b)} → Formelwert {eur(wb)}",
+                  f"- **Opus:** Sieger **{name(sieger)}** · Modell {name(f.get('modell'))}, Jahr {name(f.get('modelljahr'))}, "
+                  f"Motor {name(f.get('motor'))}, UVP {name(f.get('uvp'))} · preisrelevant: {j.get('preisrelevant', '?')}",
+                  f"- {j.get('kommentar', '')}", ""]
+    if not lines:
+        return
+    old = open(MODELLTEST_MD, encoding="utf-8").read() if os.path.exists(MODELLTEST_MD) else \
+        "# Modellvergleich Haiku vs. Sonnet (Opus urteilt)\n\nTäglich bis zu 5 Fotoprüfungen, bis " + MODELLTEST_BIS + ".\n\n"
+    head, _, rest = old.partition("\n## ")
+    block = f"## {today}: Haiku {stats['A']} · Sonnet {stats['B']} · gleich {stats.get('gleich', 0)}\n\n" + "\n".join(lines)
+    with open(MODELLTEST_MD, "w", encoding="utf-8") as fh:
+        fh.write(head.rstrip() + "\n\n" + block + ("\n## " + rest if rest else ""))
+    push("Modellvergleich 🤖", f"Heute {sum(stats.values())} Räder: Haiku {stats['A']}, Sonnet {stats['B']}, gleich {stats.get('gleich', 0)}",
+         url="https://github.com/kahu83/willhab/blob/main/data/MODELLVERGLEICH.md", prio="low", tags="robot")
+
+
 def run_batch():
     """One-off: photo recognition on up to BATCH_N current listings (ignores the daily cap)."""
     from concurrent.futures import ThreadPoolExecutor
@@ -921,6 +1143,38 @@ if __name__ == "__main__":
     if cmd == "recheck":
         BACKFILL = True
         cmd = "search"
-    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "merkliste": run_merkliste,
+    # Ohne Dauerschleife: Watchlist (6/12/18 Uhr Wien, um 18 Uhr vorher die Merkliste) läuft einmal pro Slot,
+    # entweder im Watch-Cron (Reserve) oder im ersten Suchlauf danach. Gemeinsamer Stempel data/.watch_slot.
+    h_now = datetime.now(VIE).hour
+    slot = max([x for x in (6, 12, 18) if x <= h_now], default=None)
+    slot_key = f"{datetime.now(VIE).strftime('%Y-%m-%d')}-{slot}"
+    wstamp = os.path.join(ROOT, ".watch_slot")
+    need_slot = (slot is not None and not BACKFILL and cmd in ("search", "watch")
+                 and (open(wstamp).read().strip() if os.path.exists(wstamp) else "") != slot_key)
+
+    def slot_jobs(with_watch):
+        with open(wstamp, "w") as fh:
+            fh.write(slot_key)
+        if slot == 18:
+            try:
+                run_merkliste()
+            except Exception as e:  # noqa: BLE001
+                print("Merkliste fehlgeschlagen:", e)
+        if with_watch:
+            run_watch()
+
+    if need_slot and cmd == "watch":
+        slot_jobs(with_watch=False)  # watch selbst läuft gleich im Dispatch
+    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "bewertungen": write_bewertungen, "revalue": run_revalue, "modelltest": run_modelltest, "merkliste": run_merkliste,
      "ping": lambda: push("Willhaben-Roboter 🚲", "Test: Hier kommen deine Schnäppchen-Alarme (≥45% unter Wert) an!",
                           tags="tada")}[cmd]()
+    if need_slot and cmd == "search":
+        slot_jobs(with_watch=True)
+    # Modellvergleich einmal täglich ab 19 Uhr Wien im ersten Suchlauf (GitHubs eigener Zeitplan ist unzuverlässig)
+    if cmd == "search" and not BACKFILL and datetime.now(VIE).hour >= 19:
+        stamp = os.path.join(ROOT, ".modelltest_stamp")
+        today = datetime.now(VIE).strftime("%Y-%m-%d")
+        if (open(stamp).read().strip() if os.path.exists(stamp) else "") != today and today <= MODELLTEST_BIS:
+            with open(stamp, "w") as fh:
+                fh.write(today)
+            run_modelltest()
