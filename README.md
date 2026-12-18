@@ -1,19 +1,22 @@
 # Willhaben E-Bike Roboter 🚲
 
-Läuft komplett in der Cloud (GitHub Actions), der Laptop kann aus sein.
+Läuft komplett in der Cloud (GitHub Actions), der Laptop kann aus sein. Home Assistant startet die Suche alle 30 Minuten
+(GitHub-Zeitplan stündlich als Reserve).
 
 **Was er macht**
-- Alle 10 Min: neue E-Bikes auf willhaben, nur Privatverkäufer, bis 1200 €, max. 170 km um 4493 Wolfern.
-  - Defekt / Unfall / Bastler → `data/defekt_unfall.csv`
-  - Bosch- oder Brose-Motor (Specialized), ab Baujahr 2019, bis 1200 € → Wert schätzen
-    - ≥30 % unter Wert → `data/deals.csv` + Bericht in `data/fahrraeder/` + automatisch auf die Watchlist
-    - ≥45 % unter Wert → Push aufs Handy (ntfy)
-- 3x täglich (6/12/18 Uhr): Watchlist prüfen (Preis, Beschreibung, Status: verfügbar/reserviert/verkauft/gelöscht) → `data/watchlist_log.csv`, `data/WATCHLIST.md`
+- Alle 30 Min: neue E-Bikes auf willhaben, nur Privatverkäufer, bis 1.500 €, max. 170 km um 4493 Wolfern.
+  - Defekt / Unfall / Bastler → `data/defekt_unfall.csv` + sofort Push
+  - Bosch-, Brose- oder Specialized-Motor, ab Modelljahr 2018 → Wert schätzen
+    - ≥25 % unter Wert (Deal) → sofort Push + automatisch auf die Watchlist
+    - ≥35 % unter Wert (Alarm) → sofort 🔥 Push
+- 1× täglich ab 18 Uhr: Merkliste übernehmen, Watchlist prüfen (nur was noch online ist), bewertete Räder beobachten
+  (Tracking), danach **ein** Abend-Push mit 💡-Hinweisen, Watchlist-Änderungen, „läuft morgen ab“ und neuen Merkliste-Rädern.
+
+**Bericht**: eine Datei, `data/BEWERTUNG.xlsx` (Vorgehensweise, Bewertung, Tracking, Watchlist, Defekt & Unfall, Aussortiert).
+Jeden Abend auch im Drive-Ordner „Willhaben E-Bike Check“.
 
 **Anzeige auf die Watchlist setzen**
 - In der ntfy-App den willhaben-Link an das Thema `wh-ebike-zzee721a6z-add` senden, oder
 - `data/watchlist.txt` auf GitHub bearbeiten (eine Zeile pro Link).
 
-**Wertschätzung**: Regelmodell (Bosch-Antriebslinie, Akku, Marke, Alter, Schaden) gemischt mit dem Median ähnlicher intakter Inserate auf willhaben. Nur ein Richtwert!
-
-Der Roboter liest nur öffentliche Seiten. Er kauft nichts und kontaktiert niemanden.
+Der Roboter liest nur öffentliche Seiten als Gast (Login nur für die eigene Merkliste). Er kauft nichts und kontaktiert niemanden.

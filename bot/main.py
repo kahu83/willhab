@@ -81,6 +81,42 @@ def push(title, msg, url=None, prio="high", tags="bike,moneybag"):
         print("ntfy failed:", e)
 
 
+ABEND = os.path.join(ROOT, ".abend.json")
+
+
+def digest(kind, line, url=None):
+    """Hannes 18.12.: 💡-Hinweise, Watchlist-Änderungen, Ablauf-Warnungen und neue Merkliste-Räder nicht sofort,
+    sondern gesammelt als ein Abend-Push (nach dem 18-Uhr-Slot)."""
+    print(f"[abend] {kind}: {line}")
+    if DRY:
+        return
+    items = load(ABEND, [])
+    items.append({"zeit": now(), "art": kind, "text": line, "url": url or ""})
+    save(ABEND, items[-200:])
+
+
+def send_digest():
+    items = load(ABEND, [])
+    if not items:
+        print("Abend-Push: nichts Neues")
+        return
+    order = ["💡 Hinweis", "Watchlist", "Läuft morgen ab", "Merkliste neu"]
+    groups = {}
+    for it in items:
+        groups.setdefault(it["art"], []).append(it)
+    lines = []
+    for k in sorted(groups, key=lambda k: order.index(k) if k in order else 9):
+        g = groups[k]
+        lines.append(f"{k} ({len(g)}):")
+        lines += [f"• {it['text']}" for it in g[:6]]
+        if len(g) > 6:
+            lines.append(f"  … und {len(g) - 6} weitere (Excel)")
+    first = next((it["url"] for it in items if it.get("url")), None)
+    push(f"🌙 Abendbericht: {len(items)} Meldungen", "\n".join(lines)[:3800], url=first, prio="default", tags="crescent_moon")
+    if not DRY:
+        save(ABEND, [])
+
+
 def eur(x):
     return "?" if x is None else f"{x:,.0f} €".replace(",", ".")
 
@@ -134,6 +170,8 @@ def deal_row(d, e, disc, y, odo, model_txt):
 
 
 def bike_report(d, est=None, note=""):
+    if os.environ.get("BIKE_REPORTS") != "1":  # Paket 4: nur noch BEWERTUNG.xlsx, keine Einzelberichte mehr
+        return
     os.makedirs(BIKES, exist_ok=True)
     path = os.path.join(BIKES, f"{d['id']}.md")
     lines = [f"# {d['title']}", "", f"- Link: {d['url']}", f"- Preis: {eur(d.get('price'))}",
@@ -310,34 +348,9 @@ def market_text(c):
 
 
 def write_bewertungen():
-    """data/BEWERTUNGEN.md: jedes geprüfte Rad mit Begründung bzw. Rechenweg zum Schätzwert."""
+    """Paket 4: einziger Bericht ist data/BEWERTUNG.xlsx (Vorgehen, Bewertung, Tracking, Watchlist, Defekt, Aussortiert).
+    BEWERTUNGEN.md entfällt – der Rechenweg steht im Excel (Spalte „Wie kommt der Wert zustande?“, Blatt 1)."""
     data = load(CHECKED, {})
-    rows = sorted(data.values(), key=lambda r: r.get("geprueft", ""), reverse=True)
-    rated = [r for r in rows if r.get("calc")]
-    out = [r for r in rows if not r.get("calc")]
-    L = ["# Bewertungsprotokoll – jedes geprüfte E-Bike", "",
-         f"Stand {now()} · {len(rows)} Räder geprüft · {len(rated)} mit Schätzwert · {len(out)} aussortiert", "",
-         "**Methode:** Neupreis (UVP aus Spezifikation, sonst geschätzt nach Motor/Marke/Akku) − Kaufrabatt je Modelljahr "
-         "→ Alterswertverlust (Restwert 0,75 × 0,87^(Alter−1)) → Privatverkauf −15 % → Kilometer (<2.000 +5 %, ≤7.000 ±0, "
-         "≤15.000 −7,5 %, darüber −15 %) → Bosch System 2 −5 % → Zustand/Schäden → Durchsicht −5 % = Formelwert. "
-         "Marktcheck: nur private, intakte Räder gleicher Marke, gleicher Radtyp und Motorklasse, Baujahr ±2; ab 8 Vergleichen "
-         "gilt Median × 0,9 als Marktwert – Obergrenze, und bei Markt ≥ 1,5 × Formel gibt es einen 💡-Hinweis. "
-         "Deal ab 25 %, Alarm ab 35 % unter Schätzwert. Details: BEWERTUNG.xlsx, Blatt 1.", "",
-         "## Räder mit Schätzwert (neueste zuerst)", ""]
-    for r in rated:
-        L += [f"### [{r['title']}]({r['url']}) – {_e(r.get('price'))} · {r['verdict']}", "",
-              f"Geprüft {r.get('geprueft')} · {r.get('ort') or '?'} ({r.get('entfernung_km') or '?'} km) · {r.get('zustand') or ''}"
-              + (" · **defekt/Unfall**" if r.get("defekt") else ""), ""]
-        L += explain_price(r) + [""]
-    L += ["## Aussortierte Räder (ohne Schätzwert, mit Grund)", "",
-          "| Geprüft | Anzeige | Preis | Grund | erkannt |", "|---|---|---|---|---|"]
-    for r in out:
-        v = r.get("vision") or {}
-        seen = " ".join(str(x) for x in (v.get("marke"), v.get("modell"), v.get("modelljahr"), v.get("motor_hersteller")) if x)
-        t = r["title"].replace("|", "/").replace("[", "(").replace("]", ")")[:60]
-        L.append(f"| {r.get('geprueft', '')[:16]} | [{t}]({r['url']}) | {_e(r.get('price'))} | {r.get('grund')} | {seen.replace('|', '/')} |")
-    with open(os.path.join(ROOT, "BEWERTUNGEN.md"), "w", encoding="utf-8") as f:
-        f.write("\n".join(L) + "\n")
     try:
         import excel_report
         excel_report.write(data, now(), os.environ.get("EXCEL_LAYOUT", EXCEL_LAYOUT))
@@ -402,7 +415,7 @@ def run_search():
 
     for ad_id in ([] if BACKFILL else poll_add_topic(state)):
         if add_to_watchlist(ad_id, "per ntfy"):
-            push("Watchlist ✅", f"Anzeige {ad_id} wird jetzt 3x täglich überwacht.", prio="low", tags="eyes")
+            push("Watchlist ✅", f"Anzeige {ad_id} wird jetzt 1× täglich (abends) überwacht.", prio="low", tags="eyes")
 
     new_ads = []
     if BACKFILL:
@@ -537,10 +550,12 @@ def run_search():
             bike_report(d, est, note=("Deal ≥25%. " + note).strip())
             add_to_watchlist(d["id"], f"Deal {round(disc * 100)}%: {d['title'][:40]}")
         if hint:
-            push("💡 Könnte interessant sein",
-                 f"{model_txt or d['title']}\n{eur(d['price'])} · Formel {eur(est['value'])}, aber {est['comparables']} "
-                 f"vergleichbare Privatangebote im Median {eur(est['comparable_median'])}\n"
-                 f"Bj {y} · {d['km']} km entfernt – bitte selbst ansehen", url=d["url"], prio="default", tags="bulb")
+            digest("💡 Hinweis", f"{(model_txt or d['title'])[:45]} {eur(d['price'])} (Markt {eur(est['comparable_median'])}, "
+                                 f"{est['comparables']} Vergl.) {d['url']}", d["url"])
+        if DEAL <= disc < ALERT:
+            push(f"Deal: {round(disc * 100)}% unter Wert",
+                 f"{model_txt or d['title']}\n{eur(d['price'])} statt ~{eur(est['value'])} · {d['km']} km entfernt · Bj {y}",
+                 url=d["url"], prio="default", tags="moneybag")
         if disc >= ALERT:
             stats["alert"] += 1
             push(f"🔥 {round(disc * 100)}% unter Wert!",
@@ -565,11 +580,14 @@ def run_search():
 def run_watch():
     wstate = load(os.path.join(ROOT, ".watch_state.json"), {})
     ids = watchlist_ids()
+    # Hannes 18.12.: nur Anzeigen prüfen, die noch online sind (verkauft/gelöscht = fertig)
+    done_ = [i for i in ids if (wstate.get(i) or {}).get("status") in ("geloescht", "verkauft")]
+    ids = [i for i in ids if i not in done_]
     # least recently checked first, so a run cut short by rate limits resumes next time
     ids.sort(key=lambda i: (wstate.get(i) or {}).get("checked", ""))
     deadline = time.time() + 60 * int(os.environ.get("WATCH_MAX_MIN", "20"))
     fails = 0
-    print(f"{now()}: prüfe {len(ids)} Watchlist-Anzeigen")
+    print(f"{now()}: prüfe {len(ids)} Watchlist-Anzeigen ({len(done_)} offline/verkauft übersprungen)")
     try:
         _watch_loop(ids, wstate, deadline, fails)
     finally:
@@ -623,16 +641,17 @@ def _watch_loop(ids, wstate, deadline, fails):
             append_csv("watchlist_log.csv", ["zeit", "id", "titel", "änderung", "alt", "neu", "link"],
                        [now(), ad_id, cur["title"], what, a, b, d.get("url", "")])
             print(f"  {ad_id} {what}: {a} -> {b}")
-        if changes and d.get("status") != "geloescht":
-            note = "; ".join(f"{w}: {a} → {b}" for w, a, b in changes)
-            bike_report({**d, "id": ad_id}, note=f"Letzte Änderung {now()}: {note}")
+        real = [c for c in changes if c[0] in ("Preis", "Status")]
+        if real and old is not None:
+            st_ = {"geloescht": "offline", "verfuegbar": "verfügbar", "verkauft": "verkauft"}
+            digest("Watchlist", f"{cur['title'][:45]}: " + "; ".join(
+                f"{w} {st_.get(a, a)} → {st_.get(b, b)}" for w, a, b in real), cur["url"])
         # push once when the ad runs out tomorrow (Vienna date)
         end = parse_dt(cur["ablauf"])
         tomorrow = (datetime.now(VIE) + timedelta(days=1)).date()
         if end and cur["status"] not in ("geloescht", "verkauft") and end.astimezone(VIE).date() == tomorrow \
                 and cur["expiry_pushed"] != cur["ablauf"]:
-            push("⏳ Anzeige läuft morgen ab", f"{cur['title'][:60]}\n{eur(cur['price'])} · endet {end.astimezone(VIE):%d.%m. %H:%M}\n{cur['url']}",
-                 url=cur["url"], prio="default", tags="hourglass")
+            digest("Läuft morgen ab", f"{cur['title'][:45]} {eur(cur['price'])} · endet {end.astimezone(VIE):%d.%m. %H:%M}", cur["url"])
             cur["expiry_pushed"] = cur["ablauf"]
         wstate[ad_id] = cur
 
@@ -652,20 +671,10 @@ def fmt_date(v):
 
 
 def write_overview(wstate):
-    lines = ["# Watchlist – aktueller Stand", "", f"Stand: {now()}", "",
-             "| ID | Titel | Preis | Laufleistung | Status | Online seit | Läuft ab | Kategorie |",
-             "|---|---|---|---|---|---|---|---|"]
-    ids = watchlist_ids()
-    for k, v in wstate.items():
-        if k in ids:
-            lines.append(f"| [{k}](fahrraeder/{k}.md) | {v.get('title', '')[:50]} | {eur(v.get('price'))} | "
-                         f"{str(v.get('mileage')) + ' km' if v.get('mileage') else '?'} | {v.get('status')} | "
-                         f"{fmt_date(v.get('online_seit'))} | {fmt_date(v.get('ablauf'))} | {v.get('kategorie') or ''} |")
-    with open(os.path.join(ROOT, "WATCHLIST.md"), "w", encoding="utf-8") as f:
-        f.write("\n".join(lines) + "\n")
-    write_watchlist_html(wstate, ids)
-    write_watchlist_xlsx(wstate, ids)
-    write_watchlist_json(wstate, ids)
+    """Paket 4: Watchlist steht jetzt in BEWERTUNG.xlsx (Blatt Watchlist). watchlist_view.json bleibt
+    (Wächter prüft den Stand, sortierbare Seite)."""
+    write_watchlist_json(wstate, watchlist_ids())
+    write_bewertungen()
 
 
 STATUS_STYLE = {"verfuegbar": ("verfügbar", "#1f6f54", "#e3f2ec"), "reserviert": ("reserviert", "#8a6100", "#fdf5dd"),
@@ -709,9 +718,7 @@ def run_thumbs():
             ensure_thumb(k, v["image"])
             time.sleep(0.5)
     print("thumbs:", len(os.listdir(THUMBS)) if os.path.isdir(THUMBS) else 0)
-    write_watchlist_html(st)
-    write_watchlist_xlsx(st)
-    write_watchlist_json(st)
+    write_overview(st)
 
 
 
@@ -722,143 +729,6 @@ def _watch_log():
         for r in csv.DictReader(open(path, encoding="utf-8"), delimiter=";"):
             out.setdefault(r["id"], []).append(r)
     return out
-
-
-def write_watchlist_html(wstate, ids=None):
-    """Document-style watchlist (one card per ad: photo, facts, change history) -> data/WATCHLIST.html.
-    Uploaded to Google Drive as a Google Doc by the evening task."""
-    from html import escape as h
-    ids = ids or watchlist_ids()
-    log = _watch_log()
-    rank = {"verfuegbar": 0, "reserviert": 1, "verkauft": 2, "geloescht": 3}
-    items = [(k, wstate[k]) for k in ids if k in wstate]
-    cutoff = (datetime.now(VIE) - timedelta(hours=24)).strftime("%Y-%m-%d %H:%M")
-    fresh = {k for k, rows in log.items() if any(r.get("änderung") == "Status" and r.get("zeit", "") >= cutoff for r in rows)}
-    # freshly changed status first (24 h), then available ... offline at the bottom
-    items.sort(key=lambda kv: (0 if kv[0] in fresh else 1, rank.get(kv[1].get("status"), 4), kv[1].get("ablauf") or "9999"))
-    n = {s: sum(1 for _, v in items if v.get("status") == s) for s in rank}
-    soon = [v for _, v in items if v.get("status") == "verfuegbar" and parse_dt(v.get("ablauf"))
-            and (parse_dt(v.get("ablauf")).astimezone(VIE).date() - datetime.now(VIE).date()).days in (0, 1, 2)]
-    out = [f"<html><head><meta charset='utf-8'><title>Watchlist</title></head>"
-           f"<body style='font-family:Arial,sans-serif;color:#1d2420'>",
-           "<h1 style='color:#1f6f54'>🚲 Meine willhaben-Watchlist</h1>",
-           f"<p style='color:#5f6a63'>Stand {now()} · {len(items)} Anzeigen · {n['verfuegbar']} verfügbar · "
-           f"{n['reserviert']} reserviert · {n['verkauft']} verkauft · {n['geloescht']} offline</p>"]
-    if soon:
-        out.append("<p style='background:#fff1e8;padding:8px'><b>⏳ Läuft bald ab:</b> " +
-                   ", ".join(f"{h(v.get('title', '')[:40])} ({fmt_date(v.get('ablauf'))})" for v in soon) + "</p>")
-    for k, v in items:
-        lab, fg, bg = STATUS_STYLE.get(v.get("status"), (v.get("status") or "?", "#333", "#eee"))
-        url = v.get("url") or f"https://www.willhaben.at/iad/object?adId={k}"
-        src = _thumb_src(k)
-        img = (f"<a href='{h(url)}'><img src='{src}' width='160' height='120'></a>") if src else "<i>kein Foto</i>"
-        changes = [r for r in log.get(k, []) if r.get("änderung") != "neu überwacht"]
-        hist = "".join(f"<tr><td></td><td style='color:#c2410c;font-size:13px'>↳ {h(r['zeit'])}: "
-                       f"<b>{h(r['änderung'])}</b> {h(r['alt'])} → {h(r['neu'])}</td></tr>" for r in changes)
-        out.append(
-            "<table style='width:100%;border-collapse:collapse;margin:14px 0;border-bottom:1px solid #dde1dc"
-            + (";background:#fff4c2" if k in fresh else "") + "'>"
-            + (f"<tr><td colspan='2' style='background:#f5c518;color:#1d2420;font-weight:bold;padding:4px 8px'>"
-               f"🆕 Status geändert: {h(STATUS_STYLE.get(v.get('status'), (v.get('status') or '?',))[0])}</td></tr>" if k in fresh else "")
-            + f"<tr><td style='width:170px;vertical-align:top;padding:6px'>{img}</td>"
-            "<td style='vertical-align:top;padding:6px'>"
-            f"<a href='{h(url)}' style='font-size:16px;font-weight:bold;color:#1d2420'>{h(v.get('title') or '(nicht mehr abrufbar)')}</a><br>"
-            f"<span style='font-size:18px;font-weight:bold'>{eur(v.get('price'))}</span> &nbsp; "
-            f"<span style='background:{bg};color:{fg};padding:2px 8px;font-size:12px'>{lab}</span><br>"
-            f"<span style='color:#5f6a63;font-size:13px'>{h(v.get('kategorie') or '')}</span><br>"
-            f"<span style='font-size:13px'>Online seit <b>{fmt_date(v.get('online_seit'))}</b> · "
-            f"läuft ab <b>{fmt_date(v.get('ablauf'))}</b> · überwacht seit <b>{h((v.get('since') or '')[:10]) or '–'}</b>"
-            + (f" · {v['mileage']:,} km".replace(",", ".") if v.get("mileage") else "") + "</span>"
-            "</td></tr>" + hist + "</table>")
-    out.append("</body></html>")
-    with open(os.path.join(ROOT, "WATCHLIST.html"), "w", encoding="utf-8") as f:
-        f.write("\n".join(out).encode("ascii", "xmlcharrefreplace").decode())  # entities: Google Docs import breaks raw emoji
-
-
-RAW_THUMB = "https://raw.githubusercontent.com/kahu83/willhab/main/data/thumbs/{}.jpg"
-
-
-def write_watchlist_xlsx(wstate, ids=None):
-    """Sortable watchlist table in document style -> data/WATCHLIST.xlsx (becomes a Google Sheet in Drive).
-    Photos via IMAGE() from the public repo, status changes as lines in the last column (rows stay sortable)."""
-    try:
-        from openpyxl import Workbook
-        from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
-    except ImportError:
-        print("openpyxl fehlt - keine WATCHLIST.xlsx"); return
-    ids = ids or watchlist_ids()
-    log = _watch_log()
-    rank = {"verfuegbar": 0, "reserviert": 1, "verkauft": 2, "geloescht": 3}
-    cutoff = (datetime.now(VIE) - timedelta(hours=24)).strftime("%Y-%m-%d %H:%M")
-    fresh = {k for k, rows in log.items() if any(r.get("änderung") == "Status" and r.get("zeit", "") >= cutoff for r in rows)}
-    items = [(k, wstate[k]) for k in ids if k in wstate]
-    items.sort(key=lambda kv: (0 if kv[0] in fresh else 1, rank.get(kv[1].get("status"), 4), kv[1].get("ablauf") or "9999"))
-
-    def day(v):
-        d = parse_dt(v)
-        if not d and v:
-            try:
-                d = datetime.strptime(v[:16], "%Y-%m-%d %H:%M").replace(tzinfo=VIE)
-            except ValueError:
-                d = None
-        if d and d.year > datetime.now().year + 2:  # dealer ads: no real end date
-            d = None
-        return d.astimezone(VIE).replace(tzinfo=None, hour=0, minute=0, second=0, microsecond=0) if d else None
-
-    wb = Workbook(); ws = wb.active; ws.title = "Watchlist"
-    ws.sheet_view.showGridLines = False
-    green, grey, line = "1F6F54", "5F6A63", Side(style="thin", color="DDE1DC")
-    ws["B1"] = "Meine willhaben-Watchlist"; ws["B1"].font = Font(name="Arial", size=20, bold=True, color=green)
-    n = {s: sum(1 for _, v in items if v.get("status") == s) for s in rank}
-    ws["B2"] = (f"Stand {now()} · {len(items)} Anzeigen · {n['verfuegbar']} verfügbar · {n['reserviert']} reserviert · "
-                f"{n['verkauft']} verkauft · {n['geloescht']} offline · gelb = Status in den letzten 24 h geändert · "
-                "Sortieren: Pfeil im Spaltenkopf")
-    ws["B2"].font = Font(name="Arial", size=10, color=grey)
-    head = ["Foto", "Artikel", "Preis", "Status", "Kategorie", "Restlaufzeit (Tage)", "Läuft ab", "Online seit",
-            "Beobachtet seit", "km", "Änderungen"]
-    widths = [22, 46, 11, 19, 30, 12, 12, 12, 13, 9, 46]
-    H = 4
-    for c, (t, w) in enumerate(zip(head, widths), 1):
-        cell = ws.cell(H, c, t)
-        cell.font = Font(name="Arial", size=10, bold=True, color="FFFFFF")
-        cell.fill = PatternFill("solid", fgColor=green)
-        cell.alignment = Alignment(vertical="center", horizontal="center", wrap_text=True)
-        ws.column_dimensions[chr(64 + c)].width = w
-    ws.row_dimensions[H].height = 30
-    for i, (k, v) in enumerate(items):
-        r = H + 1 + i
-        st = v.get("status")
-        url = v.get("url") or f"https://www.willhaben.at/iad/object?adId={k}"
-        title = (v.get("title") or "(nicht mehr abrufbar)").replace('"', "'")
-        changes = [r_ for r_ in log.get(k, []) if r_.get("änderung") != "neu überwacht"]
-        vals = [f'=_xlfn.IMAGE("{RAW_THUMB.format(k)}")' if os.path.exists(os.path.join(THUMBS, f"{k}.jpg")) else "",
-                f'=HYPERLINK("{url}","{title[:120]}")', v.get("price"), STATUS_STYLE.get(st, (st or "?",))[0],
-                v.get("kategorie") or "", f'=IF(G{r}="","",MAX(0,G{r}-TODAY()))', day(v.get("ablauf")),
-                day(v.get("online_seit")), day(v.get("since")), v.get("mileage") or None,
-                "\n".join(f"↳ {c['zeit'][5:16]}: {c['änderung']} {c['alt']} → {c['neu']}" for c in changes)]
-        fill = PatternFill("solid", fgColor="FFF4C2") if k in fresh else None
-        for c, val_ in enumerate(vals, 1):
-            cell = ws.cell(r, c, val_)
-            cell.font = Font(name="Arial", size=10, color=grey if st in ("verkauft", "geloescht") else "1D2420",
-                             bold=c == 2, underline="single" if c == 2 else None)
-            cell.alignment = Alignment(vertical="center", wrap_text=c in (2, 5, 11), horizontal="center" if c in (4, 6, 7, 8, 9, 10) else None)
-            cell.border = Border(bottom=line)
-            if fill:
-                cell.fill = fill
-        ws.cell(r, 3).number_format = '#,##0 "€"'
-        for c in (7, 8, 9):
-            ws.cell(r, c).number_format = "DD.MM.YYYY"
-        ws.cell(r, 10).number_format = "#,##0"
-        sty = STATUS_STYLE.get(st)
-        if sty:
-            ws.cell(r, 4).font = Font(name="Arial", size=10, bold=True, color=sty[1][1:])
-            if not fill:
-                ws.cell(r, 4).fill = PatternFill("solid", fgColor=sty[2][1:])
-        ws.row_dimensions[r].height = 80
-    ws.auto_filter.ref = f"A{H}:K{H + len(items)}"
-    ws.freeze_panes = f"C{H + 1}"
-    wb.save(os.path.join(ROOT, "WATCHLIST.xlsx"))
-
 
 
 def write_watchlist_json(wstate, ids=None):
@@ -1206,15 +1076,19 @@ def run_merkliste():
                 return eur(float(str(p).replace(",", ".")))
             except ValueError:
                 return "?"
-        lines = [f"• {t} ({pr(p)})" for _, t, p in new[:8]]
-        if len(new) > 8:
-            lines.append(f"… und {len(new) - 8} weitere")
-        push(f"Merkliste: {len(new)} neu auf der Watchlist", "\n".join(lines),
-             url=f"{wh.BASE}/iad/object?adId={new[0][0]}", prio="default", tags="star")
+        for ad_id, t, p in new:
+            digest("Merkliste neu", f"{t[:50]} ({pr(p)})", f"{wh.BASE}/iad/object?adId={ad_id}")
 
 
 if __name__ == "__main__":
     os.makedirs(ROOT, exist_ok=True)
+    # Paket 4: alte Berichte entfernen (einziger Bericht = BEWERTUNG.xlsx); der Workflow committet die Löschung mit
+    import shutil
+    for old in ("BEWERTUNGEN.md", "WATCHLIST.html", "WATCHLIST.md", "WATCHLIST.xlsx"):
+        if os.path.exists(os.path.join(ROOT, old)):
+            os.remove(os.path.join(ROOT, old))
+    if os.environ.get("BIKE_REPORTS") != "1":
+        shutil.rmtree(BIKES, ignore_errors=True)
     cmd = sys.argv[1] if len(sys.argv) > 1 else "search"
     if cmd == "recheck":
         BACKFILL = True
@@ -1245,11 +1119,13 @@ if __name__ == "__main__":
 
     if need_slot and cmd == "watch":
         slot_jobs(with_watch=False)  # watch selbst läuft gleich im Dispatch
-    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "bewertungen": write_bewertungen, "revalue": run_revalue, "modelltest": run_modelltest, "tracking": run_tracking, "merkliste": run_merkliste,
+    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "bewertungen": write_bewertungen, "revalue": run_revalue, "modelltest": run_modelltest, "tracking": run_tracking, "merkliste": run_merkliste, "abend": send_digest,
      "ping": lambda: push("Willhaben-Roboter 🚲", "Test: Hier kommen deine Schnäppchen-Alarme (≥35% unter Wert) an!",
                           tags="tada")}[cmd]()
     if need_slot and cmd == "search":
         slot_jobs(with_watch=True)
+    if need_slot and cmd in ("search", "watch"):
+        send_digest()  # ein Abend-Push mit allem Gesammelten
     # Modellvergleich einmal täglich ab 19 Uhr Wien im ersten Suchlauf (GitHubs eigener Zeitplan ist unzuverlässig)
     if cmd == "search" and not BACKFILL and datetime.now(VIE).hour >= 19:
         stamp = os.path.join(ROOT, ".modelltest_stamp")
