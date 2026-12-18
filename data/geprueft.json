@@ -30245,5 +30245,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "861377612": {
+  "id": "861377612",
+  "erfasst": "2026-12-18 07:35",
+  "geprueft": "2026-12-18 07:35",
+  "title": "Prophete Trio E-Trekkingrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/prophete-trio-e-trekkingrad-861377612/",
+  "price": 450.0,
+  "entfernung_km": 67.1,
+  "ort": "Ruprechtshofen",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-18",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-/Specialized-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Prophete",
+   "modell": "Trio E-Trekkingrad",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 461,
+   "uvp_eur": null,
+   "laufleistung_km": 2500,
+   "schaeden": "Keine sichtbaren Schäden am Akku; Gesamtzustand auf den Fotos unauffällig, Details nicht erkennbar",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Trio-Heckmotor (ca. 250 W, 36 V) laut Herstellerangaben, Akku-Typ von den Fotos bestätigt; Laufleistung 2.500 km ist Verkäuferangabe und durch den Display-Reset auf 360 km nicht belegt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
