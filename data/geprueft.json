@@ -30565,5 +30565,43 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1480309522": {
+  "id": "1480309522",
+  "erfasst": "2026-12-18 08:30",
+  "geprueft": "2026-12-18 08:30",
+  "title": "E BIkes FAHRRAD",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bikes-fahrrad-1480309522/",
+  "price": 599.0,
+  "entfernung_km": 101.4,
+  "ort": "Salzburg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-18",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-/Specialized-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "unbekannt",
+   "modell": "unbekannt",
+   "modelljahr": null,
+   "motor_hersteller": "unbekannt",
+   "bosch_linie": null,
+   "akku_wh": null,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Foto",
+   "notiz": "Rahmenschriftzug nur teilweise lesbar, Motor und Akku nicht sichtbar, keine passende Spezifikation gefunden; Angaben wie 'AKKU GUT' sind nicht überprüfbar."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
  }
 }
