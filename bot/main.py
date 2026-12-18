@@ -890,6 +890,89 @@ def run_visiontest():
         print(f"RESULT|{ad_id}|{d['price']}|{json.dumps(v, ensure_ascii=False)}|{est and est['value']}")
 
 
+MODELLTEST_BIS = os.environ.get("MODELLTEST_BIS", "2026-12-25")  # Hannes 18.12.: eine Woche täglich
+MODELLTEST_N = int(os.environ.get("MODELLTEST_N", "10"))
+MODELLTEST_CSV = "modellvergleich.csv"
+MODELLTEST_MD = os.path.join(ROOT, "MODELLVERGLEICH.md")
+SONNET = "claude-sonnet-5-5"
+
+
+def _short(v):
+    if not v:
+        return "–"
+    motor = " ".join(x for x in (v.get("motor_hersteller"), v.get("bosch_linie")) if x)
+    return (f"{v.get('marke') or '?'} {v.get('modell') or '?'}, Bj. {v.get('modelljahr') or '?'}, {motor or '?'}, "
+            f"UVP {eur(v.get('uvp_eur'))}, {v.get('laufleistung_km') or '?'} km")
+
+
+def run_modelltest():
+    """Täglicher Vergleich (bis MODELLTEST_BIS): Fotoprüfungen der letzten 24 h von Haiku nochmal mit Sonnet,
+    Opus beurteilt beide. Schreibt data/modellvergleich.csv + data/MODELLVERGLEICH.md, kurzer Push."""
+    today = datetime.now(VIE).strftime("%Y-%m-%d")
+    if today > MODELLTEST_BIS:
+        print("Modellvergleich beendet am", MODELLTEST_BIS)
+        return
+    if not vision.enabled():
+        print("kein API-Schlüssel")
+        return
+    data = load(CHECKED, {})
+    done = {r.split(";")[1] for r in open(os.path.join(ROOT, MODELLTEST_CSV), encoding="utf-8").read().splitlines()[1:]} \
+        if os.path.exists(os.path.join(ROOT, MODELLTEST_CSV)) else set()
+    since = (datetime.now(VIE) - timedelta(hours=24)).strftime("%Y-%m-%d %H:%M")
+    cands = [r for r in data.values() if r.get("vision") and (r.get("geprueft") or "") >= since and r["id"] not in done]
+    cands.sort(key=lambda r: (r.get("verdict") == "aussortiert", r.get("geprueft", "")))  # bewertete zuerst
+    cands = cands[:MODELLTEST_N]
+    print(f"Modellvergleich {today}: {len(cands)} Räder")
+    stats = {"A": 0, "B": 0, "gleich": 0}
+    lines = []
+    for r in cands:
+        d = wh.detail(r["id"])
+        time.sleep(1)
+        if d.get("status") == "geloescht":
+            continue
+        a = r["vision"]  # Haiku, aus der Suche
+        b = vision.analyze(d, model=SONNET)
+        if not b:
+            continue
+        j = vision.judge(d, a, b) or {}
+        full = f"{d['title']}\n{d['description']}"
+        def val_of(v):
+            try:
+                return val.rule_value(full, v.get("modelljahr"), d.get("zustand", ""), new_price=v.get("uvp_eur"),
+                                      mileage=v.get("laufleistung_km")).get("value")
+            except Exception as e:  # noqa: BLE001
+                print("rule_value:", e)
+                return None
+        wa, wb = val_of(a), val_of(b)
+        sieger = j.get("sieger", "?")
+        stats[sieger] = stats.get(sieger, 0) + 1
+        f = j.get("felder") or {}
+        append_csv(MODELLTEST_CSV, ["datum", "id", "titel", "preis", "haiku", "sonnet", "wert_haiku", "wert_sonnet",
+                                    "sieger", "modell", "modelljahr", "motor", "uvp", "laufleistung", "preisrelevant",
+                                    "opus_kommentar", "tokens_sonnet", "tokens_opus"],
+                   [today, r["id"], d["title"], d["price"], _short(a), _short(b), wa, wb,
+                    {"A": "Haiku", "B": "Sonnet"}.get(sieger, sieger), f.get("modell"), f.get("modelljahr"), f.get("motor"),
+                    f.get("uvp"), f.get("laufleistung"), j.get("preisrelevant"), j.get("kommentar"),
+                    b.get("_tokens"), j.get("_tokens")])
+        name = lambda x: {"A": "Haiku", "B": "Sonnet", None: "?"}.get(x, x)
+        lines += [f"### [{d['title']}]({d['url']}) – {eur(d['price'])}",
+                  f"- **Haiku:** {_short(a)} → Formelwert {eur(wa)}",
+                  f"- **Sonnet:** {_short(b)} → Formelwert {eur(wb)}",
+                  f"- **Opus:** Sieger **{name(sieger)}** · Modell {name(f.get('modell'))}, Jahr {name(f.get('modelljahr'))}, "
+                  f"Motor {name(f.get('motor'))}, UVP {name(f.get('uvp'))} · preisrelevant: {j.get('preisrelevant', '?')}",
+                  f"- {j.get('kommentar', '')}", ""]
+    if not lines:
+        return
+    old = open(MODELLTEST_MD, encoding="utf-8").read() if os.path.exists(MODELLTEST_MD) else \
+        "# Modellvergleich Haiku vs. Sonnet (Opus urteilt)\n\nTäglich bis zu 10 Fotoprüfungen, bis " + MODELLTEST_BIS + ".\n\n"
+    head, _, rest = old.partition("\n## ")
+    block = f"## {today}: Haiku {stats['A']} · Sonnet {stats['B']} · gleich {stats.get('gleich', 0)}\n\n" + "\n".join(lines)
+    with open(MODELLTEST_MD, "w", encoding="utf-8") as fh:
+        fh.write(head.rstrip() + "\n\n" + block + ("\n## " + rest if rest else ""))
+    push("Modellvergleich 🤖", f"Heute {sum(stats.values())} Räder: Haiku {stats['A']}, Sonnet {stats['B']}, gleich {stats.get('gleich', 0)}",
+         url="https://github.com/kahu83/willhab/blob/main/data/MODELLVERGLEICH.md", prio="low", tags="robot")
+
+
 def run_batch():
     """One-off: photo recognition on up to BATCH_N current listings (ignores the daily cap)."""
     from concurrent.futures import ThreadPoolExecutor
@@ -984,6 +1067,14 @@ if __name__ == "__main__":
     if cmd == "recheck":
         BACKFILL = True
         cmd = "search"
-    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "bewertungen": write_bewertungen, "revalue": run_revalue,
+    {"search": run_search, "watch": run_watch, "visiontest": run_visiontest, "batch": run_batch, "odo": run_odo, "thumbs": run_thumbs, "bewertungen": write_bewertungen, "revalue": run_revalue, "modelltest": run_modelltest,
      "ping": lambda: push("Willhaben-Roboter 🚲", "Test: Hier kommen deine Schnäppchen-Alarme (≥45% unter Wert) an!",
                           tags="tada")}[cmd]()
+    # Modellvergleich einmal täglich ab 19 Uhr Wien im ersten Suchlauf (GitHubs eigener Zeitplan ist unzuverlässig)
+    if cmd == "search" and not BACKFILL and datetime.now(VIE).hour >= 19:
+        stamp = os.path.join(ROOT, ".modelltest_stamp")
+        today = datetime.now(VIE).strftime("%Y-%m-%d")
+        if (open(stamp).read().strip() if os.path.exists(stamp) else "") != today and today <= MODELLTEST_BIS:
+            with open(stamp, "w") as fh:
+                fh.write(today)
+            run_modelltest()
