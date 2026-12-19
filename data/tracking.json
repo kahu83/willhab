@@ -1547,5 +1547,30 @@
   "bild": "fff9c3839ff00103",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "1022748227": {
+  "id": "1022748227",
+  "titel": "QWIC Premium E-Bike 756Wh | Brose 90Nm | Modell 2022 | 3.800 km | GPS",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/qwic-premium-e-bike-756wh-brose-90nm-modell-2022-3-800-km-gps-1022748227/",
+  "erfasst": "2026-12-19",
+  "online_seit": "2026-12-19",
+  "online_seit_original": "2026-12-19",
+  "preise": [
+   {
+    "datum": "2026-12-19",
+    "preis": 1350.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-19",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-19",
+  "ablauf": "",
+  "bild": "ffffe7f38b070080",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
