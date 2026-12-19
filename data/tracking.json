@@ -1522,5 +1522,30 @@
   "bild": "00000050f8ffffff",
   "wieder_eingestellt_von": "1709886261",
   "wieder_eingestellt_als": ""
+ },
+ "1946730036": {
+  "id": "1946730036",
+  "titel": "Tour de Suisse E-Bike, Modell Broadway mit Bosch Nyon 8Gb Navi",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/tour-de-suisse-e-bike-modell-broadway-mit-bosch-nyon-8gb-navi-1946730036/",
+  "erfasst": "2026-12-19",
+  "online_seit": "2026-12-19",
+  "online_seit_original": "2026-12-19",
+  "preise": [
+   {
+    "datum": "2026-12-19",
+    "preis": 1449.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-19",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-19",
+  "ablauf": "",
+  "bild": "fff9c3839ff00103",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
