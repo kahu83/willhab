@@ -490,14 +490,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-18",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-19",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-18",
   "ablauf": "",
   "bild": "00080000d0ffffff",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1383482572"
  },
  "1581190703": {
   "id": "1581190703",
@@ -1492,6 +1492,35 @@
   "ablauf": "",
   "bild": "000000c1fbdffbf9",
   "wieder_eingestellt_von": "1235052957",
+  "wieder_eingestellt_als": ""
+ },
+ "1383482572": {
+  "id": "1383482572",
+  "titel": "E bike + Zusatzakku",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-zusatzakku-1383482572/",
+  "erfasst": "2026-12-19",
+  "online_seit": "2026-12-19",
+  "online_seit_original": "2026-12-11",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 495.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-19",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-19",
+  "ablauf": "",
+  "bild": "00000050f8ffffff",
+  "wieder_eingestellt_von": "1709886261",
   "wieder_eingestellt_als": ""
  }
 }
