@@ -15,14 +15,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-18",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-19",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-18",
   "ablauf": "",
   "bild": "00000020f7f7ffff",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1235052957"
  },
  "923609546": {
   "id": "923609546",
@@ -1272,6 +1272,35 @@
   "ablauf": "",
   "bild": "e1e1e1e1e0c0e0e0",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1235052957": {
+  "id": "1235052957",
+  "titel": "Mondraker E-Bike Play 24",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mondraker-e-bike-play-24-1235052957/",
+  "erfasst": "2026-12-19",
+  "online_seit": "2026-12-19",
+  "online_seit_original": "2026-12-18",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 999.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 1500.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-19",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-19",
+  "ablauf": "",
+  "bild": "00000081ffffffff",
+  "wieder_eingestellt_von": "1305647805",
   "wieder_eingestellt_als": ""
  }
 }
