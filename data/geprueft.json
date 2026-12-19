@@ -469,31 +469,6 @@
   "rabatt_pct": 16,
   "thumb": true
  },
- "806936808": {
-  "id": "806936808",
-  "erfasst": "2026-12-04 16:41",
-  "geprueft": "2026-12-04 16:41",
-  "title": "Giant Talon E+ 2 29 - 2022 - Größe S - Blau",
-  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/giant-talon-e-2-29-2022-groesse-s-blau-806936808/",
-  "price": 950.0,
-  "entfernung_km": 146.5,
-  "ort": "Klosterneuburg",
-  "zustand": "Gebraucht",
-  "online_seit": "2026-12-04",
-  "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "aussortiert",
-  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
-  "defekt": false,
-  "jahr": 2022,
-  "jahr_quelle": "Text",
-  "laufleistung_km": null,
-  "motor_text": "",
-  "vision": null,
-  "calc": null,
-  "zustand_notizen": [],
-  "rabatt_pct": null,
-  "thumb": true
- },
  "1873212964": {
   "id": "1873212964",
   "erfasst": "2026-12-04 17:18",
@@ -32227,6 +32202,188 @@
   "calc": null,
   "zustand_notizen": [],
   "rabatt_pct": null,
+  "thumb": true
+ },
+ "2122821733": {
+  "id": "2122821733",
+  "erfasst": "2026-12-19 09:30",
+  "geprueft": "2026-12-19 09:30",
+  "title": "E-Fahrrad Neu!",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-fahrrad-neu-2122821733/",
+  "price": 500.0,
+  "entfernung_km": 105.2,
+  "ort": "Hallein",
+  "zustand": "Neu",
+  "online_seit": "2026-12-19",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-/Specialized-Motor erkennbar",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Doc Green",
+   "modell": "Citybike 28\" (vermutlich; alternativ Trekkingbike 28\")",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 540,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "",
+   "sicherheit": "niedrig",
+   "quelle": "Spezifikation",
+   "notiz": "Motor laut Herstellerangabe VINKA RH30 Hinterradmotor 250 W (powered by GRUNDIG), Akku 540 Wh; Fotos zeigen aber einen Gepäckträger-Akku und kein Display, daher Modell und Akkuangabe nicht sicher, Laufleistung im Inserat fehlt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
+ },
+ "966717863": {
+  "id": "966717863",
+  "erfasst": "2026-12-19 09:30",
+  "geprueft": "2026-12-19 09:30",
+  "title": "Ktm E bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-966717863/",
+  "price": 650.0,
+  "entfernung_km": 95.1,
+  "ort": "Eugendorf",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-19",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "Alarm ≥35%",
+  "grund": "49 % unter Schätzwert",
+  "defekt": false,
+  "jahr": 2020,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": 1683,
+  "motor_text": "",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Macina Cross 610",
+   "modelljahr": 2020,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": 625,
+   "uvp_eur": 3599,
+   "laufleistung_km": 1683,
+   "schaeden": "keine klar sichtbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell per Kiox-Display, Motorgehäuse und Team-Kiox-Vorbau wahrscheinlich Macina Cross 610 (2020), der Verkäufer nennt jedoch 300 Wh, was nicht zur Spezifikation passt."
+  },
+  "calc": {
+   "mileage": 1683,
+   "drive": "Performance Line CX",
+   "brand": "ktm",
+   "battery_wh": 625,
+   "age": 6,
+   "year": 2020,
+   "uvp": 3599,
+   "uvp_quelle": "Spezifikation",
+   "kaufrabatt_pct": 5,
+   "strassenpreis": 3419,
+   "altersabschlag_pct": 53,
+   "haendlerwert": 1597,
+   "privatabschlag_pct": 15,
+   "km_abschlag_pct": 5.0,
+   "system_abschlag_pct": -5,
+   "service_pct": 5,
+   "servicekosten": 68,
+   "intact_value": 1358,
+   "condition_factor": 1.0,
+   "value": 1286,
+   "formelwert": 1286,
+   "comparables": 13,
+   "comparable_median": 1485,
+   "gedeckelt": false,
+   "vergleiche": [
+    {
+     "preis": 940.0,
+     "titel": "KTM MACINA CROSS XT 11 CX5 E-BIKE",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-970177709/"
+    },
+    {
+     "preis": 1350.0,
+     "titel": "KTM Macina Cross zu verkaufen",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-zu-verkaufen-1060870063/"
+    },
+    {
+     "preis": 1450.0,
+     "titel": "KTM Macina Cross XT 11 CX5 E-Bike (RH 56 cm) - Top Zustand, wenig km, ",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-rh-56-cm-top-zustand-wenig-km-grosses-service-inkl-neuteilen-880836204/"
+    },
+    {
+     "preis": 1500.0,
+     "titel": "KTM Macina Scout 271",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-scout-271-1548795915/"
+    },
+    {
+     "preis": 1550.0,
+     "titel": "KTM Macina pro Cross 10",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-pro-cross-10-1469569592/"
+    },
+    {
+     "preis": 1550.0,
+     "titel": "KTM Macina 291 Race",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-291-race-1622855637/"
+    },
+    {
+     "preis": 1650.0,
+     "titel": "Verkaufe KTM Macina Sport XT 11",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-11-1894049300/"
+    },
+    {
+     "preis": 1650.0,
+     "titel": "KTM Macina Team 292",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-team-292-959110384/"
+    },
+    {
+     "preis": 1700.0,
+     "titel": "Verkaufe KTM Macina Sport XT 5",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-5-1856581840/"
+    },
+    {
+     "preis": 1850.0,
+     "titel": "KTM Macina Race 292",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-race-292-2077372129/"
+    },
+    {
+     "preis": 1900.0,
+     "titel": "KTM Macina Cross 610 E-Bike (28\") - Rahmengröße S (46 cm) - Bosch CX 8",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-610-e-bike-28-rahmengroesse-s-46-cm-bosch-cx-85nm-625wh-top-zustand-nur-982-km-2003631027/"
+    },
+    {
+     "preis": 2490.0,
+     "titel": "KTM Macina Sport ABS E-Bike - 119 km - Bosch CX 625 Wh - Gr. S / 46 cm",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-sport-abs-e-bike-119-km-bosch-cx-625-wh-gr-s-46-cm-top-zustand-1071329956/"
+    },
+    {
+     "preis": 2500.0,
+     "titel": "KTM Macina Chacana 29.12 E-Bike",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-chacana-29-12-e-bike-1054201003/"
+    }
+   ],
+   "markt_interessant": false
+  },
+  "zustand_notizen": [],
+  "rabatt_pct": 49,
   "thumb": true
  }
 }
