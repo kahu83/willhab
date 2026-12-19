@@ -1294,14 +1294,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-19",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-19",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-19",
   "ablauf": "",
   "bild": "00000081ffffffff",
   "wieder_eingestellt_von": "1305647805",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1157863207"
  },
  "926399682": {
   "id": "926399682",
@@ -1459,6 +1459,39 @@
   "ablauf": "",
   "bild": "c0c0c0d0201efbff",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1157863207": {
+  "id": "1157863207",
+  "titel": "E-Bike Klapprad JEEP",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-klapprad-jeep-1157863207/",
+  "erfasst": "2026-12-19",
+  "online_seit": "2026-12-19",
+  "online_seit_original": "2026-12-18",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 999.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 1500.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 990.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-19",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-19",
+  "ablauf": "",
+  "bild": "000000c1fbdffbf9",
+  "wieder_eingestellt_von": "1235052957",
   "wieder_eingestellt_als": ""
  }
 }
