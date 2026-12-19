@@ -1302,5 +1302,30 @@
   "bild": "00000081ffffffff",
   "wieder_eingestellt_von": "1305647805",
   "wieder_eingestellt_als": ""
+ },
+ "926399682": {
+  "id": "926399682",
+  "titel": "Cube Hybrid 500",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-hybrid-500-926399682/",
+  "erfasst": "2026-12-19",
+  "online_seit": "2026-12-19",
+  "online_seit_original": "2026-12-19",
+  "preise": [
+   {
+    "datum": "2026-12-19",
+    "preis": 850.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-19",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-19",
+  "ablauf": "",
+  "bild": "0e038080e8edfdff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
