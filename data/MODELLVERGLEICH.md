@@ -2,6 +2,38 @@
 
 Täglich bis zu 5 Fotoprüfungen, bis 2026-12-25.
 
+## 2026-12-19: Haiku 2 · Sonnet 3 · gleich 0
+
+### [Cube Hybrid 500](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-hybrid-500-926399682/) – 850 €
+- **Haiku:** Cube Touring Hybrid 500 grey'n'orange, Bj. 2019, Bosch Active Line Plus, UVP ?, 6800 km → Formelwert 1.090 €
+- **Sonnet:** Cube Hybrid 500 (vermutlich Hybrid ONE 500, Herren-Trapezrahmen), Bj. 2019, Bosch Active Line Plus, UVP ?, 6800 km → Formelwert 1.090 €
+- **Opus:** Sieger **Haiku** · Modell Haiku, Jahr beide, Motor beide, UVP keiner · preisrelevant: nein
+- A nennt das Modell korrekt (Touring Hybrid 500 mit PowerPack 500), B vermutet fälschlich ein Hybrid ONE 500 mit PowerTube. Motor, Jahr und km sind gleich, die UVP liegt laut Cube bei etwa 2.299 €; am Schätzwert ändert sich kaum etwas, entscheidend ist eher der neue Akku von 10/2025.
+
+### [Ktm E bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-966717863/) – 650 €
+- **Haiku:** KTM Macina Cross 610, Bj. 2020, Bosch Performance Line CX, UVP 3.599 €, 1683 km → Formelwert 1.355 €
+- **Sonnet:** KTM Macina Cross (vermutlich, Variante unbekannt), Bj. ?, Bosch Active Line, UVP ?, 1683 km → Formelwert 1.264 €
+- **Opus:** Sieger **Sonnet** · Modell Sonnet, Jahr Sonnet, Motor Sonnet, UVP Sonnet · preisrelevant: ja
+- A hat das Intuvia-Display für ein Kiox gehalten und daraus ein Modell von 2020 mit CX-Motor, 625 Wh und 3.599 € Neupreis gemacht. Akku am Unterrohr und 300 Wh zeigen aber ein etwa 2014–2017 gebautes Bike mit Active Line. A würde den Wert also stark überschätzen, die 650 € sind für dieses Bike realistisch.
+
+### [E Bike KTM 46/ S](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-46-s-1386555927/) – 1.100 €
+- **Haiku:** KTM Power Sport 11 (Zuordnung unsicher, Farbe weicht ab), Bj. 2021, Bosch Performance Line CX, UVP ?, 68750 km → Formelwert 1.131 €
+- **Sonnet:** KTM Macina Style (vermutlich, Tiefeinsteiger Trekking, Variante unklar), Bj. 2021, Bosch Active Line Plus, UVP ?, 6875 km → Formelwert 1.329 €
+- **Opus:** Sieger **Sonnet** · Modell keiner, Jahr beide, Motor keiner, UVP keiner · preisrelevant: ja
+- A hat die Nachkommastelle im Display (6875.0) falsch gelesen und kommt auf 68.750 statt 6.875 km; das ist ein Faktor 10 und würde den Schätzwert massiv drücken. Modell und Motor sind bei beiden nur geraten; für 1.100 € VB bei ~6.900 km, neuen Reifen und neuer Vorderbremse ist B die richtige Grundlage.
+
+### [KTM MACINA FUN 9P5 E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-fun-9p5-e-bike-1467053006/) – 1.000 €
+- **Haiku:** KTM Macina Fun 9 P5, Bj. 2018, Bosch Performance Line, UVP 2.799 €, ? km → Formelwert 722 €
+- **Sonnet:** KTM Macina Fun 9 P5, Bj. 2018, Bosch Performance Line, UVP 2.799 €, 8000 km → Formelwert 722 €
+- **Opus:** Sieger **Sonnet** · Modell beide, Jahr beide, Motor beide, UVP beide · preisrelevant: ja
+- Modell, Jahr, Motor und UVP sind bei beiden gleich und richtig; nur B übernimmt die Laufleistung von knapp 8.000 km aus dem Inserat, A setzt null. Das ändert den Schätzwert leicht, weil ohne km-Angabe der Abschlag für hohe Laufleistung fehlt (A's Schadensnotiz zur verschmutzten Kassette ist dafür genauer).
+
+### [Moped+ AKKU](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/moped-akku-1990304165/) – 360 €
+- **Haiku:** Lofty Lofty 16 Coach (Elektroroller/E-Moped), Bj. ?, andere, UVP ?, ? km → Formelwert 1.099 €
+- **Sonnet:** Lofty Coach 16, Bj. ?, unbekannt, UVP ?, ? km → Formelwert 1.099 €
+- **Opus:** Sieger **Haiku** · Modell beide, Jahr beide, Motor Haiku, UVP keiner · preisrelevant: nein
+- A nennt richtig den 600-W-Brushless-Motor, B sagt nur 'unbekannt'. Das ändert den Schätzwert kaum. Wichtiger wäre die UVP (ca. 1.800–2.000 € mit Lithium-Akku, ca. 850–1.000 € ohne), die beide nicht angegeben haben.
+
 ## 2026-12-18: Haiku 1 · Sonnet 1 · gleich 3
 
 ### [Besv Trb 1 Urban](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/besv-trb-1-urban-1020663312/) – 1.050 €
