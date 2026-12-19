@@ -1040,14 +1040,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-18",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-19",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-18",
   "ablauf": "",
   "bild": "060402000cfdffff",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "823502192"
  },
  "1627652374": {
   "id": "1627652374",
@@ -1404,6 +1404,60 @@
   "letzte_pruefung": "2026-12-19",
   "ablauf": "",
   "bild": "1e04000101e3fbfc",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "823502192": {
+  "id": "823502192",
+  "titel": "E-Mountainbike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-mountainbike-823502192/",
+  "erfasst": "2026-12-19",
+  "online_seit": "2026-12-19",
+  "online_seit_original": "2026-12-05",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 900.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-19",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-19",
+  "ablauf": "",
+  "bild": "0700020214ddffff",
+  "wieder_eingestellt_von": "1261667596",
+  "wieder_eingestellt_als": ""
+ },
+ "1467053006": {
+  "id": "1467053006",
+  "titel": "KTM MACINA FUN 9P5 E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-fun-9p5-e-bike-1467053006/",
+  "erfasst": "2026-12-19",
+  "online_seit": "2026-12-19",
+  "online_seit_original": "2026-12-19",
+  "preise": [
+   {
+    "datum": "2026-12-19",
+    "preis": 1000.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-19",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-19",
+  "ablauf": "",
+  "bild": "c0c0c0d0201efbff",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
  }
