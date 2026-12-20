@@ -1538,14 +1538,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-19",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-20",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-19",
   "ablauf": "",
   "bild": "00000050f8ffffff",
   "wieder_eingestellt_von": "1709886261",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1666593003"
  },
  "1946730036": {
   "id": "1946730036",
@@ -1653,6 +1653,39 @@
   "ablauf": "",
   "bild": "00000050f8ffffff",
   "wieder_eingestellt_von": "1036831206",
+  "wieder_eingestellt_als": ""
+ },
+ "1666593003": {
+  "id": "1666593003",
+  "titel": "E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1666593003/",
+  "erfasst": "2026-12-20",
+  "online_seit": "2026-12-20",
+  "online_seit_original": "2026-12-11",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 495.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1250.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-20",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-20",
+  "ablauf": "",
+  "bild": "00000000ecdfffff",
+  "wieder_eingestellt_von": "1383482572",
   "wieder_eingestellt_als": ""
  }
 }
