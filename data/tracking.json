@@ -1861,5 +1861,30 @@
   "bild": "00410000c7ffffff",
   "wieder_eingestellt_von": "2078469824",
   "wieder_eingestellt_als": ""
+ },
+ "1593372100": {
+  "id": "1593372100",
+  "titel": "CONWAY CAIRON S 529 SE - PREMIUM E-MTB MIT BOSCH CX MOTOR, 625 WH AKKU & ROCKSHOX FEDERGABEL",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/conway-cairon-s-529-se-premium-e-mtb-mit-bosch-cx-motor-625-wh-akku-rockshox-federgabel-1593372100/",
+  "erfasst": "2026-12-20",
+  "online_seit": "2026-12-20",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1300.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-20",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-20",
+  "ablauf": "",
+  "bild": "ff10000081dfdfff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
