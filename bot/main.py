@@ -21,6 +21,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(__file__))
 import value as val  # noqa: E402
 import tracking  # noqa: E402
+import tageszaehler  # noqa: E402
 import vision  # noqa: E402
 import willhaben as wh  # noqa: E402
 
@@ -97,8 +98,15 @@ def digest(kind, line, url=None):
 
 def send_digest():
     items = load(ABEND, [])
+    try:
+        t, g = tageszaehler.today(), tageszaehler.yesterday()
+        heute = (f"Geprüfte Bikes: heute bis jetzt {t['geprueft']} ({t['bewertet']} bewertet, {t['defekt']} defekt)"
+                 + (f" · gestern {g['geprueft']}" if g else ""))
+    except Exception as e:  # noqa: BLE001
+        print("Tageszähler fehlgeschlagen:", e)
+        heute = ""
     if not items:
-        print("Abend-Push: nichts Neues")
+        print("Abend-Push: nichts Neues.", heute)
         return
     order = ["💡 Hinweis", "Watchlist", "Läuft morgen ab", "Merkliste neu", "Meine Anzeigen"]
     groups = {}
@@ -111,6 +119,8 @@ def send_digest():
         lines += [f"• {it['text']}" for it in g[:6]]
         if len(g) > 6:
             lines.append(f"  … und {len(g) - 6} weitere (Excel)")
+    if heute:
+        lines.append(heute)
     first = next((it["url"] for it in items if it.get("url")), None)
     push(f"🌙 Abendbericht: {len(items)} Meldungen", "\n".join(lines)[:3800], url=first, prio="default", tags="crescent_moon")
     if not DRY:
@@ -238,6 +248,11 @@ def record_check(d, verdict, reason, year=None, year_src="", vis=None, est=None,
         for k in sorted(out, key=lambda k: data[k].get("geprueft", ""))[:-800]:
             data.pop(k)
     save(CHECKED, data)
+    if not BACKFILL and not DRY:
+        try:
+            tageszaehler.count(d["id"], verdict, defect)
+        except Exception as e:  # noqa: BLE001
+            print("Tageszähler fehlgeschlagen:", e)
     if not BACKFILL:
         try:
             tracking.on_checked(d, rated=verdict != "aussortiert")
