@@ -2,6 +2,38 @@
 
 Täglich bis zu 5 Fotoprüfungen, bis 2026-12-25.
 
+## 2026-12-20: Haiku 2 · Sonnet 2 · gleich 1
+
+### [Benger E Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/benger-e-bike-1272218545/) – 1.200 €
+- **Haiku:** Benger E-Sport 2, Bj. ?, Bosch Performance Line CX, UVP ?, ? km → Formelwert 995 €
+- **Sonnet:** Bergamont unbekannt (Trekking E-Bike, vermutlich Bergamont E-Horizon/E-Vitess), Bj. ?, Bosch Performance Line CX, UVP ?, 1318 km → Formelwert 1.044 €
+- **Opus:** Sieger **Haiku** · Modell Haiku, Jahr beide, Motor beide, UVP keiner · preisrelevant: ja
+- A erkennt Marke/Modell richtig (Benger E-Sport 2, Hervis-UVP 3.199 €), B rät fälschlich auf Bergamont, liest aber die Laufleistung von 1.318 km korrekt vom Display ab, die A fehlt. Mit UVP 3.199 € und nur ~1.300 km wirken die 1.200 € fair bis günstig, also ändert die korrekte Zuordnung die Basis des Schätzwerts.
+
+### [Scott Aspect eRide 30 E-MTB (2019) | Bosch 500Wh | Dropper Post](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/scott-aspect-eride-30-e-mtb-2019-bosch-500wh-dropper-post-960892367/) – 1.335 €
+- **Haiku:** Scott Aspect eRide 30 29", Bj. 2019, Bosch Performance Line CX, UVP ?, 4932 km → Formelwert 1.035 €
+- **Sonnet:** Scott Aspect eRide 30, Bj. 2019, Bosch Performance Line CX, UVP 2.999 €, 4932 km → Formelwert 900 €
+- **Opus:** Sieger **Sonnet** · Modell beide, Jahr beide, Motor beide, UVP Sonnet · preisrelevant: ja
+- Beide stimmen bei Modell, Jahr, Motor und Laufleistung überein; nur B liefert die korrekte Euro-UVP von 2.999 € (A nur £2.699/null), was als Basis für die Wertminderungsberechnung den Schätzwert direkt beeinflusst. Der nachgerüstete Dropper Post und neue Reifen sind kleine Pluspunkte, ändern aber nichts an der Modellidentifikation.
+
+### [Benger Nova E-Bike Trekking](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/benger-nova-e-bike-trekking-1071752209/) – 1.000 €
+- **Haiku:** Benger Nova E-Bike Trekking, Herrenrad 52 cm, 28 Zoll, 10-Gang Shimano Deore XT, Bj. 2020, Bosch Performance Line CX, UVP 2.600 €, ? km → Formelwert 929 €
+- **Sonnet:** Benger Nova (Trekking, Herren 52 cm, 10-Gang Shimano Deore XT), Bj. 2020, Bosch Performance Line CX, UVP 2.600 €, ? km → Formelwert 929 €
+- **Opus:** Sieger **gleich** · Modell beide, Jahr beide, Motor keiner, UVP keiner · preisrelevant: ja
+- A und B sind identisch und übernehmen beide die Angabe 'Performance Line CX Gen2' vom Verkäufer. Laut Herstellerdaten hat die 500-Wh-Version aber Performance Line Gen3 und kostet etwa 2.199 € neu. Der Schätzwert sinkt deshalb leicht, weil es kein CX-Motor ist und der Neupreis niedriger liegt.
+
+### [E bike HAIBIKE](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-haibike-2128128684/) – 1.400 €
+- **Haiku:** Haibike Trekking 9 Cross Lowstep (vermutlich), Bj. ?, Bosch Performance Line CX, UVP ?, ? km → Formelwert 1.639 €
+- **Sonnet:** Haibike Haibike Trekking/Allroad Low-Step (Variante unbekannt), Bj. ?, Bosch Performance Line CX, UVP ?, ? km → Formelwert 1.639 €
+- **Opus:** Sieger **Haiku** · Modell Haiku, Jahr keiner, Motor beide, UVP keiner · preisrelevant: ja
+- A trifft das konkrete Modell (Trekking Cross 9 Low, anthrazit/rot, ohne Gepäckträger, RockShox-Gabel). B bleibt bei einer allgemeinen Variante, und keiner nennt Baujahr (~2021) oder UVP (~3.900–4.200 €). Mit Modell, UVP und ca. 5 Jahren Alter wirken die verlangten 1.400 € eher günstig bis fair. Ohne Laufleistung bleibt eine Unsicherheit.
+
+### [Fatbike Engwe E-Bike M20](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fatbike-engwe-e-bike-m20-1723601887/) – 850 €
+- **Haiku:** Engwe M20 (Dual-Akku-Variante laut Verkäufer, 2x 48V 13Ah), Bj. ?, andere, UVP 1.099 €, ? km → Formelwert 384 €
+- **Sonnet:** Engwe M20 (Doppelakku, 48V 13Ah je Akku, 750W Heckmotor), Bj. ?, andere, UVP 1.299 €, ? km → Formelwert 453 €
+- **Opus:** Sieger **Sonnet** · Modell beide, Jahr beide, Motor beide, UVP Sonnet · preisrelevant: ja
+- A nimmt UVP (1099 €) und Akkukapazität (624 Wh) der Version mit einem Akku, obwohl das Rad zwei Akkus hat. B liegt mit 1299 € und 1248 Wh richtig. Die rund 200 € höhere UVP hebt den Schätzwert etwas an, die Entdrosselung auf 55 km/h (kein legales Pedelec) drückt ihn aber.
+
 ## 2026-12-19: Haiku 2 · Sonnet 3 · gleich 0
 
 ### [Cube Hybrid 500](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-hybrid-500-926399682/) – 850 €
