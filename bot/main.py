@@ -132,6 +132,63 @@ OTHER_MOTOR_RE = re.compile(r"shimano\s*steps|\bsteps\s*e\d|yamaha|bafang|panaso
 VISION_PER_DAY = int(os.environ.get("VISION_PER_DAY", "50"))  # cost cap: ~1.5 Cent per bike -> max ~22 €/Monat
 
 
+RESEARCH_PER_DAY = int(os.environ.get("RESEARCH_PER_DAY", "15"))  # ~5–7 Cent je Rad -> max. ~1 €/Tag
+NEUPREIS_CAP = 0.80  # gebraucht höchstens 80 % des heutigen Neupreises (Abverkauf) desselben Modells
+
+
+def research_budget(state):
+    v = state.setdefault("recherche", {})
+    today = datetime.now(VIE).strftime("%Y-%m-%d")
+    if v.get("date") != today:
+        v["date"], v["n"] = today, 0
+    if v["n"] >= RESEARCH_PER_DAY:
+        print("  Recherche-Tageslimit erreicht")
+        return False
+    v["n"] += 1
+    return True
+
+
+def research_check(d, vis, y, odo, est, extra):
+    """Nachrecherche: belegte UVP / Modelljahr übernehmen, Schätzwert neu rechnen, Deckel 80 % vom heutigen Neupreis.
+    Rückgabe (est, disc, hint) – ggf. unverändert."""
+    res = vision.research(d, vis, d["price"], est["value"])
+    if not res:
+        return est, 1 - d["price"] / est["value"], _hint(d, est, 1 - d["price"] / est["value"])
+    sure = res.get("sicherheit") in ("hoch", "mittel")
+    new = est
+    if sure and (res.get("uvp_eur") or res.get("modelljahr")):
+        try:
+            y2 = int(res.get("modelljahr") or y)
+        except (TypeError, ValueError):
+            y2 = y
+        uvp = res.get("uvp_eur") or (vis or {}).get("uvp_eur")
+        new = val.estimate(d["title"], d["description"] + extra + f"\n{res.get('modell') or ''}", d.get("zustand", ""), y2,
+                           new_price=uvp, mileage=odo, brand=(vis or {}).get("marke"),
+                           model=res.get("modell") or (vis or {}).get("modell"), ad_id=d["id"])
+        if not new.get("value"):
+            new = est
+    cap = None
+    try:
+        if sure and res.get("neupreis_heute_eur"):
+            cap = round(float(res["neupreis_heute_eur"]) * NEUPREIS_CAP)
+    except (TypeError, ValueError):
+        cap = None
+    if cap and new["value"] > cap:
+        new["value"], new["neupreis_gedeckelt"] = cap, True
+    new["neupreis_cap"] = cap
+    new["recherche"] = {k: res.get(k) for k in ("modell", "modelljahr", "uvp_eur", "uvp_beleg", "neupreis_heute_eur",
+                                                "neupreis_beleg", "laufleistung_km", "sicherheit", "notiz", "_tokens")}
+    new["recherche"]["wert_vorher"] = est["value"]
+    disc = 1 - d["price"] / new["value"]
+    print(f"  Recherche: Schätzwert {eur(est['value'])} -> {eur(new['value'])} ({disc:.0%} unter Wert)")
+    return new, disc, _hint(d, new, disc)
+
+
+def _hint(d, est, disc):
+    mv = (est.get("comparable_median") or 0) * est["condition_factor"]
+    return bool(est.get("markt_interessant") and disc < DEAL and d["price"] <= mv * val.HINT_PRICE)
+
+
 def vision_budget(state):
     v = state.setdefault("vision", {})
     today = datetime.now(VIE).strftime("%Y-%m-%d")
@@ -303,6 +360,11 @@ def run_revalue():
         if not c:
             continue
         v = r.get("vision") or {}
+        if c.get("uvp_quelle") == "geschätzt" and c.get("drive"):  # 20.12.: neue Ersatz-UVPs je Bosch-Linie
+            c["uvp"] = val.estimated_uvp(c["drive"], c.get("brand"), c.get("battery_wh"))
+            c["strassenpreis"] = round(c["uvp"] * (1 - (c.get("kaufrabatt_pct") or 0) / 100))
+        if c.get("mileage") and not val.plausible_km(c["mileage"]):  # 20.12.: Lesefehler -> km neutral
+            c["km_abschlag_pct"] = 0
         if c.get("strassenpreis") and c.get("age") is not None:  # neue Alterskurve
             keep = val.age_keep(c["age"])
             c["altersabschlag_pct"] = round((1 - keep) * 100)
@@ -312,6 +374,8 @@ def run_revalue():
         c["service_pct"] = round(val.SERVICE_PCT * 100)
         c["servicekosten"] = round(before * val.SERVICE_PCT)
         c["value"] = c["formelwert"] = max(50, round(before - c["servicekosten"]))
+        if c.get("neupreis_cap") and c["value"] > c["neupreis_cap"]:  # Recherche: max. 80 % vom heutigen Neupreis
+            c["value"], c["neupreis_gedeckelt"] = c["neupreis_cap"], True
         motor = "specialized" if "Brose" in (c.get("drive") or "") else "bosch"
         med, n, comps = val.comparable_median(r["title"], c.get("year"), motor, text=f"{c.get('drive')} {v.get('modell') or ''}",
                                               brand=v.get("marke"), model=v.get("modell"), exclude_id=r["id"])
@@ -521,6 +585,10 @@ def run_search():
         except (TypeError, ValueError):
             odo = None
         odo = odo or val.find_mileage(full)
+        odo_raw = odo
+        odo = val.plausible_km(odo)  # 20.12.: über 30.000 km = wohl falsch gelesen -> wie unbekannt
+        if odo_raw and not odo:
+            print(f"  Laufleistung {odo_raw} km unplausibel (wohl falsch gelesen) -> ignoriert")
         est = val.estimate(d["title"], d["description"] + extra, d.get("zustand", ""), y,
                            new_price=(vis or {}).get("uvp_eur"), mileage=odo,
                            brand=(vis or {}).get("marke"), model=(vis or {}).get("modell"), ad_id=d["id"])
@@ -530,6 +598,9 @@ def run_search():
         disc = 1 - d["price"] / est["value"]
         mv = (est.get("comparable_median") or 0) * est["condition_factor"]
         hint = est.get("markt_interessant") and disc < DEAL and d["price"] <= mv * val.HINT_PRICE
+        if (disc >= DEAL or hint) and not BACKFILL and vision.enabled() and research_budget(state):
+            # Hannes 20.12.: vor jedem Deal-/Alarm-/💡-Push gründlich nachrecherchieren und neu rechnen
+            est, disc, hint = research_check(d, vis, y, odo, est, extra)
         rec("Alarm ≥35%" if disc >= ALERT else "Deal ≥25%" if disc >= DEAL else "Markt-Hinweis" if hint else "bewertet",
             f"{round(disc * 100)} % unter Schätzwert" if disc >= 0 else f"{round(-disc * 100)} % über Schätzwert",
             est=est, disc=disc, odo=odo)
@@ -549,18 +620,21 @@ def run_search():
             append_csv("deals.csv", DEAL_HEADER, deal_row(d, est, disc, y, odo, model_txt))
             bike_report(d, est, note=("Deal ≥25%. " + note).strip())
             add_to_watchlist(d["id"], f"Deal {round(disc * 100)}%: {d['title'][:40]}")
+        rs = est.get("recherche") or {}
+        rline = (f"\nRecherche: UVP {eur(rs.get('uvp_eur'))}" + (f", neu heute {eur(rs.get('neupreis_heute_eur'))}"
+                 if rs.get("neupreis_heute_eur") else "")) if rs else ""
         if hint:
             digest("💡 Hinweis", f"{(model_txt or d['title'])[:45]} {eur(d['price'])} (Markt {eur(est['comparable_median'])}, "
                                  f"{est['comparables']} Vergl.) {d['url']}", d["url"])
         if DEAL <= disc < ALERT:
             push(f"Deal: {round(disc * 100)}% unter Wert",
-                 f"{model_txt or d['title']}\n{eur(d['price'])} statt ~{eur(est['value'])} · {d['km']} km entfernt · Bj {y}",
+                 f"{model_txt or d['title']}\n{eur(d['price'])} statt ~{eur(est['value'])} · {d['km']} km entfernt · Bj {y}{rline}",
                  url=d["url"], prio="default", tags="moneybag")
         if disc >= ALERT:
             stats["alert"] += 1
             push(f"🔥 {round(disc * 100)}% unter Wert!",
                  f"{model_txt or d['title']}\n{eur(d['price'])} statt ~{eur(est['value'])} · {d['km']} km entfernt · "
-                 f"Bj {y} · Laufleistung {f'{odo:,} km'.replace(',', '.') if odo else '?'}",
+                 f"Bj {y} · Laufleistung {f'{odo:,} km'.replace(',', '.') if odo else '?'}{rline}",
                  url=d["url"])
 
     # keep state small: forget ids older than ~60 days
