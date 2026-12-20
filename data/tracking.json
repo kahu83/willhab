@@ -1770,5 +1770,30 @@
   "bild": "ff90c0109c9cdef9",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "1071752209": {
+  "id": "1071752209",
+  "titel": "Benger Nova E-Bike Trekking",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/benger-nova-e-bike-trekking-1071752209/",
+  "erfasst": "2026-12-20",
+  "online_seit": "2026-12-20",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1000.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-20",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-20",
+  "ablauf": "",
+  "bild": "ffff81c3991a3c78",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
