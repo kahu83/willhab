@@ -1952,5 +1952,84 @@
   "bild": "fff98303018383c3",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "861996718": {
+  "id": "861996718",
+  "titel": "E Bike Bosch aktive Line X-Fact Größe M 625 Wh",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-bosch-aktive-line-x-fact-groesse-m-625-wh-861996718/",
+  "erfasst": "2026-12-20",
+  "online_seit": "2026-12-20",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1200.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-20",
+  "reserviert_seit": "",
+  "offline_seit": "2026-12-20",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
+  "letzte_pruefung": "2026-12-20",
+  "ablauf": "",
+  "bild": "0000008bbbffffff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": "1703764516"
+ },
+ "1703764516": {
+  "id": "1703764516",
+  "titel": "GASGAS MOTO 1 E-Bike - nur 3 km - neuwertig",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gasgas-moto-1-e-bike-nur-3-km-neuwertig-1703764516/",
+  "erfasst": "2026-12-20",
+  "online_seit": "2026-12-20",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1300.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-20",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-20",
+  "ablauf": "",
+  "bild": "000000cbe7ffffff",
+  "wieder_eingestellt_von": "861996718",
+  "wieder_eingestellt_als": ""
+ },
+ "1323678242": {
+  "id": "1323678242",
+  "titel": "X-Fact E-Trekking 3.0 US, Bosch Active Line, 500 Wh, Größe L",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/x-fact-e-trekking-3-0-us-bosch-active-line-500-wh-groesse-l-1323678242/",
+  "erfasst": "2026-12-20",
+  "online_seit": "2026-12-20",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1500.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-20",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-20",
+  "ablauf": "",
+  "bild": "fcfd8d85810f017c",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
