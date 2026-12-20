@@ -1720,5 +1720,55 @@
   "bild": "000000005fffffff",
   "wieder_eingestellt_von": "1406724028",
   "wieder_eingestellt_als": ""
+ },
+ "1272218545": {
+  "id": "1272218545",
+  "titel": "Benger E Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/benger-e-bike-1272218545/",
+  "erfasst": "2026-12-20",
+  "online_seit": "2026-12-20",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1200.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-20",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-20",
+  "ablauf": "",
+  "bild": "e0604080c0d9dfdf",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "960892367": {
+  "id": "960892367",
+  "titel": "Scott Aspect eRide 30 E-MTB (2019) | Bosch 500Wh | Dropper Post",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/scott-aspect-eride-30-e-mtb-2019-bosch-500wh-dropper-post-960892367/",
+  "erfasst": "2026-12-20",
+  "online_seit": "2026-12-20",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1335.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-20",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-20",
+  "ablauf": "",
+  "bild": "ff90c0109c9cdef9",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
