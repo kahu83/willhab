@@ -1397,14 +1397,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-19",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-20",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-19",
   "ablauf": "",
   "bild": "000000189dffff7f",
   "wieder_eingestellt_von": "1875316243",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "2078469824"
  },
  "1386555927": {
   "id": "1386555927",
@@ -1686,6 +1686,39 @@
   "ablauf": "",
   "bild": "00000000ecdfffff",
   "wieder_eingestellt_von": "1383482572",
+  "wieder_eingestellt_als": ""
+ },
+ "2078469824": {
+  "id": "2078469824",
+  "titel": "Jeep klapp E -Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jeep-klapp-e-bike-2078469824/",
+  "erfasst": "2026-12-20",
+  "online_seit": "2026-12-20",
+  "online_seit_original": "2026-12-10",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 750.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 700.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-20",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-20",
+  "ablauf": "",
+  "bild": "000000005fffffff",
+  "wieder_eingestellt_von": "1406724028",
   "wieder_eingestellt_als": ""
  }
 }
