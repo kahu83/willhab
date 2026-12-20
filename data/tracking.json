@@ -1853,14 +1853,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-20",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-20",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-20",
   "ablauf": "",
   "bild": "00410000c7ffffff",
   "wieder_eingestellt_von": "2078469824",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1575534093"
  },
  "1593372100": {
   "id": "1593372100",
@@ -1885,6 +1885,47 @@
   "ablauf": "",
   "bild": "ff10000081dfdfff",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1575534093": {
+  "id": "1575534093",
+  "titel": "Jeep E-Hardtrail E-Mountainbike MHFR 7100",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jeep-e-hardtrail-e-mountainbike-mhfr-7100-1575534093/",
+  "erfasst": "2026-12-20",
+  "online_seit": "2026-12-20",
+  "online_seit_original": "2026-12-10",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 750.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 700.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 600.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1200.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-20",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-20",
+  "ablauf": "",
+  "bild": "000000004befffff",
+  "wieder_eingestellt_von": "1166693228",
   "wieder_eingestellt_als": ""
  }
 }
