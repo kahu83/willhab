@@ -2,6 +2,32 @@
 
 Täglich bis zu 5 Fotoprüfungen, bis 2026-12-25.
 
+## 2026-12-21: Haiku 1 · Sonnet 2 · gleich 1
+
+### [Cube E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-947680016/) – 1.500 €
+- **Haiku:** Cube Reaction Hybrid ONE 500 (rosé, vermutlich), Bj. ?, Bosch Performance Line, UVP ?, ? km → Formelwert 1.144 €
+- **Sonnet:** Cube Reaction Hybrid (Variante unbekannt), Bj. 2023, Bosch, UVP ?, ? km → Formelwert 1.153 €
+- **Opus:** Sieger **Sonnet** · Modell Sonnet, Jahr Sonnet, Motor keiner, UVP keiner · preisrelevant: ja
+- A nennt fälschlich Performance Line (75 Nm) und vermutlich die falsche Variante ONE 500, B bleibt ohne Fehler vage und hat das Modelljahr 2023; die Modi Tour+/eMTB belegen einen CX-Motor (Smart System). Mit CX und Pro-Variante steigt die UVP von ca. 2.650 auf ca. 2.850 €, die Schätzung fällt also etwas höher aus.
+
+### [Cube Reaction Pro XL](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-pro-xl-1663348237/) – 1.400 €
+- **Haiku:** Cube Reaction Hybrid Pro 800 (Verkäuferangabe: Reaction Pro XL), Bj. 2025, Bosch Performance Line CX, UVP 3.199 €, 2206 km → Formelwert 1.743 €
+- **Sonnet:** Cube Reaction Hybrid Pro (Bosch Performance Line CX, vermutlich 625 oder 500 Wh), Bj. ?, Bosch Performance Line CX, UVP ?, 2206 km → Formelwert 1.204 €
+- **Opus:** Sieger **Sonnet** · Modell Sonnet, Jahr keiner, Motor beide, UVP keiner · preisrelevant: ja
+- A ordnet das Rad fälschlich als Modell 2025 mit 800 Wh und Smart System ein, Motor-Generation und Purion-Display sprechen aber für ein Modell von etwa 2022 mit 625 Wh (UVP ca. 3049 €). Durch das höhere Alter sinkt der Schätzwert deutlich, und 1400 € wirken damit marktgerecht statt günstig.
+
+### [E-Bike Fantic XF2 Integra - Top Zustand! Made in Italy!](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-fantic-xf2-integra-top-zustand-made-in-italy-2022334561/) – 1.200 €
+- **Haiku:** Fantic Fantic XF2 Integra (Mullet, Größe S), Bj. 2021, Brose, UVP 3.490 €, 1452 km → Formelwert 1.412 €
+- **Sonnet:** Fantic Integra XF2 (Mullet, Rahmengröße S), Bj. 2021, Brose, UVP 3.490 €, 1452 km → Formelwert 1.412 €
+- **Opus:** Sieger **gleich** · Modell beide, Jahr beide, Motor beide, UVP beide · preisrelevant: nein
+- Bei allen preisrelevanten Feldern sind A und B gleich; B nennt in der Notiz nur zusätzlich die beiden möglichen Brose-Motoren, wobei Smart-Sam-Reifen und Brose-Allround-Display eher für den 70-Nm-Drive-T sprechen. Am Schätzwert ändert das nichts.
+
+### [E Scooter Kukirin G2 Max](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-scooter-kukirin-g2-max-1010754180/) – 700 €
+- **Haiku:** Kukirin G2 Max (Elektroroller, Sitzsatz optional), Bj. ?, andere, UVP 999 €, ? km → Formelwert 349 €
+- **Sonnet:** Kukirin G2 Max, Bj. ?, unbekannt, UVP ?, ? km → Formelwert 1.047 €
+- **Opus:** Sieger **Haiku** · Modell beide, Jahr beide, Motor Haiku, UVP Haiku · preisrelevant: ja
+- A liefert korrekte Daten zu Motor, Akku und UVP (~999 €), B lässt sie leer. Weil der aktuelle Neupreis nur bei ca. 650–790 € liegt, sind 700 € für das gebrauchte Gerät deutlich zu hoch; realistisch wären etwa 400–500 €.
+
 ## 2026-12-20: Haiku 2 · Sonnet 2 · gleich 1
 
 ### [Benger E Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/benger-e-bike-1272218545/) – 1.200 €
