@@ -1110,14 +1110,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-18",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-21",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-20",
   "ablauf": "2027-01-08",
   "bild": "0000080091f3f3ff",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "2091819017"
  },
  "1836317995": {
   "id": "1836317995",
@@ -2158,6 +2158,35 @@
   "ablauf": "",
   "bild": "ffde084000c4ecff",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "2091819017": {
+  "id": "2091819017",
+  "titel": "EPAC E-CITY ELEKTROFAHRRAD 28\"",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/epac-e-city-elektrofahrrad-28-2091819017/",
+  "erfasst": "2026-12-21",
+  "online_seit": "2026-12-21",
+  "online_seit_original": "2026-11-24",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 940.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 700.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-21",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-21",
+  "ablauf": "",
+  "bild": "0000000019fbfbff",
+  "wieder_eingestellt_von": "970177709",
   "wieder_eingestellt_als": ""
  }
 }
