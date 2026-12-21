@@ -2188,5 +2188,30 @@
   "bild": "0000000019fbfbff",
   "wieder_eingestellt_von": "970177709",
   "wieder_eingestellt_als": ""
+ },
+ "2022334561": {
+  "id": "2022334561",
+  "titel": "E-Bike Fantic XF2 Integra - Top Zustand! Made in Italy!",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-fantic-xf2-integra-top-zustand-made-in-italy-2022334561/",
+  "erfasst": "2026-12-21",
+  "online_seit": "2026-12-21",
+  "online_seit_original": "2026-12-21",
+  "preise": [
+   {
+    "datum": "2026-12-21",
+    "preis": 1200.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-21",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-21",
+  "ablauf": "",
+  "bild": "00000212fbffff84",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
