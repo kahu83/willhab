@@ -1646,14 +1646,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-19",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-21",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-20",
   "ablauf": "2027-02-02",
   "bild": "00000050f8ffffff",
   "wieder_eingestellt_von": "1036831206",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1490254228"
  },
  "1666593003": {
   "id": "1666593003",
@@ -2212,6 +2212,39 @@
   "ablauf": "",
   "bild": "00000212fbffff84",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1490254228": {
+  "id": "1490254228",
+  "titel": "E-Bike Sharp/ Hybrid",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-sharp-hybrid-1490254228/",
+  "erfasst": "2026-12-21",
+  "online_seit": "2026-12-21",
+  "online_seit_original": "2026-12-07",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1050.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 495.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 1300.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-21",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-21",
+  "ablauf": "",
+  "bild": "00000000ffffffff",
+  "wieder_eingestellt_von": "1905821123",
   "wieder_eingestellt_als": ""
  }
 }
