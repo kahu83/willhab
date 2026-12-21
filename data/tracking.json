@@ -2134,5 +2134,30 @@
   "bild": "000000001dfdffff",
   "wieder_eingestellt_von": "1575534093",
   "wieder_eingestellt_als": ""
+ },
+ "1663348237": {
+  "id": "1663348237",
+  "titel": "Cube Reaction Pro XL",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-pro-xl-1663348237/",
+  "erfasst": "2026-12-21",
+  "online_seit": "2026-12-21",
+  "online_seit_original": "2026-12-21",
+  "preise": [
+   {
+    "datum": "2026-12-21",
+    "preis": 1400.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-21",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-21",
+  "ablauf": "",
+  "bild": "ffde084000c4ecff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
