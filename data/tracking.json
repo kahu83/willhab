@@ -1919,14 +1919,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-20",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-21",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-20",
   "ablauf": "",
   "bild": "000000004befffff",
   "wieder_eingestellt_von": "1166693228",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "2039018523"
  },
  "1429962938": {
   "id": "1429962938",
@@ -1998,14 +1998,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-20",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-21",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-20",
   "ablauf": "",
   "bild": "000000cbe7ffffff",
   "wieder_eingestellt_von": "861996718",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1829305170"
  },
  "1323678242": {
   "id": "1323678242",
@@ -2030,6 +2030,109 @@
   "ablauf": "",
   "bild": "fcfd8d85810f017c",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "947680016": {
+  "id": "947680016",
+  "titel": "Cube E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-947680016/",
+  "erfasst": "2026-12-21",
+  "online_seit": "2026-12-21",
+  "online_seit_original": "2026-12-21",
+  "preise": [
+   {
+    "datum": "2026-12-21",
+    "preis": 1500.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-21",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-21",
+  "ablauf": "",
+  "bild": "7f1f1f1d191c050f",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1829305170": {
+  "id": "1829305170",
+  "titel": "Focus Thron Impulse E-Bike Fully 27,5\" - Neuer Motor & Neuer Akku! Top Zustand",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/focus-thron-impulse-e-bike-fully-27-5-neuer-motor-neuer-akku-top-zustand-1829305170/",
+  "erfasst": "2026-12-21",
+  "online_seit": "2026-12-21",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 1100.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-21",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-21",
+  "ablauf": "",
+  "bild": "000002c8e3fbffff",
+  "wieder_eingestellt_von": "1703764516",
+  "wieder_eingestellt_als": ""
+ },
+ "2039018523": {
+  "id": "2039018523",
+  "titel": "YAMAHA GASGAS G Trekking 2.0 E-Bike - Wie NEU - nur 435 km - Top Reichweite!",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/yamaha-gasgas-g-trekking-2-0-e-bike-wie-neu-nur-435-km-top-reichweite-2039018523/",
+  "erfasst": "2026-12-21",
+  "online_seit": "2026-12-21",
+  "online_seit_original": "2026-12-10",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 750.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 700.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 600.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 1400.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-21",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-21",
+  "ablauf": "",
+  "bild": "000000001dfdffff",
+  "wieder_eingestellt_von": "1575534093",
   "wieder_eingestellt_als": ""
  }
 }
