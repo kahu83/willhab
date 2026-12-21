@@ -2246,5 +2246,30 @@
   "bild": "00000000ffffffff",
   "wieder_eingestellt_von": "1905821123",
   "wieder_eingestellt_als": ""
+ },
+ "1085829483": {
+  "id": "1085829483",
+  "titel": "CUBE Cross-Pro E-Bike / ausgezeichneter Zustand",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-cross-pro-e-bike-ausgezeichneter-zustand-1085829483/",
+  "erfasst": "2026-12-21",
+  "online_seit": "2026-12-21",
+  "online_seit_original": "2026-12-21",
+  "preise": [
+   {
+    "datum": "2026-12-21",
+    "preis": 800.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-21",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-21",
+  "ablauf": "",
+  "bild": "dfdf8fe7bcb00060",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
