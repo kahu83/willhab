@@ -2,6 +2,38 @@
 
 Täglich bis zu 5 Fotoprüfungen, bis 2026-12-25.
 
+## 2026-12-22: Haiku 1 · Sonnet 4 · gleich 0
+
+### [KTM Macina P610 H 51](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-p610-h-51-1766563887/) – 1.500 €
+- **Haiku:** KTM Macina Tour P610 (51 cm, Herren, Trekking-Tiefeinsteiger), Bj. 2021, Bosch Performance Line, UVP ?, 1834.9 km → Formelwert 1.396 €
+- **Sonnet:** KTM Macina Tour P610 (H 51), Bj. 2021, Bosch Performance Line, UVP ?, 1835 km → Formelwert 1.396 €
+- **Opus:** Sieger **Sonnet** · Modell Sonnet, Jahr beide, Motor beide, UVP keiner · preisrelevant: nein
+- Der einzige Unterschied ist, dass A den Rahmen fälschlich als Tiefeinsteiger bezeichnet; laut Fotos und 'H 51' ist es ein Herren-Diamantrahmen, was den Schätzwert kaum ändert. Beiden fehlt die UVP (ca. 3.349 € für MJ 2021, 3.599 € für MJ 2022), die man für den Preis ergänzen sollte.
+
+### [E-Fantic Fat Bike 2018, in schönem optischen Zustand - Daumengas ist defekt!](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-fantic-fat-bike-2018-in-schoenem-optischen-zustand-daumengas-ist-defekt-1899013388/) – 470 €
+- **Haiku:** Fantic Fat Sport (vermutlich Race/Performance, 2018), Bj. 2018, Brose, UVP ?, ? km → Formelwert 822 €
+- **Sonnet:** Fantic E-Fantic Fat Bike (Integra) 26x4.0, Bj. 2018, Brose, UVP ?, ? km → Formelwert 822 €
+- **Opus:** Sieger **Sonnet** · Modell Sonnet, Jahr beide, Motor beide, UVP keiner · preisrelevant: ja
+- B nennt das Modell richtig als Integra-Variante. A gibt einen falschen Akku (417 statt 630 Wh) und eine unbelegte Race-Variante an, und beiden fehlen der Motortyp Drive S und die UVP von 4.190 €. Weil das Rad defekt ist, ändert sich der Schätzwert nur leicht, aber der 630-Wh-Akku erhöht den Restwert als Ersatzteilspender.
+
+### [Cube Reaction Hybrid Performance E-Bike Hardtrail MTB 27,5 Zoll](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-performance-e-bike-hardtrail-mtb-27-5-zoll-1213093220/) – 1.499 €
+- **Haiku:** Cube Reaction Hybrid Performance 500 (Rahmengröße XS, 27,5 Zoll), Bj. 2021, Bosch Performance Line, UVP 2.349 €, ? km → Formelwert 950 €
+- **Sonnet:** Cube Reaction Hybrid Performance 500 (blue'n'red, 27,5 Zoll, Rahmen XS), Bj. 2021, Bosch Performance Line, UVP 2.349 €, 1108 km → Formelwert 950 €
+- **Opus:** Sieger **Sonnet** · Modell beide, Jahr beide, Motor beide, UVP keiner · preisrelevant: ja
+- Nur B hat den im Text genannten Kilometerstand von 1.108 km übernommen. Bei einem 2021er-Rad sind das sehr wenige Kilometer, was den Schätzwert spürbar nach oben treibt. Beide nehmen fälschlich den Allroad-Neupreis von 2.349 € statt 2.249 €; diese 100 € machen beim Schätzwert nur wenig aus.
+
+### [E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-2112630433/) – 1.500 €
+- **Haiku:** KTM Macina (Variante nicht eindeutig bestimmbar, z.B. Macina Cross 620), Bj. 2021, Bosch Performance Line CX, UVP ?, 2092 km → Formelwert 1.156 €
+- **Sonnet:** KTM Macina (Variante unklar, M 43 cm, rot, PowerTube 625), Bj. 2021, Bosch Performance Line, UVP ?, 2092 km → Formelwert 1.156 €
+- **Opus:** Sieger **Haiku** · Modell beide, Jahr beide, Motor Haiku, UVP keiner · preisrelevant: ja
+- Der wichtigste Unterschied ist der Motor: A nennt korrekt den Performance Line CX Gen.4, B nur die Performance Line, was den Wert etwas zu niedrig ansetzt. Beide hätten die UVP von ca. 3000 € (Macina Team 273: 2.999–3.099 €) übernehmen sollen; die 2092 km sind ein TRIP-Wert, die Gesamtlaufleistung ist also eher höher.
+
+### [Rieju Trekking Herren-E-bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/rieju-trekking-herren-e-bike-1499811876/) – 1.300 €
+- **Haiku:** Riese & Müller Metronom (Variante/Ausstattung nicht eindeutig erkennbar), Bj. 2019, Bosch Performance Line CX, UVP ?, 9000 km → Formelwert 876 €
+- **Sonnet:** Riese & Müller (unsicher, Schriftzug 'RIESE' teilweise sichtbar) Trekking-E-Bike mit Bosch Performance Line und PowerPack 500, Akkudekor 'RS3' (genaue Variante unbekannt), Bj. 2019, Bosch Performance Line, UVP ?, 9000 km → Formelwert 876 €
+- **Opus:** Sieger **Sonnet** · Modell keiner, Jahr beide, Motor Sonnet, UVP keiner · preisrelevant: ja
+- Das Rad ist kein Riese & Müller, sondern ein Rieju RS3 Trekking mit Bosch Performance Line (nicht CX). A hat die Marke falsch gelesen ('RIE…') und aus der FSA-Metropolis-Kurbel das Modell 'Metronom' gemacht. Mit R&M und CX läge die Schätzung viel zu hoch: Bei rund 2.800 € Neupreis, Baujahr 2019 und 9.000 km sind die 1.300 € eher fair bis leicht hoch angesetzt.
+
 ## 2026-12-21: Haiku 1 · Sonnet 2 · gleich 1
 
 ### [Cube E-Bike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-947680016/) – 1.500 €
