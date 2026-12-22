@@ -33625,5 +33625,161 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1762163404": {
+  "id": "1762163404",
+  "erfasst": "2026-12-22 14:01",
+  "geprueft": "2026-12-22 14:01",
+  "title": "Cube Reaction SL Hybrid 29 aus 2018",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-sl-hybrid-29-aus-2018-1762163404/",
+  "price": 1099.0,
+  "entfernung_km": 92.4,
+  "ort": "Hof bei Salzburg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-22",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "bewertet",
+  "grund": "20 % unter Schätzwert",
+  "defekt": false,
+  "jahr": 2018,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Cube",
+   "modell": "Reaction Hybrid SL 29 (vermutlich 2018er SL 500 29, Variante nicht sicher)",
+   "modelljahr": 2018,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "Kratzer am Rahmen und Gebrauchsspuren im Motorbereich, sonst keine erkennbaren Schäden",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Motor und Rahmen passen zum Cube Reaction Hybrid SL 29 von 2018, der Akku ist nicht sichtbar und die Variante sowie der Kilometerstand sind nicht belegt, daher vor Kauf Rahmennummer, Akkuaufkleber und Display prüfen."
+  },
+  "calc": {
+   "mileage": null,
+   "drive": "Performance Line CX",
+   "brand": "cube",
+   "battery_wh": 500,
+   "age": 8,
+   "year": 2018,
+   "uvp": 4945,
+   "uvp_quelle": "geschätzt",
+   "kaufrabatt_pct": 10,
+   "strassenpreis": 4450,
+   "altersabschlag_pct": 60,
+   "haendlerwert": 1798,
+   "privatabschlag_pct": 15,
+   "km_abschlag_pct": 0.0,
+   "system_abschlag_pct": -5,
+   "service_pct": 5,
+   "servicekosten": 73,
+   "intact_value": 1529,
+   "condition_factor": 1.0,
+   "value": 1379,
+   "formelwert": 1379,
+   "comparables": 35,
+   "comparable_median": 1664,
+   "gedeckelt": false,
+   "vergleiche": [
+    {
+     "preis": 980.0,
+     "titel": "CUBE E-Bike",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-1301846648/"
+    },
+    {
+     "preis": 980.0,
+     "titel": "EBike",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ebike-1120955418/"
+    },
+    {
+     "preis": 999.0,
+     "titel": "Cube Reaction Ebike Bosch 500WH XL nur 2000km",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-ebike-bosch-500wh-xl-nur-2000km-1345877252/"
+    },
+    {
+     "preis": 999.0,
+     "titel": "Cube eBike",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-ebike-1555446000/"
+    },
+    {
+     "preis": 1000.0,
+     "titel": "Cube E-MTB mit 500 Bosch Akku",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-mtb-mit-500-bosch-akku-1504343796/"
+    },
+    {
+     "preis": 1050.0,
+     "titel": "E Bike",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-2013530355/"
+    },
+    {
+     "preis": 1100.0,
+     "titel": "Cube Reaction Hybrid Pro 500 E Bike",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-pro-500-e-bike-1024011259/"
+    },
+    {
+     "preis": 1100.0,
+     "titel": "Cube Reaction Hybrid Pro 500 E- Bike",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-pro-500-e-bike-2134521802/"
+    },
+    {
+     "preis": 1200.0,
+     "titel": "CUBE Reaction Hybrid E-Bike 29\" (Bosch Performance CX, 500Wh, Rahmengr",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-e-bike-29-bosch-performance-cx-500wh-rahmengroesse-17-m-1147779019/"
+    },
+    {
+     "preis": 1250.0,
+     "titel": "E Bike Cube",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-cube-1341411238/"
+    },
+    {
+     "preis": 1280.0,
+     "titel": "Cube Reaction Hybrid SLT 500 - E-Bike in Größe S - Perfekt für Jugendl",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-slt-500-e-bike-in-groesse-s-perfekt-fuer-jugendliche-oder-kleinere-personen-1803202581/"
+    },
+    {
+     "preis": 1290.0,
+     "titel": "Cube Reaction Hybrid SL500, 23 Zoll - Top-Zustand, kaum gefahren",
+     "jahr": 2018,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-sl500-23-zoll-top-zustand-kaum-gefahren-1267179350/"
+    },
+    {
+     "preis": 1300.0,
+     "titel": "MTB E Bike CUBE Reaction",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mtb-e-bike-cube-reaction-1203714609/"
+    },
+    {
+     "preis": 1400.0,
+     "titel": "CUBE Reaction Hybrid SLT 500",
+     "jahr": 2018,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-slt-500-1714567359/"
+    },
+    {
+     "preis": 1400.0,
+     "titel": "Cube Reaction Pro XL",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-pro-xl-1663348237/"
+    }
+   ],
+   "markt_interessant": false
+  },
+  "zustand_notizen": [],
+  "rabatt_pct": 20,
+  "thumb": true
  }
 }
