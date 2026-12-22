@@ -2383,5 +2383,30 @@
   "bild": "00018183cf63f0fb",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "1213093220": {
+  "id": "1213093220",
+  "titel": "Cube Reaction Hybrid Performance E-Bike Hardtrail MTB 27,5 Zoll",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-performance-e-bike-hardtrail-mtb-27-5-zoll-1213093220/",
+  "erfasst": "2026-12-22",
+  "online_seit": "2026-12-22",
+  "online_seit_original": "2026-12-22",
+  "preise": [
+   {
+    "datum": "2026-12-22",
+    "preis": 1499.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-22",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-22",
+  "ablauf": "",
+  "bild": "ffd9e3c3181b0721",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }

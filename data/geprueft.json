@@ -33286,5 +33286,113 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1213093220": {
+  "id": "1213093220",
+  "erfasst": "2026-12-22 12:00",
+  "geprueft": "2026-12-22 12:00",
+  "title": "Cube Reaction Hybrid Performance E-Bike Hardtrail MTB 27,5 Zoll",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-performance-e-bike-hardtrail-mtb-27-5-zoll-1213093220/",
+  "price": 1499.0,
+  "entfernung_km": 146.1,
+  "ort": "Wien",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-22",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "bewertet",
+  "grund": "74 % über Schätzwert",
+  "defekt": false,
+  "jahr": 2021,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Cube",
+   "modell": "Reaction Hybrid Performance 500 (Rahmengröße XS, 27,5 Zoll)",
+   "modelljahr": 2021,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line",
+   "akku_wh": 500,
+   "uvp_eur": 2349,
+   "laufleistung_km": null,
+   "schaeden": "Keine eindeutigen Schäden auf den Fotos erkennbar; leichte Verschmutzung der Reifen",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell und Motor stimmen mit der Herstellerspezifikation überein, aber die Farbe weicht ab und der Kilometerstand fehlt, daher vor dem Kauf Display-Foto und Gesamtkilometer anfragen."
+  },
+  "calc": {
+   "mileage": null,
+   "drive": "Performance Line",
+   "brand": "cube",
+   "battery_wh": 500,
+   "age": 5,
+   "year": 2021,
+   "uvp": 2349,
+   "uvp_quelle": "Spezifikation",
+   "kaufrabatt_pct": 5,
+   "strassenpreis": 2232,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 1121,
+   "privatabschlag_pct": 15,
+   "km_abschlag_pct": 0.0,
+   "system_abschlag_pct": -5,
+   "service_pct": 5,
+   "servicekosten": 45,
+   "intact_value": 953,
+   "condition_factor": 1.0,
+   "value": 860,
+   "formelwert": 860,
+   "comparables": 7,
+   "comparable_median": 1791,
+   "gedeckelt": false,
+   "vergleiche": [
+    {
+     "preis": 1300.0,
+     "titel": "Cube Reaction Hybrid Performance 625",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-performance-625-780039114/"
+    },
+    {
+     "preis": 1490.0,
+     "titel": "CUBE Reaction Hybrid Performance 500 - Bosch E-MTB - Modell 2021",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-performance-500-bosch-e-mtb-modell-2021-1512710386/"
+    },
+    {
+     "preis": 1600.0,
+     "titel": "MTB Cube Gr. M",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mtb-cube-gr-m-1187092370/"
+    },
+    {
+     "preis": 1990.0,
+     "titel": "Cube Reaction Hybrid SL - Bosch E-MTB - nur ca. 800 km",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-sl-bosch-e-mtb-nur-ca-800-km-1466444088/"
+    },
+    {
+     "preis": 2000.0,
+     "titel": "Cube Reaction Hybrid Race 625 / BJ2021",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-race-625-bj2021-1992541694/"
+    },
+    {
+     "preis": 2100.0,
+     "titel": "E bike Cube",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-cube-883471997/"
+    },
+    {
+     "preis": 2600.0,
+     "titel": "E-Bike Cube Reaction Hybrid SL 625 29",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-cube-reaction-hybrid-sl-625-29-881148851/"
+    }
+   ],
+   "markt_interessant": true
+  },
+  "zustand_notizen": [],
+  "rabatt_pct": -74,
+  "thumb": true
  }
 }
