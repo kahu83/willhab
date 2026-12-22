@@ -2180,14 +2180,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-21",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-22",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-21",
   "ablauf": "",
   "bild": "0000000019fbfbff",
   "wieder_eingestellt_von": "970177709",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1400039037"
  },
  "2022334561": {
   "id": "2022334561",
@@ -2407,6 +2407,64 @@
   "ablauf": "",
   "bild": "ffd9e3c3181b0721",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "2112630433": {
+  "id": "2112630433",
+  "titel": "E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-2112630433/",
+  "erfasst": "2026-12-22",
+  "online_seit": "2026-12-22",
+  "online_seit_original": "2026-12-22",
+  "preise": [
+   {
+    "datum": "2026-12-22",
+    "preis": 1500.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-22",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-22",
+  "ablauf": "",
+  "bild": "7c3c1c0c00017b7b",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1400039037": {
+  "id": "1400039037",
+  "titel": "E-Bike ELEGLIDE M1 PLUS 27,5\" Elektro-Mountainbike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-eleglide-m1-plus-27-5-elektro-mountainbike-1400039037/",
+  "erfasst": "2026-12-22",
+  "online_seit": "2026-12-22",
+  "online_seit_original": "2026-11-24",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 940.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 700.0
+   },
+   {
+    "datum": "2026-12-22",
+    "preis": 550.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-22",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-22",
+  "ablauf": "",
+  "bild": "01000000d0fbffff",
+  "wieder_eingestellt_von": "2091819017",
   "wieder_eingestellt_als": ""
  }
 }
