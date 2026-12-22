@@ -2516,5 +2516,30 @@
   "bild": "fef8800093dbfcfc",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "2065228546": {
+  "id": "2065228546",
+  "titel": "E-Bike KTM Macina Sport XT 11 CX5+, Akku 500, Rahmen 60 mit Top-Ausstattung",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-macina-sport-xt-11-cx5-akku-500-rahmen-60-mit-top-ausstattung-2065228546/",
+  "erfasst": "2026-12-22",
+  "online_seit": "2026-12-22",
+  "online_seit_original": "2026-12-22",
+  "preise": [
+   {
+    "datum": "2026-12-22",
+    "preis": 1100.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-22",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-22",
+  "ablauf": "",
+  "bild": "ff83a2b0deff8000",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
