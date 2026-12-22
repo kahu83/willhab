@@ -1679,14 +1679,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-20",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-22",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-21",
   "ablauf": "2027-02-03",
   "bild": "00000000ecdfffff",
   "wieder_eingestellt_von": "1383482572",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1858564120"
  },
  "2078469824": {
   "id": "2078469824",
@@ -2320,6 +2320,43 @@
   "ablauf": "",
   "bild": "0181c04009e0ecdf",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1858564120": {
+  "id": "1858564120",
+  "titel": "Colnago Ferrari Fully",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/colnago-ferrari-fully-1858564120/",
+  "erfasst": "2026-12-22",
+  "online_seit": "2026-12-22",
+  "online_seit_original": "2026-12-11",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 495.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1250.0
+   },
+   {
+    "datum": "2026-12-22",
+    "preis": 600.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-22",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-22",
+  "ablauf": "",
+  "bild": "00000000afffffff",
+  "wieder_eingestellt_von": "1666593003",
   "wieder_eingestellt_als": ""
  }
 }
