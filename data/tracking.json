@@ -2466,5 +2466,30 @@
   "bild": "01000000d0fbffff",
   "wieder_eingestellt_von": "2091819017",
   "wieder_eingestellt_als": ""
+ },
+ "1499811876": {
+  "id": "1499811876",
+  "titel": "Trekking Heren-E-bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/trekking-heren-e-bike-1499811876/",
+  "erfasst": "2026-12-22",
+  "online_seit": "2026-12-22",
+  "online_seit_original": "2026-12-22",
+  "preise": [
+   {
+    "datum": "2026-12-22",
+    "preis": 1300.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-22",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-22",
+  "ablauf": "",
+  "bild": "c780000001cb7d7f",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
