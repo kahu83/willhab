@@ -2776,14 +2776,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-23",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-23",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-23",
   "ablauf": "",
   "bild": "00000001cbdfffff",
   "wieder_eingestellt_von": "1016744252",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1740500361"
  },
  "883822187": {
   "id": "883822187",
@@ -2820,6 +2820,51 @@
   "ablauf": "",
   "bild": "00000000b9ffffff",
   "wieder_eingestellt_von": "1400039037",
+  "wieder_eingestellt_als": ""
+ },
+ "1740500361": {
+  "id": "1740500361",
+  "titel": "E-Bike NILOX J5 PLUS - 36V 9,6 Ah 26\"x1.75\"",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-nilox-j5-plus-36v-9-6-ah-26-x1-75-1740500361/",
+  "erfasst": "2026-12-23",
+  "online_seit": "2026-12-23",
+  "online_seit_original": "2026-12-07",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1050.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 495.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 699.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-23",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-23",
+  "ablauf": "",
+  "bild": "030100011bdfffff",
+  "wieder_eingestellt_von": "1689596289",
   "wieder_eingestellt_als": ""
  }
 }
