@@ -2238,14 +2238,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-21",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-23",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-22",
   "ablauf": "2027-02-04",
   "bild": "00000000ffffffff",
   "wieder_eingestellt_von": "1905821123",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1016744252"
  },
  "1085829483": {
   "id": "1085829483",
@@ -2590,6 +2590,43 @@
   "ablauf": "",
   "bild": "39000008f8fcfdfc",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1016744252": {
+  "id": "1016744252",
+  "titel": "Lastenrad 'Kinderkutsche' e-bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/lastenrad-kinderkutsche-e-bike-1016744252/",
+  "erfasst": "2026-12-23",
+  "online_seit": "2026-12-23",
+  "online_seit_original": "2026-12-07",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1050.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 495.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 1000.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-23",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-23",
+  "ablauf": "",
+  "bild": "000001098fffffff",
+  "wieder_eingestellt_von": "1490254228",
   "wieder_eingestellt_als": ""
  }
 }
