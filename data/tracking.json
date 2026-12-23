@@ -1878,14 +1878,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-20",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-24",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-23",
   "ablauf": "2027-02-03",
   "bild": "ff10000081dfdfff",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "2037889034"
  },
  "1575534093": {
   "id": "1575534093",
@@ -2944,6 +2944,35 @@
   "ablauf": "",
   "bild": "ff8c81819b8b981f",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "2037889034": {
+  "id": "2037889034",
+  "titel": "Cannondale Cujo Neo 29er (M) Ebike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cannondale-cujo-neo-29er-m-ebike-2037889034/",
+  "erfasst": "2026-12-24",
+  "online_seit": "2026-12-23",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-24",
+    "preis": 990.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-24",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-24",
+  "ablauf": "",
+  "bild": "ff380000089fdfff",
+  "wieder_eingestellt_von": "1593372100",
   "wieder_eingestellt_als": ""
  }
 }
