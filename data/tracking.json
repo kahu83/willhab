@@ -2677,5 +2677,30 @@
   "bild": "000000003fffffff",
   "wieder_eingestellt_von": "2039018523",
   "wieder_eingestellt_als": ""
+ },
+ "1046509564": {
+  "id": "1046509564",
+  "titel": "Fischer e-Bike Damen Trekking Fahrrad Viator 5.0i",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-e-bike-damen-trekking-fahrrad-viator-5-0i-1046509564/",
+  "erfasst": "2026-12-23",
+  "online_seit": "2026-12-23",
+  "online_seit_original": "2026-12-23",
+  "preise": [
+   {
+    "datum": "2026-12-23",
+    "preis": 550.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-23",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-23",
+  "ablauf": "",
+  "bild": "7f336000187c7808",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
