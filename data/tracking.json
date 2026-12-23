@@ -2866,5 +2866,30 @@
   "bild": "030100011bdfffff",
   "wieder_eingestellt_von": "1689596289",
   "wieder_eingestellt_als": ""
+ },
+ "1909766520": {
+  "id": "1909766520",
+  "titel": "KTM Macina Cross",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-1909766520/",
+  "erfasst": "2026-12-23",
+  "online_seit": "2026-12-23",
+  "online_seit_original": "2026-12-23",
+  "preise": [
+   {
+    "datum": "2026-12-23",
+    "preis": 1200.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-23",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-23",
+  "ablauf": "",
+  "bild": "d7d70880c0989b3b",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
