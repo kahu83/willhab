@@ -2350,14 +2350,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-22",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-23",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-22",
   "ablauf": "",
   "bild": "00000000afffffff",
   "wieder_eingestellt_von": "1666593003",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1857033023"
  },
  "1899013388": {
   "id": "1899013388",
@@ -2458,14 +2458,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-22",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-23",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-22",
   "ablauf": "",
   "bild": "01000000d0fbffff",
   "wieder_eingestellt_von": "2091819017",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "883822187"
  },
  "1499811876": {
   "id": "1499811876",
@@ -2620,14 +2620,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-23",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-23",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-23",
   "ablauf": "",
   "bild": "000001098fffffff",
   "wieder_eingestellt_von": "1490254228",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1689596289"
  },
  "1641615856": {
   "id": "1641615856",
@@ -2701,6 +2701,125 @@
   "ablauf": "",
   "bild": "7f336000187c7808",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1857033023": {
+  "id": "1857033023",
+  "titel": "Ferrari Fully 48V über 35km/ h",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ferrari-fully-48v-ueber-35km-h-1857033023/",
+  "erfasst": "2026-12-23",
+  "online_seit": "2026-12-23",
+  "online_seit_original": "2026-12-11",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 495.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1250.0
+   },
+   {
+    "datum": "2026-12-22",
+    "preis": 600.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 600.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-23",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-23",
+  "ablauf": "",
+  "bild": "00000000afffffff",
+  "wieder_eingestellt_von": "1858564120",
+  "wieder_eingestellt_als": ""
+ },
+ "1689596289": {
+  "id": "1689596289",
+  "titel": "Conway Crossbike 8Gang Nexus Mittelmotor Akku neu",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/conway-crossbike-8gang-nexus-mittelmotor-akku-neu-1689596289/",
+  "erfasst": "2026-12-23",
+  "online_seit": "2026-12-23",
+  "online_seit_original": "2026-12-07",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1050.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 495.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 1000.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-23",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-23",
+  "ablauf": "",
+  "bild": "00000001cbdfffff",
+  "wieder_eingestellt_von": "1016744252",
+  "wieder_eingestellt_als": ""
+ },
+ "883822187": {
+  "id": "883822187",
+  "titel": "Conway Crossbike 8 Gang Nabenmotor ohne Akku",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/conway-crossbike-8-gang-nabenmotor-ohne-akku-883822187/",
+  "erfasst": "2026-12-23",
+  "online_seit": "2026-12-23",
+  "online_seit_original": "2026-11-24",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 940.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 700.0
+   },
+   {
+    "datum": "2026-12-22",
+    "preis": 550.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 400.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-23",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-23",
+  "ablauf": "",
+  "bild": "00000000b9ffffff",
+  "wieder_eingestellt_von": "1400039037",
   "wieder_eingestellt_als": ""
  }
 }
