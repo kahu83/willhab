@@ -34442,5 +34442,89 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1608569415": {
+  "id": "1608569415",
+  "erfasst": "2026-12-23 19:00",
+  "geprueft": "2026-12-23 19:00",
+  "title": "Victoria eBike mit Fahrradtasche",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/victoria-ebike-mit-fahrradtasche-1608569415/",
+  "price": 999.0,
+  "entfernung_km": 155.0,
+  "ort": "Sinabelkirchen",
+  "zustand": "Neuwertig",
+  "online_seit": "2026-12-23",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "bewertet",
+  "grund": "2 % unter Schätzwert",
+  "defekt": false,
+  "jahr": 2022,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": 1140,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Victoria",
+   "modell": "eTrekking (Variante nicht eindeutig erkennbar)",
+   "modelljahr": 2022,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line Plus",
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": 1140,
+   "schaeden": "",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Rahmen, Bosch-Display und PowerPack 500 passen zur eTrekking-Reihe 2022; Variante, Modelljahr und Motorlinie sind nicht sicher belegt, die Laufleistung stammt aus dem Text und dem Display-Foto."
+  },
+  "calc": {
+   "mileage": 1140,
+   "drive": "Active Line Plus",
+   "brand": null,
+   "battery_wh": 500,
+   "age": 4,
+   "year": 2022,
+   "uvp": 2800,
+   "uvp_quelle": "geschätzt",
+   "kaufrabatt_pct": 20,
+   "strassenpreis": 2240,
+   "altersabschlag_pct": 46,
+   "haendlerwert": 1210,
+   "privatabschlag_pct": 15,
+   "km_abschlag_pct": 5.0,
+   "system_abschlag_pct": -5,
+   "service_pct": 5,
+   "servicekosten": 54,
+   "intact_value": 1028,
+   "condition_factor": 1.05,
+   "value": 1023,
+   "formelwert": 1023,
+   "comparables": 3,
+   "comparable_median": null,
+   "gedeckelt": false,
+   "vergleiche": [
+    {
+     "preis": 1460.0,
+     "titel": "Victoria eTrekking 8.8 Wave E-Bike",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/victoria-etrekking-8-8-wave-e-bike-1052299408/"
+    },
+    {
+     "preis": 1899.0,
+     "titel": "E-Bike Victoria eAdventure, türkis, für Damen",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-victoria-eadventure-tuerkis-fuer-damen-971094950/"
+    },
+    {
+     "preis": 1989.0,
+     "titel": "Victoria eTrekking 6.5 Wave neuwertig Fahrrad E-Bike",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/victoria-etrekking-6-5-wave-neuwertig-fahrrad-e-bike-1492343459/"
+    }
+   ],
+   "markt_interessant": false
+  },
+  "zustand_notizen": [],
+  "rabatt_pct": 2,
+  "thumb": true
  }
 }

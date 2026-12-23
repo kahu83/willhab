@@ -2920,5 +2920,30 @@
   "bild": "e38101050b0f1f3f",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "1608569415": {
+  "id": "1608569415",
+  "titel": "Victoria eBike mit Fahrradtasche",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/victoria-ebike-mit-fahrradtasche-1608569415/",
+  "erfasst": "2026-12-23",
+  "online_seit": "2026-12-23",
+  "online_seit_original": "2026-12-23",
+  "preise": [
+   {
+    "datum": "2026-12-23",
+    "preis": 999.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-23",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-23",
+  "ablauf": "",
+  "bild": "ff8c81819b8b981f",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }

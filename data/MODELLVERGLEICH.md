@@ -2,6 +2,32 @@
 
 Täglich bis zu 5 Fotoprüfungen, bis 2026-12-25.
 
+## 2026-12-23: Haiku 3 · Sonnet 0 · gleich 1
+
+### [Fischer e-Bike Damen Trekking Fahrrad Viator 5.0i](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-e-bike-damen-trekking-fahrrad-viator-5-0i-1046509564/) – 550 €
+- **Haiku:** Fischer Viator 5.0i Lady (Trapez, RH 49 cm), Bj. 2021, Brose, UVP 2.299 €, 1018 km → Formelwert 930 €
+- **Sonnet:** Fischer Viator 5.0i Damen Trekking (Tiefeinsteiger, 49 cm), Bj. ?, Brose, UVP ?, 1018 km → Formelwert 1.090 €
+- **Opus:** Sieger **Haiku** · Modell beide, Jahr Haiku, Motor beide, UVP Haiku · preisrelevant: ja
+- Motor, Modell und 1018 km stimmen bei beiden; A liefert zusätzlich 418 Wh und eine plausible UVP von 2.299 € (Lady-Version mit 49-cm-Rahmen), wobei das Modelljahr 2021 nicht belegt ist (2020 mit 2.199 € möglich). Ohne UVP lässt sich der Wert bei B kaum ableiten; mit A liegt der Zeitwert grob bei 700–900 €, sodass 550 € günstig wirkt.
+
+### [KTM Macina Cross](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-1909766520/) – 1.200 €
+- **Haiku:** KTM Macina Cross 620, Bj. 2021, Bosch Performance Line CX, UVP 3.199 €, 12940 km → Formelwert 1.083 €
+- **Sonnet:** KTM Macina Cross (Herren, Bosch Performance Line CX, PowerTube 625), Bj. 2020, Bosch Performance Line CX, UVP ?, 12940 km → Formelwert 1.557 €
+- **Opus:** Sieger **Haiku** · Modell Haiku, Jahr keiner, Motor beide, UVP keiner · preisrelevant: nein
+- A trifft das Modell 620 und nennt eine UVP, aber 2021 mit 3.199 € passt nicht zusammen (3.199 € ist die UVP von 2020, 2021 kostete 3.299–3.399 €), und die schwarz-weiß-rote Farbe passt zu keinem der beiden Jahre. Die Spanne von 3.199–3.399 € und 12.940 km sind bei beiden gleich, daher ändert sich der Schätzwert kaum.
+
+### [Victoria eBike mit Fahrradtasche](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/victoria-ebike-mit-fahrradtasche-1608569415/) – 999 €
+- **Haiku:** Victoria eTrekking (Variante nicht eindeutig erkennbar), Bj. 2022, Bosch Active Line Plus, UVP ?, 1140 km → Formelwert 1.096 €
+- **Sonnet:** Victoria Victoria eTrekking (Herren, Variante unbekannt), Bj. ?, Bosch, UVP ?, 1140 km → Formelwert 1.096 €
+- **Opus:** Sieger **Haiku** · Modell beide, Jahr Haiku, Motor Haiku, UVP keiner · preisrelevant: ja
+- Der halb integrierte PowerPack 500 unter der Kunststoffabdeckung gibt es erst ab der eTrekking-Generation 2022, und diese Modelle haben durchweg Active Line Plus. Damit sind As Modelljahr und Motorlinie richtig, Bs null-Werte zu vorsichtig. Mit einer UVP von etwa 2.500–2.800 € und 1.140 km ist der Schätzwert genauer; 999 € sind marktgerecht bis günstig.
+
+### [Sushi Maki M1 - L](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sushi-maki-m1-l-919715184/) – 370 €
+- **Haiku:** Sushi Maki M1 (Rahmengröße L), Bj. ?, andere, UVP 999 €, ? km → Formelwert 349 €
+- **Sonnet:** Sushi Maki M1 L (60 cm), Singlespeed, Bj. ?, andere, UVP 999 €, ? km → Formelwert 349 €
+- **Opus:** Sieger **gleich** · Modell beide, Jahr beide, Motor beide, UVP beide · preisrelevant: nein
+- A und B sind bei Modell, Motor (200 W Hinterradnabe, Xofo), Akku (125 Wh) und UVP (999 €) identisch und korrekt; B nennt nur zusätzlich den Zweitakku (Neupreis ca. 200 €) und gibt eine höhere Sicherheit an. Der Schätzwert ändert sich dadurch nicht, der Zweitakku ist höchstens ein kleines Plus beim Preis.
+
 ## 2026-12-22: Haiku 1 · Sonnet 4 · gleich 0
 
 ### [KTM Macina P610 H 51](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-p610-h-51-1766563887/) – 1.500 €
