@@ -2817,14 +2817,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-23",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-24",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-23",
   "ablauf": "",
   "bild": "00000000b9ffffff",
   "wieder_eingestellt_von": "1400039037",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1404028805"
  },
  "1740500361": {
   "id": "1740500361",
@@ -3048,6 +3048,47 @@
   "ablauf": "",
   "bild": "fc387072b8df5f00",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1404028805": {
+  "id": "1404028805",
+  "titel": "Weihnachtsgeschenk - E-Citibike 26 Zoll mit Zubehör",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weihnachtsgeschenk-e-citibike-26-zoll-mit-zubehoer-1404028805/",
+  "erfasst": "2026-12-24",
+  "online_seit": "2026-12-24",
+  "online_seit_original": "2026-11-24",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 940.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 700.0
+   },
+   {
+    "datum": "2026-12-22",
+    "preis": 550.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 400.0
+   },
+   {
+    "datum": "2026-12-24",
+    "preis": 740.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-24",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-24",
+  "ablauf": "",
+  "bild": "6020000018ffffff",
+  "wieder_eingestellt_von": "883822187",
   "wieder_eingestellt_als": ""
  }
 }
