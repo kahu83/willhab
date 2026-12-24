@@ -2999,5 +2999,30 @@
   "bild": "ffbfa1a3800f0a0e",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "1361607911": {
+  "id": "1361607911",
+  "titel": "E-MTB CONVEY Cairon S 727 S black/ Black matt",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-mtb-convey-cairon-s-727-s-black-black-matt-1361607911/",
+  "erfasst": "2026-12-24",
+  "online_seit": "2026-12-24",
+  "online_seit_original": "2026-12-24",
+  "preise": [
+   {
+    "datum": "2026-12-24",
+    "preis": 1100.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-24",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-24",
+  "ablauf": "",
+  "bild": "ff080101c1dbffff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
