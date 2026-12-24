@@ -2673,14 +2673,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-23",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-24",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-24",
   "ablauf": "2027-02-06",
   "bild": "000000003fffffff",
   "wieder_eingestellt_von": "2039018523",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "2103877569"
  },
  "1046509564": {
   "id": "1046509564",
@@ -3089,6 +3089,84 @@
   "ablauf": "",
   "bild": "6020000018ffffff",
   "wieder_eingestellt_von": "883822187",
+  "wieder_eingestellt_als": ""
+ },
+ "2103877569": {
+  "id": "2103877569",
+  "titel": "MV Agusta AMO E-Bike mit 11-Gang SRAM Schaltung! Nur 200km + Rechnung",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mv-agusta-amo-e-bike-mit-11-gang-sram-schaltung-nur-200km-rechnung-2103877569/",
+  "erfasst": "2026-12-24",
+  "online_seit": "2026-12-24",
+  "online_seit_original": "2026-12-10",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 750.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 700.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 600.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 1400.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 1450.0
+   },
+   {
+    "datum": "2026-12-24",
+    "preis": 1280.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-24",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-24",
+  "ablauf": "",
+  "bild": "0000001f3fffffff",
+  "wieder_eingestellt_von": "1641615856",
+  "wieder_eingestellt_als": ""
+ },
+ "1023569865": {
+  "id": "1023569865",
+  "titel": "E Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-1023569865/",
+  "erfasst": "2026-12-24",
+  "online_seit": "2026-12-24",
+  "online_seit_original": "2026-12-24",
+  "preise": [
+   {
+    "datum": "2026-12-24",
+    "preis": 1400.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-24",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-24",
+  "ablauf": "",
+  "bild": "100002a0e6f6e6e7",
+  "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
  }
 }
