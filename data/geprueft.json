@@ -34396,5 +34396,133 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "880836204": {
+  "id": "880836204",
+  "erfasst": "2026-12-24 02:29",
+  "geprueft": "2026-12-24 02:29",
+  "title": "KTM Macina Cross XT 11 CX5 E-Bike (RH 56 cm) - Top Zustand, wenig km, großes Service inkl. Neuteilen!",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-rh-56-cm-top-zustand-wenig-km-grosses-service-inkl-neuteilen-880836204/",
+  "price": 1450.0,
+  "entfernung_km": 100.0,
+  "ort": "Pfaffenschlag bei Waidhofen a.d.Thaya",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-17",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "bewertet",
+  "grund": "83 % über Schätzwert",
+  "defekt": true,
+  "jahr": 2019,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "KTM",
+   "modell": "Macina Cross XT 11 CX5 (Herren, Rahmenhöhe 56 cm)",
+   "modelljahr": 2019,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": 500,
+   "uvp_eur": 3299,
+   "laufleistung_km": null,
+   "schaeden": "Keine eindeutigen Schäden auf den Fotos erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell und Motor stimmen mit der Herstellerspezifikation überein, der Kilometerstand fehlt, und der laut Inserat verbaute Tuning-Chip macht das Rad im öffentlichen Straßenverkehr unzulässig."
+  },
+  "calc": {
+   "mileage": null,
+   "drive": "Performance Line CX",
+   "brand": "ktm",
+   "battery_wh": 500,
+   "age": 7,
+   "year": 2019,
+   "uvp": 3299,
+   "uvp_quelle": "Spezifikation",
+   "kaufrabatt_pct": 10,
+   "strassenpreis": 2969,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1290,
+   "privatabschlag_pct": 15,
+   "km_abschlag_pct": 0.0,
+   "system_abschlag_pct": -5,
+   "service_pct": 5,
+   "servicekosten": 42,
+   "intact_value": 1096,
+   "condition_factor": 0.8,
+   "value": 791,
+   "formelwert": 791,
+   "comparables": 10,
+   "comparable_median": 1328,
+   "gedeckelt": false,
+   "vergleiche": [
+    {
+     "preis": 940.0,
+     "titel": "KTM MACINA CROSS XT 11 CX5 E-BIKE",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-970177709/"
+    },
+    {
+     "preis": 1100.0,
+     "titel": "E-Bike KTM Macina Sport XT 11 CX5+, Akku 500, Rahmen 60 mit Top-Aussta",
+     "jahr": 2018,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-macina-sport-xt-11-cx5-akku-500-rahmen-60-mit-top-ausstattung-2065228546/"
+    },
+    {
+     "preis": 1299.0,
+     "titel": "KTM E-Bike MACINA SPORT 9 CX5 Schwarz BAUJAHR 2018 Scheibenbremsen",
+     "jahr": 2018,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-macina-sport-9-cx5-schwarz-baujahr-2018-scheibenbremsen-1338264573/"
+    },
+    {
+     "preis": 1450.0,
+     "titel": "KTM Macina 273 E-Bike",
+     "jahr": 2018,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-273-e-bike-1026644872/"
+    },
+    {
+     "preis": 1450.0,
+     "titel": "KTM Macina 293 E-Bike",
+     "jahr": 2018,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-293-e-bike-1708943664/"
+    },
+    {
+     "preis": 1500.0,
+     "titel": "KTM Macina pro Cross 10",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-pro-cross-10-1469569592/"
+    },
+    {
+     "preis": 1500.0,
+     "titel": "KTM Macina Scout 271",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-scout-271-1548795915/"
+    },
+    {
+     "preis": 1650.0,
+     "titel": "Verkaufe KTM Macina Sport XT 11 CX5 PT",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-11-cx5-pt-1894049300/"
+    },
+    {
+     "preis": 1700.0,
+     "titel": "Verkaufe KTM Macina Sport XT 11 CX 5 PT",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/verkaufe-ktm-macina-sport-xt-11-cx-5-pt-1856581840/"
+    },
+    {
+     "preis": 1850.0,
+     "titel": "KTM Macina Scaud 272 LFC 46cm, S, 27,5\"",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-scaud-272-lfc-46cm-s-27-5-1520072440/"
+    }
+   ],
+   "markt_interessant": true
+  },
+  "zustand_notizen": [
+   "Defekt/Unfall allgemein (-20%)"
+  ],
+  "rabatt_pct": -83,
+  "thumb": true
  }
 }

@@ -2974,5 +2974,30 @@
   "bild": "ff380000089fdfff",
   "wieder_eingestellt_von": "1593372100",
   "wieder_eingestellt_als": ""
+ },
+ "880836204": {
+  "id": "880836204",
+  "titel": "KTM Macina Cross XT 11 CX5 E-Bike (RH 56 cm) - Top Zustand, wenig km, großes Service inkl. Neuteilen!",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-rh-56-cm-top-zustand-wenig-km-grosses-service-inkl-neuteilen-880836204/",
+  "erfasst": "2026-12-24",
+  "online_seit": "2026-12-17",
+  "online_seit_original": "2026-12-17",
+  "preise": [
+   {
+    "datum": "2026-12-24",
+    "preis": 1450.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-24",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-24",
+  "ablauf": "",
+  "bild": "ffbfa1a3800f0a0e",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
