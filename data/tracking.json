@@ -3024,5 +3024,30 @@
   "bild": "ff080101c1dbffff",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "1472258243": {
+  "id": "1472258243",
+  "titel": "BULLS Six 50 EVO2 Damen",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bulls-six-50-evo2-damen-1472258243/",
+  "erfasst": "2026-12-24",
+  "online_seit": "2026-12-24",
+  "online_seit_original": "2026-12-24",
+  "preise": [
+   {
+    "datum": "2026-12-24",
+    "preis": 999.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-24",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-24",
+  "ablauf": "",
+  "bild": "fc387072b8df5f00",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
