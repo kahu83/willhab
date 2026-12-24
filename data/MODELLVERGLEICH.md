@@ -2,6 +2,38 @@
 
 Täglich bis zu 5 Fotoprüfungen, bis 2026-12-25.
 
+## 2026-12-24: Haiku 1 · Sonnet 2 · gleich 2
+
+### [KTM Macina Cross XT 11 CX5 E-Bike (RH 56 cm) - Top Zustand, wenig km, großes Service inkl. Neuteilen!](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-rh-56-cm-top-zustand-wenig-km-grosses-service-inkl-neuteilen-880836204/) – 1.450 €
+- **Haiku:** KTM Macina Cross XT 11 CX5 (Herren, Rahmenhöhe 56 cm), Bj. 2019, Bosch Performance Line CX, UVP 3.299 €, ? km → Formelwert 791 €
+- **Sonnet:** KTM Macina Cross XT 11 CX5, Bj. 2019, Bosch Performance Line CX, UVP 3.299 €, ? km → Formelwert 791 €
+- **Opus:** Sieger **gleich** · Modell beide, Jahr beide, Motor beide, UVP beide · preisrelevant: nein
+- A und B stimmen bei allen preisrelevanten Feldern überein, und Etikett sowie Herstellerdaten bestätigen sie (2019, Bosch Performance CX, 500 Wh, UVP 3.299 €). A liefert die Rahmenhöhe und eine Schadensangabe, B die genaueren Quellenangaben; am Schätzwert ändert das nichts, der Tuning-Chip ohne Straßenzulassung drückt den Preis bei beiden gleich.
+
+### [E-MTB CONVEY Cairon S 727 S black/ Black matt](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-mtb-convey-cairon-s-727-s-black-black-matt-1361607911/) – 1.100 €
+- **Haiku:** Conway Cairon S 727 Hardtail (Diamant, Gr. S), Bj. ?, Bosch Performance Line CX, UVP 3.699 €, 7868 km → Formelwert 907 €
+- **Sonnet:** Conway Cairon S 727 (Hardtail, Diamant, schwarz matt), Bj. 2021, Bosch Performance Line CX, UVP 3.699 €, 7868 km → Formelwert 1.002 €
+- **Opus:** Sieger **Sonnet** · Modell beide, Jahr Sonnet, Motor beide, UVP beide · preisrelevant: nein
+- Der Unterschied ist nur das Modelljahr: B leitet 2021 nachvollziehbar aus dem Kiox-Display ab, A lässt es offen und nutzt trotzdem die UVP von 2021. Selbst bei MJ 2020 (Purion, UVP 3.499 €) wären es nur 200 € UVP-Differenz, was den Schätzwert bei ca. 7.900 km kaum verändert.
+
+### [BULLS Six 50 EVO2 Damen](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bulls-six-50-evo2-damen-1472258243/) – 999 €
+- **Haiku:** BULLS Six50 Evo 2 Damen, Bj. 2019, Bosch Performance Line CX, UVP 3.399 €, ? km → Formelwert 1.019 €
+- **Sonnet:** BULLS Six50 Evo 2 Damen (Wave), Bj. 2019, Bosch Performance Line CX, UVP 3.399 €, ? km → Formelwert 1.019 €
+- **Opus:** Sieger **gleich** · Modell beide, Jahr beide, Motor beide, UVP beide · preisrelevant: nein
+- A und B stimmen bei Modell, Jahr, Motor, UVP (3.399 €, durch Katalog bestätigt) und fehlender Laufleistung überein. Sie unterscheiden sich nur bei Sicherheitsstufe, Quellenangabe und dem Namenszusatz 'Wave', was den Schätzwert nicht ändert.
+
+### [Diamant Achat + Deluxe E Bike Bosch 28Zoll Neu mit 90km](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/diamant-achat-deluxe-e-bike-bosch-28zoll-neu-mit-90km-2091888791/) – 850 €
+- **Haiku:** Diamant Achat Deluxe+ (Tiefeinsteiger, Rahmengröße S/45 cm, 28 Zoll), Bj. ?, Bosch Active Line Plus, UVP 2.699 €, 86 km → Formelwert 986 €
+- **Sonnet:** Diamant Achat Deluxe+ (Achat+ Deluxe) Tiefeinsteiger, Akku Gepäckträger, Rahmen 45 cm / S, Bj. ?, Bosch Active Line Plus, UVP 2.699 €, 86.9 km → Formelwert 986 €
+- **Opus:** Sieger **Sonnet** · Modell beide, Jahr beide, Motor beide, UVP beide · preisrelevant: nein
+- Beide Ergebnisse sind inhaltlich identisch (Modell, Motor, 500 Wh, UVP 2.699 €; die Farbe Indischrot grenzt das Modelljahr auf 2018/2019 ein). B gibt die Laufleistung exakt mit 86,9 km statt abgerundet 86 km an, was den Schätzwert nicht ändert.
+
+### [Cannondale Cujo Neo 29er (M) Ebike](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cannondale-cujo-neo-29er-m-ebike-2037889034/) – 990 €
+- **Haiku:** Cannondale Cujo Neo 29er (M) Eigenaufbau, Bj. ?, Shimano, UVP 3.399 €, ? km → Formelwert 1.245 €
+- **Sonnet:** Cannondale Cujo Neo 29 (Eigenaufbau), Bj. ?, Bosch, UVP ?, ? km → Formelwert 1.099 €
+- **Opus:** Sieger **Haiku** · Modell beide, Jahr beide, Motor Haiku, UVP Haiku · preisrelevant: ja
+- B vermutet fälschlich einen Bosch-Antrieb und gibt keine UVP an, A erkennt richtig den Shimano Steps E8000 und nennt eine passende Referenz-UVP (2.899–3.399 € je nach Variante). Der Schätzwert ändert sich nur moderat, weil beim Eigenaufbau ohne Baujahr und Kilometerstand jede UVP nur ein grober Richtwert ist.
+
 ## 2026-12-23: Haiku 3 · Sonnet 0 · gleich 1
 
 ### [Fischer e-Bike Damen Trekking Fahrrad Viator 5.0i](https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fischer-e-bike-damen-trekking-fahrrad-viator-5-0i-1046509564/) – 550 €
