@@ -3324,5 +3324,80 @@
   "bild": "000000021ddfffff",
   "wieder_eingestellt_von": "1857033023",
   "wieder_eingestellt_als": ""
+ },
+ "1444617482": {
+  "id": "1444617482",
+  "titel": "Cube E-MTB mit 500 Bosch Akku",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-mtb-mit-500-bosch-akku-1444617482/",
+  "erfasst": "2026-12-25",
+  "online_seit": "2026-12-25",
+  "online_seit_original": "2026-12-25",
+  "preise": [
+   {
+    "datum": "2026-12-25",
+    "preis": 1000.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-25",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-25",
+  "ablauf": "",
+  "bild": "1c0c0680f8fcfcf8",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1348279315": {
+  "id": "1348279315",
+  "titel": "KTM Macina Cross 9 CX4 E-Bike | Bosch Performance CX",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-9-cx4-e-bike-bosch-performance-cx-1348279315/",
+  "erfasst": "2026-12-25",
+  "online_seit": "2026-12-25",
+  "online_seit_original": "2026-12-25",
+  "preise": [
+   {
+    "datum": "2026-12-25",
+    "preis": 1200.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-25",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-25",
+  "ablauf": "",
+  "bild": "fff98981819bf91f",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "2020626139": {
+  "id": "2020626139",
+  "titel": "E - Bike KTM Citybike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-citybike-2020626139/",
+  "erfasst": "2026-12-25",
+  "online_seit": "2026-12-25",
+  "online_seit_original": "2026-12-25",
+  "preise": [
+   {
+    "datum": "2026-12-25",
+    "preis": 750.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-25",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-25",
+  "ablauf": "",
+  "bild": "0cc8c8c9ff333070",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
