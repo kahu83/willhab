@@ -268,8 +268,6 @@ MIN_COMPARABLES = 5   # erst ab so vielen echten Vergleichen gilt der Median als
 MAX_DETAIL_FETCH = 6  # höchstens so viele Vergleichsanzeigen ganz lesen (willhaben 429)
 YEAR_TOL = 1          # Vergleichsräder: Baujahr ±1
 CAP_FACTOR = 1.10     # Formel höchstens Marktwert +10 %
-HINT_FACTOR = 1.30    # 💡 wenn Markt ≥ 1,3 × Formel …
-HINT_PRICE = 0.75     # … und Preis ≥ 25 % unter Markt
 SYS2_RE = re.compile(r"intuvia|nyon\s*\(?20(1[4-9]|20)|purion(?!\s*[24]00)|kiox(?!\s*[35]00)|\bgen\s*[234]\b|cx\s*gen\s*4|powerpack", re.I)
 
 
@@ -409,14 +407,10 @@ def estimate(title, text, zustand="", year=None, new_price=None, mileage=None, b
     r["formelwert"] = r["value"]
     r["comparables"], r["comparable_median"], r["gedeckelt"] = n, med, False
     r["vergleiche"] = sorted(comps, key=lambda c: c["preis"])[:15]
-    r["markt_interessant"] = False
     if med:
         mv = med * r["condition_factor"]
-        # 5) Marktcheck: Formel höchstens Marktwert +10 %
+        # 5) Marktcheck: Formel höchstens Marktwert +10 % (der Markt kann den Wert nur senken)
         if r["value"] > mv * CAP_FACTOR:
             r["value"] = round(mv * CAP_FACTOR)
             r["gedeckelt"] = True
-        # Formel deutlich unter belastbarem Markt -> Hinweis "könnte interessant sein"
-        elif mv >= r["value"] * HINT_FACTOR:
-            r["markt_interessant"] = True
     return r

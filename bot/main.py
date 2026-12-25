@@ -86,7 +86,7 @@ ABEND = os.path.join(ROOT, ".abend.json")
 
 
 def digest(kind, line, url=None):
-    """Hannes 18.12.: 💡-Hinweise, Watchlist-Änderungen, Ablauf-Warnungen und neue Merkliste-Räder nicht sofort,
+    """Hannes 18.12.: Watchlist-Änderungen, Ablauf-Warnungen und neue Merkliste-Räder nicht sofort,
     sondern gesammelt als ein Abend-Push (nach dem 18-Uhr-Slot)."""
     print(f"[abend] {kind}: {line}")
     if DRY:
@@ -97,7 +97,7 @@ def digest(kind, line, url=None):
 
 
 def send_digest():
-    items = load(ABEND, [])
+    items = [i for i in load(ABEND, []) if i.get("art") != "💡 Hinweis"]  # 25.12. abgeschaltet
     try:
         t, g = tageszaehler.today(), tageszaehler.yesterday()
         heute = (f"Geprüfte Bikes: heute bis jetzt {t['geprueft']} ({t['bewertet']} bewertet, {t['defekt']} defekt)"
@@ -108,7 +108,7 @@ def send_digest():
     if not items:
         print("Abend-Push: nichts Neues.", heute)
         return
-    order = ["💡 Hinweis", "Watchlist", "Läuft morgen ab", "Merkliste neu", "Meine Anzeigen"]
+    order = ["Watchlist", "Läuft morgen ab", "Merkliste neu", "Meine Anzeigen"]
     groups = {}
     for it in items:
         groups.setdefault(it["art"], []).append(it)
@@ -160,10 +160,10 @@ def research_budget(state):
 
 def research_check(d, vis, y, odo, est, extra):
     """Nachrecherche: belegte UVP / Modelljahr übernehmen, Schätzwert neu rechnen, Deckel 80 % vom heutigen Neupreis.
-    Rückgabe (est, disc, hint) – ggf. unverändert."""
+    Rückgabe (est, disc) – ggf. unverändert."""
     res = vision.research(d, vis, d["price"], est["value"])
     if not res:
-        return est, 1 - d["price"] / est["value"], _hint(d, est, 1 - d["price"] / est["value"])
+        return est, 1 - d["price"] / est["value"]
     sure = res.get("sicherheit") in ("hoch", "mittel")
     new = est
     if sure and (res.get("uvp_eur") or res.get("modelljahr")):
@@ -191,12 +191,7 @@ def research_check(d, vis, y, odo, est, extra):
     new["recherche"]["wert_vorher"] = est["value"]
     disc = 1 - d["price"] / new["value"]
     print(f"  Recherche: Schätzwert {eur(est['value'])} -> {eur(new['value'])} ({disc:.0%} unter Wert)")
-    return new, disc, _hint(d, new, disc)
-
-
-def _hint(d, est, disc):
-    mv = (est.get("comparable_median") or 0) * est["condition_factor"]
-    return bool(est.get("markt_interessant") and disc < DEAL and d["price"] <= mv * val.HINT_PRICE)
+    return new, disc
 
 
 def vision_budget(state):
@@ -395,19 +390,16 @@ def run_revalue():
         med, n, comps = val.comparable_median(r["title"], c.get("year"), motor, text=f"{c.get('drive')} {v.get('modell') or ''}",
                                               brand=v.get("marke"), model=v.get("modell"), exclude_id=r["id"])
         time.sleep(1)
-        c.update(comparables=n, comparable_median=med, gedeckelt=False, markt_interessant=False,
+        c.update(comparables=n, comparable_median=med, gedeckelt=False,
                  vergleiche=sorted(comps, key=lambda x: x["preis"])[:15])
         if med:
             mv = med * c["condition_factor"]
             if c["value"] > mv * val.CAP_FACTOR:
                 c["value"], c["gedeckelt"] = round(mv * val.CAP_FACTOR), True
-            elif mv >= c["value"] * val.HINT_FACTOR:
-                c["markt_interessant"] = True
         disc = 1 - r["price"] / c["value"] if r.get("price") else None
         if disc is not None:
-            hint = c["markt_interessant"] and disc < DEAL and r["price"] <= (med or 0) * c["condition_factor"] * val.HINT_PRICE
             r["rabatt_pct"] = round(disc * 100)
-            r["verdict"] = "Alarm ≥35%" if disc >= ALERT else "Deal ≥25%" if disc >= DEAL else "Markt-Hinweis" if hint else "bewertet"
+            r["verdict"] = "Alarm ≥35%" if disc >= ALERT else "Deal ≥25%" if disc >= DEAL else "bewertet"
             r["grund"] = f"{round(disc * 100)} % unter Schätzwert" if disc >= 0 else f"{round(-disc * 100)} % über Schätzwert"
         print(f"{r['title'][:40]:40} {eur(r.get('price')):>8} Formel {eur(c['formelwert']):>8} Markt {eur(med):>8} ({n}) -> {r['verdict']}")
     save(CHECKED, data)
@@ -421,8 +413,6 @@ def market_text(c):
     t = f"Median von {n} vergleichbaren Privatangeboten × 0,9 = {_e(med)}"
     if c.get("gedeckelt"):
         return t + " → Wert auf Marktniveau gedeckelt"
-    if c.get("markt_interessant"):
-        return t + " → Markt deutlich höher als Formel: interessant!"
     return t + " → passt zur Formel"
 
 
@@ -611,12 +601,10 @@ def run_search():
             rec("aussortiert", "kein Schätzwert möglich", est=est, odo=odo)
             continue
         disc = 1 - d["price"] / est["value"]
-        mv = (est.get("comparable_median") or 0) * est["condition_factor"]
-        hint = est.get("markt_interessant") and disc < DEAL and d["price"] <= mv * val.HINT_PRICE
-        if (disc >= DEAL or hint) and not BACKFILL and vision.enabled() and research_budget(state):
-            # Hannes 20.12.: vor jedem Deal-/Alarm-/💡-Push gründlich nachrecherchieren und neu rechnen
-            est, disc, hint = research_check(d, vis, y, odo, est, extra)
-        rec("Alarm ≥35%" if disc >= ALERT else "Deal ≥25%" if disc >= DEAL else "Markt-Hinweis" if hint else "bewertet",
+        if disc >= DEAL and not BACKFILL and vision.enabled() and research_budget(state):
+            # Hannes 20.12.: vor jedem Deal-/Alarm-Push gründlich nachrecherchieren und neu rechnen
+            est, disc = research_check(d, vis, y, odo, est, extra)
+        rec("Alarm ≥35%" if disc >= ALERT else "Deal ≥25%" if disc >= DEAL else "bewertet",
             f"{round(disc * 100)} % unter Schätzwert" if disc >= 0 else f"{round(-disc * 100)} % über Schätzwert",
             est=est, disc=disc, odo=odo)
         if BACKFILL:
@@ -638,9 +626,6 @@ def run_search():
         rs = est.get("recherche") or {}
         rline = (f"\nRecherche: UVP {eur(rs.get('uvp_eur'))}" + (f", neu heute {eur(rs.get('neupreis_heute_eur'))}"
                  if rs.get("neupreis_heute_eur") else "")) if rs else ""
-        if hint:
-            digest("💡 Hinweis", f"{(model_txt or d['title'])[:45]} {eur(d['price'])} (Markt {eur(est['comparable_median'])}, "
-                                 f"{est['comparables']} Vergl.) {d['url']}", d["url"])
         if DEAL <= disc < ALERT:
             push(f"Deal: {round(disc * 100)}% unter Wert",
                  f"{model_txt or d['title']}\n{eur(d['price'])} statt ~{eur(est['value'])} · {d['km']} km entfernt · Bj {y}{rline}",

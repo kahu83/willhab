@@ -34,13 +34,12 @@ F = "Arial"
 VERDICT = {  # Einstufung -> (Text, Schrift, Hintergrund)
     "Alarm ≥35%": ("🔥 Alarm", "FFFFFF", "C0392B"),
     "Deal ≥25%": ("Deal", "FFFFFF", "1F6F54"),
-    "Markt-Hinweis": ("💡 Hinweis", "1D2420", "F6C744"),
     "bewertet": ("bewertet", "5F6A63", "EEF0ED"),
 }
 
 # ------------------------------------------------------------------ Blatt 1: Vorgehensweise
 # >>> Bei jeder Änderung an Suche/Bewertung diese Liste mitändern (Stand-Datum unten). <<<
-STAND = "20.12.2026"
+STAND = "25.12.2026"
 VORGEHEN = [
     ("Suche", [
         ("1", "Wann", "Alle 30 Minuten: Home Assistant startet den GitHub-Lauf (GitHub-Zeitplan stündlich als Reserve, Wächter prüft stündlich)."),
@@ -70,17 +69,17 @@ VORGEHEN = [
         ("19", "Vergleichsräder", "Suche auf willhaben nach Marke + Modellfamilie (z. B. Kapoho, Lycan, Macina). Gezählt werden nur: private Anbieter, intakt (kein defekt/Unfall/Bastler), gleiche Marke und Modellfamilie im Titel, bei Modellnummer auch diese (Vado 3.0 ≠ 4.0, Tour CX 510 ≠ 610), gleicher Radtyp (City/Trekking vs. MTB/Fully), gleiche Motorklasse (Active / Performance / CX / Brose) und Smart System ja/nein (wenn erkennbar, sonst wird gezählt), Baujahr erkennbar und ±1 Jahr, nicht die Anzeige selbst."),
         ("20", "Belastbar?", "Erst ab 5 solchen Vergleichsrädern gilt der Markt als belastbar. Marktwert = Median der Angebotspreise × 0,9 (Angebote liegen ~10 % über echten Verkaufspreisen)."),
         ("21", "Obergrenze", "Liegt der Formelwert mehr als 10 % über dem Marktwert, wird auf Marktwert +10 % gedeckelt."),
-        ("22", "Hinweis", "Liegt der Marktwert ≥ 1,3 × über dem Formelwert UND der Preis ≥ 25 % unter dem Marktwert → „💡 Könnte interessant sein“ (kommt im Abend-Push)."),
+        ("22", "Nur Obergrenze", "Der Marktwert kann den Schätzwert nur senken. Markt-Hinweise gibt es seit 25.12. nicht mehr (Hannes: Angebotspreise und teils unpassende Vergleichsräder)."),
     ]),
     ("Ergebnis & Meldungen", [
-        ("23", "Nachrecherche", "Bevor ein Deal, Alarm oder 💡 gemeldet wird: gründliche Websuche (KI, bis 4 Suchen, max. 15 Räder/Tag): richtiges Modell und Jahr, belegte UVP, heutiger Neupreis im Abverkauf, Laufleistung plausibel? Belegte Werte ersetzen die erste Schätzung, der Wert wird neu gerechnet und auf max. 80 % des heutigen Neupreises gedeckelt. Fällt das Rad dann unter die Schwelle, gibt es keine Meldung (Hannes 20.12., nach Test: 3 von 5 Meldungen waren wohl falsch)."),
+        ("23", "Nachrecherche", "Bevor ein Deal oder Alarm gemeldet wird: gründliche Websuche (KI, bis 4 Suchen, max. 15 Räder/Tag): richtiges Modell und Jahr, belegte UVP, heutiger Neupreis im Abverkauf, Laufleistung plausibel? Belegte Werte ersetzen die erste Schätzung, der Wert wird neu gerechnet und auf max. 80 % des heutigen Neupreises gedeckelt. Fällt das Rad dann unter die Schwelle, gibt es keine Meldung (Hannes 20.12., nach Test: 3 von 5 Meldungen waren wohl falsch)."),
         ("24", "Rabatt", "Rabatt = 1 − Preis / Schätzwert."),
         ("25", "Deal", "≥ 25 % unter Schätzwert → sofort Push (normale Priorität), automatisch auf die Watchlist."),
         ("26", "Alarm", "≥ 35 % unter Schätzwert → sofort 🔥 Push (hohe Priorität)."),
         ("27", "Protokoll", "Jedes geprüfte Rad landet in dieser Datei (einziger Bericht, liegt auch im Drive-Ordner)."),
         ("28", "Beobachtung", "Jedes bewertete Rad wird verfolgt (Start: die letzten 50): Tage 1–30 täglich, 31–45 alle 2 Tage, dann Ende. Notiert: online seit, Preissenkungen, reserviert, offline. Offline nach „reserviert“ oder vor Tag 40 = wohl verkauft, zum Ablauf = abgelaufen. Gleiches Erstfoto oder gleicher Titel bei ähnlichem Preis = wieder eingestellt: wird verknüpft, behält das ursprüngliche „online seit“ und steht oben (Blatt Tracking, gelb)."),
         ("29", "Watchlist", "1× täglich (ab 18 Uhr, fertig vor 19 Uhr): Preis, Beschreibung, Status aller Watchlist-Anzeigen prüfen, die noch online sind (verkauft/offline = fertig). Blatt „Watchlist“."),
-        ("30", "Abend-Push", "Nach dem Watchlist-Lauf ein gesammelter Push: 💡-Hinweise, Watchlist-Änderungen (Preis/Status), „läuft morgen ab“, neue Räder aus der Merkliste. Sofort kommen nur Alarm, Deal und Defekt."),
+        ("30", "Abend-Push", "Nach dem Watchlist-Lauf ein gesammelter Push: Watchlist-Änderungen (Preis/Status), „läuft morgen ab“, neue Räder aus der Merkliste. Sofort kommen nur Alarm, Deal und Defekt."),
     ]),
 ]
 
@@ -181,8 +180,6 @@ def market_short(c):
         s = f"Markt {eur(c['comparable_median'])} aus {c['comparables']} Vergleichen"
         if c.get("gedeckelt"):
             s += " → gedeckelt"
-        elif c.get("markt_interessant"):
-            s += " → Markt deutlich höher!"
         return s
     return f"Markt: zu wenig Vergleiche ({c.get('comparables') or 0})"
 
@@ -222,8 +219,8 @@ def _badge(cell, verdict):
 
 
 def _sorted(rated):
-    order = {"Alarm ≥35%": 0, "Deal ≥25%": 1, "Markt-Hinweis": 2, "bewertet": 3}
-    return sorted(rated, key=lambda r: (order.get(r["verdict"], 4), -(r.get("rabatt_pct") or -999), r.get("geprueft", "")))
+    order = {"Alarm ≥35%": 0, "Deal ≥25%": 1, "bewertet": 2}
+    return sorted(rated, key=lambda r: (order.get(r["verdict"], 3), -(r.get("rabatt_pct") or -999), r.get("geprueft", "")))
 
 
 # ------------------------------------------------------------------ Variante A: Kompakte Liste
@@ -388,8 +385,6 @@ def sheet_steps(ws, rated, sub):
         ws.cell(row, 9).fill = PatternFill("solid", fgColor="EAF4EF")
         ws.cell(row, 11).number_format = "0 %"
         ws.cell(row, 11).font = _font(bold=True)
-        if c.get("markt_interessant"):
-            ws.cell(row, 8).fill = PatternFill("solid", fgColor="FFF4C2")
         _badge(ws.cell(row, 12), r["verdict"])
         ws.row_dimensions[row].height = 78
         im = _img(r["id"], 130)
@@ -568,11 +563,11 @@ def sheet_tage(ws):
     ws.title = "Tageszähler"
     _title(ws, "Geprüfte Bikes pro Tag", f"{len(rows)} Tage · jede Anzeige zählt pro Tag einmal · neuester Tag oben")
     H = 4
-    heads = ["Datum", "Geprüft", "Bewertet", "Aussortiert", "Defekt", "Alarm", "Deal", "💡 Hinweis"]
-    _head(ws, H, heads, [14, 10, 10, 12, 10, 9, 9, 11])
+    heads = ["Datum", "Geprüft", "Bewertet", "Aussortiert", "Defekt", "Alarm", "Deal"]
+    _head(ws, H, heads, [14, 10, 10, 12, 10, 9, 9])
     for i, r in enumerate(rows):
         row = H + 1 + i
-        vals = [r.get("datum")] + [int(r.get(k) or 0) for k in tageszaehler.HEADER[1:]]
+        vals = [r.get("datum")] + [int(r.get(k) or 0) for k in tageszaehler.HEADER[1:-1]]
         for col, v in enumerate(vals, 1):
             cell = ws.cell(row, col, v)
             cell.font = _font(bold=col == 2)
@@ -642,6 +637,8 @@ def sheet_meine(ws):
 def write(checked, now_txt, variant="A", path=None):
     TRACK.clear()
     TRACK.update(tracking.load() or {})
+    # alte Einstufung "Markt-Hinweis" (bis 25.12.) wie "bewertet" zeigen
+    checked = {k: {**r, "verdict": "bewertet"} if r.get("verdict") == "Markt-Hinweis" else r for k, r in checked.items()}
     rows = sorted(checked.values(), key=lambda r: r.get("geprueft", ""), reverse=True)
     rated = [r for r in rows if r.get("calc")]
     out = [r for r in rows if not r.get("calc")]
@@ -660,7 +657,7 @@ def write(checked, now_txt, variant="A", path=None):
         open(stamp, "w").write(key)
     n = {k: sum(1 for r in rated if r["verdict"] == k) for k in VERDICT}
     sub = (f"Stand {now_txt} · {len(rated)} bewertet · {n['Alarm ≥35%']} Alarm · {n['Deal ≥25%']} Deals · "
-           f"{n['Markt-Hinweis']} Hinweise · Klick auf den Namen öffnet die Anzeige · Rechenweg: Blatt 1")
+           f"Klick auf den Namen öffnet die Anzeige · Rechenweg: Blatt 1")
     wb = Workbook()
     sheet_method(wb.active)
     VARIANTS[variant](wb.create_sheet(), rated, sub)
