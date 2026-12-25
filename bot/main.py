@@ -505,12 +505,10 @@ def run_search():
             if not ads:
                 break
             time.sleep(2)
-    for page in (() if BACKFILL else (1, 2)):
+    for page in (() if BACKFILL else (1, 2, 3)):  # einmalig 25.12.: Nachprüfung
         _, ads = wh.search(rows=200, page=page)
         fresh = [a for a in ads if a["id"] not in seen]
         new_ads += fresh
-        if len(fresh) < len(ads):  # reached already-known ads
-            break
         time.sleep(2)
     # defect listings also by Zustand filter (catches bikes without the word in title)
     _, dz = wh.search(path=wh.EBIKE_CAT + "/a/zustand-defekt-24", rows=100)
