@@ -1089,6 +1089,25 @@ def prune_merkliste(wstate):
     return removed
 
 
+def warn_api_key():
+    """Hannes 25.12.: sofort melden, wenn die API den Key ablehnt (sonst fällt die Fotoprüfung still aus). 1x pro Tag."""
+    if not vision.key_error:
+        return
+    state = load(STATE, {})
+    today = datetime.now(VIE).strftime("%F")
+    if state.get("api_warn") == today:
+        return
+    if "Guthaben" in vision.key_error:
+        todo, url = "Guthaben prüfen: console.anthropic.com", "https://console.anthropic.com/settings/billing"
+    else:
+        todo = "Neuen Key auf console.anthropic.com erstellen, als GitHub-Secret ANTHROPIC_API_KEY eintragen."
+        url = "https://github.com/kahu83/willhab/settings/secrets/actions"
+    push("Fotoprüfung ausgefallen", f"{vision.key_error}. Neue Räder werden gerade NICHT geprüft. {todo}",
+         url=url, prio="high", tags="key,warning")
+    state["api_warn"] = today
+    save(STATE, state)
+
+
 def run_merkliste():
     """1x täglich: Hannes' willhaben-Merkliste (Login-Cookie im Secret WH_COOKIE) lesen,
     neue Anzeigen auf die Watchlist setzen und per Push melden. Liest nur, kauft/kontaktiert nie."""
@@ -1229,3 +1248,4 @@ if __name__ == "__main__":
             with open(stamp, "w") as fh:
                 fh.write(today)
             run_modelltest()
+    warn_api_key()
