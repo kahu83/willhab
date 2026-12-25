@@ -781,14 +781,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-18",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-25",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-25",
   "ablauf": "2027-01-22",
   "bild": "00808080dbfffefe",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1116196646"
  },
  "857310979": {
   "id": "857310979",
@@ -3398,6 +3398,35 @@
   "ablauf": "",
   "bild": "0cc8c8c9ff333070",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1116196646": {
+  "id": "1116196646",
+  "titel": "Blaupunkt Finee E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/blaupunkt-finee-e-bike-1116196646/",
+  "erfasst": "2026-12-25",
+  "online_seit": "2026-12-25",
+  "online_seit_original": "2026-12-08",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1149.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 1299.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-25",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-25",
+  "ablauf": "",
+  "bild": "00000081fbffffff",
+  "wieder_eingestellt_von": "1406456550",
   "wieder_eingestellt_als": ""
  }
 }
