@@ -560,6 +560,26 @@ def sheet_out(ws, out):
     ws.freeze_panes = f"A{H + 1}"
 
 
+def sheet_tage(ws):
+    """Hannes 20.12.: geprüfte Bikes pro Tag (aus data/tageszaehler.csv, nur abgeschlossene Tage)."""
+    import tageszaehler
+    today = datetime.now(VIE).strftime("%Y-%m-%d")
+    rows = [r for r in tageszaehler.rows() if r.get("datum", "") < today][::-1]
+    ws.title = "Tageszähler"
+    _title(ws, "Geprüfte Bikes pro Tag", f"{len(rows)} Tage · jede Anzeige zählt pro Tag einmal · neuester Tag oben")
+    H = 4
+    heads = ["Datum", "Geprüft", "Bewertet", "Aussortiert", "Defekt", "Alarm", "Deal", "💡 Hinweis"]
+    _head(ws, H, heads, [14, 10, 10, 12, 10, 9, 9, 11])
+    for i, r in enumerate(rows):
+        row = H + 1 + i
+        vals = [r.get("datum")] + [int(r.get(k) or 0) for k in tageszaehler.HEADER[1:]]
+        for col, v in enumerate(vals, 1):
+            cell = ws.cell(row, col, v)
+            cell.font = _font(bold=col == 2)
+            cell.border = Border(bottom=LINE)
+    ws.freeze_panes = f"A{H + 1}"
+
+
 def sheet_meine(ws):
     """Hannes 18.12.: Resonanz der eigenen Anzeigen – je aktive Anzeige Kennzahlen, Tagesverlauf und Diagramm."""
     from openpyxl.chart import LineChart, Reference
@@ -630,7 +650,7 @@ def write(checked, now_txt, variant="A", path=None):
         import hashlib
         import json
         extra = [_load_json(".watch_state.json", {}), len(_csv("defekt_unfall.csv")), len(_csv("watchlist_log.csv")), _watch_ids(),
-                 len(_csv("meine_anzeigen.csv"))]
+                 len(_csv("meine_anzeigen.csv")), len(_csv("tageszaehler.csv"))]
         key = hashlib.sha1(json.dumps([variant, now_txt[:10], STAND, TRACK, extra] + [(r["id"], r["verdict"], r["calc"].get("value"))
                                                                              for r in rated], default=str).encode()).hexdigest()
         stamp = os.path.join(ROOT, ".excel_stamp")
@@ -650,6 +670,10 @@ def write(checked, now_txt, variant="A", path=None):
     sheet_defekt(wb.create_sheet(), checked)
     sheet_out(wb.create_sheet(), out)
     sheet_meine(wb.create_sheet())
+    try:
+        sheet_tage(wb.create_sheet())
+    except Exception as e:  # noqa: BLE001
+        print("Blatt Tageszähler fehlgeschlagen:", e)
     wb.active = 1
     wb.save(path or os.path.join(ROOT, "BEWERTUNG.xlsx"))
 
