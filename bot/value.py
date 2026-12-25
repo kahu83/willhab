@@ -14,7 +14,9 @@ import willhaben as wh
 
 THIS_YEAR = date.today().year
 
-# typical new price (EUR) of a complete bike by Bosch drive line
+# typical new price (EUR) of a complete bike by Bosch drive line (× Markenfaktor ± Akku).
+# 20.12.: CX 4300->3300, Performance 3300->2900, Active+ 2800->2600, Active 2500->2300 (Recherche-Test:
+# Ersatz-UVPs lagen ~30 % über den belegten Listenpreisen, z. B. Haibike Trekking 9 3.899 statt 5.195 €)
 DRIVE_NEW = [
     (r"turbo\s*levo|\blevo\b", "Specialized Turbo Levo (Brose)", 5500),
     (r"turbo\s*(vado|como|tero)|\bvado\b|\bcomo\b|\btero\b", "Specialized Turbo Vado/Como/Tero (Brose)", 3800),
@@ -22,11 +24,11 @@ DRIVE_NEW = [
     (r"\bbrose\b|specialized\s*turbo", "Brose", 3500),
     (r"cargo\s*line", "Cargo Line", 5500),
     (r"performance\s*(line\s*)?sx|\bsx\b", "Performance Line SX", 4800),
-    (r"\bcx\b|performance\s*(line\s*)?cx|\b(85|100|120)\s*nm", "Performance Line CX", 4300),
+    (r"\bcx\b|performance\s*(line\s*)?cx|\b(85|100|120)\s*nm", "Performance Line CX", 3300),
     (r"performance\s*(line)?\s*(speed)", "Performance Speed", 4500),
-    (r"performance", "Performance Line", 3300),
-    (r"active\s*(line)?\s*plus", "Active Line Plus", 2800),
-    (r"active", "Active Line", 2500),
+    (r"performance", "Performance Line", 2900),
+    (r"active\s*(line)?\s*plus", "Active Line Plus", 2600),
+    (r"active", "Active Line", 2300),
 ]
 DEFAULT_DRIVE = ("Bosch (Linie unbekannt)", 3000)
 
@@ -112,8 +114,20 @@ def find_mileage(text):
     return best
 
 
+MAX_PLAUSIBLE_KM = 30000  # darüber: wohl falsch gelesen (Hannes 20.12.) -> wie unbekannt behandeln
+
+
+def plausible_km(km):
+    try:
+        km = int(km or 0)
+    except (TypeError, ValueError):
+        return None
+    return km if 0 < km <= MAX_PLAUSIBLE_KM else None
+
+
 def mileage_factor(km, age=None):
     """Wear deduction: up to 2000 km free, then -2.5 % per 1000 km, floor 0.55."""
+    km = plausible_km(km)
     if not km or km <= 2000:
         return 1.0
     return max(0.55, 1 - 0.025 * (km - 2000) / 1000)
@@ -181,7 +195,8 @@ def age_keep(age):
 
 
 def km_adjust(km):
-    """4) Kilometer-Korrektur (Anteil)."""
+    """4) Kilometer-Korrektur (Anteil). Über 30.000 km = wohl Lesefehler -> neutral."""
+    km = plausible_km(km)
     if not km:
         return 0.0               # unbekannt: neutral
     if km < 2000:
@@ -191,6 +206,13 @@ def km_adjust(km):
     if km <= 15000:
         return -0.075
     return -0.15
+
+
+def estimated_uvp(drive, brand, wh_):
+    """Ersatz-UVP für gespeicherte Bewertungen neu rechnen (revalue nach Änderung der Linienpreise)."""
+    price = next((p for _, n, p in DRIVE_NEW if n == drive), DEFAULT_DRIVE[1])
+    bf = next((f for f, names in BRAND_TIER.items() if brand in names), 1.0) if brand else 1.0
+    return round(price * bf + (250 if wh_ and wh_ >= 625 else -250 if wh_ and wh_ <= 400 else 0))
 
 
 def rule_value(text, year, zustand="", new_price=None, mileage=None):
@@ -278,6 +300,20 @@ def smart_class(text):
     return None
 
 
+BATTERY_NUMS = {"250", "300", "320", "360", "400", "418", "430", "500", "504", "522", "530", "540", "545", "600",
+                "625", "630", "700", "710", "720", "750", "756", "800", "850", "900", "1000", "1125", "1250"}
+
+
+def model_number(text):
+    """Modellnummer/Ausstattungsstufe aus der Modellbezeichnung, z. B. 'Turbo Vado 3.0' -> '3.0',
+    'Macina Tour CX 510' -> '510'. Akku-Größen und Jahreszahlen zählen nicht."""
+    for m in re.finditer(r"(?<![\d.])(\d\.\d|\d{3})(?![\d.])(?!\s*wh)", text.lower()):
+        n = m.group(1)
+        if n not in BATTERY_NUMS:
+            return n
+    return None
+
+
 def comparable_median(ad_title, year, motor="bosch", text="", brand=None, model=None, exclude_id=None):
     """Median der Angebotspreise WIRKLICH vergleichbarer Räder:
     privat, intakt, gleiche Marke im Titel, gleicher Radtyp (City/Trekking vs. MTB),
@@ -295,6 +331,7 @@ def comparable_median(ad_title, year, motor="bosch", text="", brand=None, model=
     my_type, my_drive, my_smart = bike_type(full), drive_class(full), smart_class(full)
     if brand == "bosch":   # Akku/Motor als Einzelteil, kein ganzes Rad
         return None, 0, []
+    model_num = model_number(f"{model or ''} {ad_title}")
     found, unsure, exact, seen, details = [], [], [], set(), 0
     model_word = words[0] if words else None
     variant = words[1] if len(words) > 1 and words[1] not in (brand, model_word) else None
@@ -322,6 +359,8 @@ def comparable_median(ad_title, year, motor="bosch", text="", brand=None, model=
                     continue
                 if mode == "model" and model_word not in tl:
                     continue
+                if mode == "model" and model_num and not re.search(r"(?<![\d.])" + re.escape(model_num) + r"(?![\d])", tl):
+                    continue  # 20.12.: Vado 3.0 ≠ Vado 4.0, Tour CX 510 ≠ 610
                 if mode == "brand" and brand not in a["title"].lower():
                     continue
                 dc = drive_class(t)

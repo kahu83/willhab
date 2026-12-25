@@ -40,7 +40,7 @@ VERDICT = {  # Einstufung -> (Text, Schrift, Hintergrund)
 
 # ------------------------------------------------------------------ Blatt 1: Vorgehensweise
 # >>> Bei jeder Änderung an Suche/Bewertung diese Liste mitändern (Stand-Datum unten). <<<
-STAND = "18.12.2026"
+STAND = "20.12.2026"
 VORGEHEN = [
     ("Suche", [
         ("1", "Wann", "Alle 30 Minuten: Home Assistant startet den GitHub-Lauf (GitHub-Zeitplan stündlich als Reserve, Wächter prüft stündlich)."),
@@ -56,30 +56,31 @@ VORGEHEN = [
         ("9", "Modelljahr", "Ab 2018. Aus Text (Baujahr, Modelljahr, Kaufjahr) oder Fotos/Spezifikation; unbekannt → aussortiert."),
     ]),
     ("Bewertung (Schätzwert)", [
-        ("10", "Neupreis (UVP)", "Aus der Hersteller-Spezifikation (KI-Prüfung). Sonst geschätzt: Bosch-Linie (Active 2.500 €, Performance 3.300 €, CX 4.300 € …) × Markenfaktor ± Akkugröße."),
+        ("10", "Neupreis (UVP)", "Aus der Hersteller-Spezifikation (KI-Prüfung). Sonst geschätzt: Bosch-Linie (Active 2.300 €, Active Plus 2.600 €, Performance 2.900 €, CX 3.300 € …) × Markenfaktor ± Akkugröße (gesenkt am 20.12. nach dem Recherche-Test)."),
         ("11", "Kaufrabatt", "Damals üblicher Rabatt nach Modelljahr: 2019 10 %, 2020/21 5 %, 2022 20 %, 2023 25 %, 2024 15 %."),
         ("12", "Alter", "Restwert Händlerniveau: Jahr 1 −25 %, Jahr 2–3 je −12 %, ab Jahr 4 je −7 %, mindestens 30 % (Hannes 18.12.)."),
         ("13", "Privatverkauf", "−15 % gegenüber Händlerpreis."),
-        ("14", "Kilometer", "unter 2.000 km +5 %, bis 7.000 km ±0, bis 15.000 km −7,5 %, darüber −15 %, unbekannt ±0."),
+        ("14", "Kilometer", "unter 2.000 km +5 %, bis 7.000 km ±0, bis 15.000 km −7,5 %, darüber −15 %, unbekannt ±0. Über 30.000 km = wohl falsch gelesen → wie unbekannt."),
         ("15", "Motorsystem", "Bosch System 2 (kein Smart System) −5 %."),
         ("16", "Zustand", "Neuwertig +5 %, Akku defekt/fehlt −25 %, Motor defekt −30 % usw."),
         ("17", "Durchsicht", "−5 % pauschal für Service/Durchsicht."),
         ("18", "Ergebnis", "Das Ergebnis ist der Formelwert."),
     ]),
     ("Marktcheck (Vergleich mit willhaben)", [
-        ("19", "Vergleichsräder", "Suche auf willhaben nach Marke + Modellfamilie (z. B. Kapoho, Lycan, Macina). Gezählt werden nur: private Anbieter, intakt (kein defekt/Unfall/Bastler), gleiche Marke und Modellfamilie im Titel, gleicher Radtyp (City/Trekking vs. MTB/Fully), gleiche Motorklasse (Active / Performance / CX / Brose) und Smart System ja/nein (wenn erkennbar, sonst wird gezählt), Baujahr erkennbar und ±1 Jahr, nicht die Anzeige selbst."),
+        ("19", "Vergleichsräder", "Suche auf willhaben nach Marke + Modellfamilie (z. B. Kapoho, Lycan, Macina). Gezählt werden nur: private Anbieter, intakt (kein defekt/Unfall/Bastler), gleiche Marke und Modellfamilie im Titel, bei Modellnummer auch diese (Vado 3.0 ≠ 4.0, Tour CX 510 ≠ 610), gleicher Radtyp (City/Trekking vs. MTB/Fully), gleiche Motorklasse (Active / Performance / CX / Brose) und Smart System ja/nein (wenn erkennbar, sonst wird gezählt), Baujahr erkennbar und ±1 Jahr, nicht die Anzeige selbst."),
         ("20", "Belastbar?", "Erst ab 5 solchen Vergleichsrädern gilt der Markt als belastbar. Marktwert = Median der Angebotspreise × 0,9 (Angebote liegen ~10 % über echten Verkaufspreisen)."),
         ("21", "Obergrenze", "Liegt der Formelwert mehr als 10 % über dem Marktwert, wird auf Marktwert +10 % gedeckelt."),
         ("22", "Hinweis", "Liegt der Marktwert ≥ 1,3 × über dem Formelwert UND der Preis ≥ 25 % unter dem Marktwert → „💡 Könnte interessant sein“ (kommt im Abend-Push)."),
     ]),
     ("Ergebnis & Meldungen", [
-        ("23", "Rabatt", "Rabatt = 1 − Preis / Schätzwert."),
-        ("24", "Deal", "≥ 25 % unter Schätzwert → sofort Push (normale Priorität), automatisch auf die Watchlist."),
-        ("25", "Alarm", "≥ 35 % unter Schätzwert → sofort 🔥 Push (hohe Priorität)."),
-        ("26", "Protokoll", "Jedes geprüfte Rad landet in dieser Datei (einziger Bericht, liegt auch im Drive-Ordner)."),
-        ("27", "Beobachtung", "Jedes bewertete Rad wird verfolgt (Start: die letzten 50): Tage 1–30 täglich, 31–45 alle 2 Tage, dann Ende. Notiert: online seit, Preissenkungen, reserviert, offline. Offline nach „reserviert“ oder vor Tag 40 = wohl verkauft, zum Ablauf = abgelaufen. Gleiches Erstfoto oder gleicher Titel bei ähnlichem Preis = wieder eingestellt: wird verknüpft, behält das ursprüngliche „online seit“ und steht oben (Blatt Tracking, gelb)."),
-        ("28", "Watchlist", "1× täglich (ab 18 Uhr, fertig vor 19 Uhr): Preis, Beschreibung, Status aller Watchlist-Anzeigen prüfen, die noch online sind (verkauft/offline = fertig). Blatt „Watchlist“."),
-        ("29", "Abend-Push", "Nach dem Watchlist-Lauf ein gesammelter Push: 💡-Hinweise, Watchlist-Änderungen (Preis/Status), „läuft morgen ab“, neue Räder aus der Merkliste. Sofort kommen nur Alarm, Deal und Defekt."),
+        ("23", "Nachrecherche", "Bevor ein Deal, Alarm oder 💡 gemeldet wird: gründliche Websuche (KI, bis 4 Suchen, max. 15 Räder/Tag): richtiges Modell und Jahr, belegte UVP, heutiger Neupreis im Abverkauf, Laufleistung plausibel? Belegte Werte ersetzen die erste Schätzung, der Wert wird neu gerechnet und auf max. 80 % des heutigen Neupreises gedeckelt. Fällt das Rad dann unter die Schwelle, gibt es keine Meldung (Hannes 20.12., nach Test: 3 von 5 Meldungen waren wohl falsch)."),
+        ("24", "Rabatt", "Rabatt = 1 − Preis / Schätzwert."),
+        ("25", "Deal", "≥ 25 % unter Schätzwert → sofort Push (normale Priorität), automatisch auf die Watchlist."),
+        ("26", "Alarm", "≥ 35 % unter Schätzwert → sofort 🔥 Push (hohe Priorität)."),
+        ("27", "Protokoll", "Jedes geprüfte Rad landet in dieser Datei (einziger Bericht, liegt auch im Drive-Ordner)."),
+        ("28", "Beobachtung", "Jedes bewertete Rad wird verfolgt (Start: die letzten 50): Tage 1–30 täglich, 31–45 alle 2 Tage, dann Ende. Notiert: online seit, Preissenkungen, reserviert, offline. Offline nach „reserviert“ oder vor Tag 40 = wohl verkauft, zum Ablauf = abgelaufen. Gleiches Erstfoto oder gleicher Titel bei ähnlichem Preis = wieder eingestellt: wird verknüpft, behält das ursprüngliche „online seit“ und steht oben (Blatt Tracking, gelb)."),
+        ("29", "Watchlist", "1× täglich (ab 18 Uhr, fertig vor 19 Uhr): Preis, Beschreibung, Status aller Watchlist-Anzeigen prüfen, die noch online sind (verkauft/offline = fertig). Blatt „Watchlist“."),
+        ("30", "Abend-Push", "Nach dem Watchlist-Lauf ein gesammelter Push: 💡-Hinweise, Watchlist-Änderungen (Preis/Status), „läuft morgen ab“, neue Räder aus der Merkliste. Sofort kommen nur Alarm, Deal und Defekt."),
     ]),
 ]
 
@@ -165,7 +166,14 @@ def short_reason(r):
     if c.get("condition_factor") not in (None, 1, 1.0):
         parts.append(f"Zustand ×{c['condition_factor']}")
     parts.append(f"Durchsicht −5 % = Formel {eur(c.get('formelwert', c.get('value')))}")
-    return " → ".join(parts)
+    txt = " → ".join(parts)
+    rs = c.get("recherche")
+    if rs:
+        txt += (f"\n🔎 Recherche: {rs.get('modell') or '?'} {rs.get('modelljahr') or ''}, UVP {eur(rs.get('uvp_eur'))}"
+                + (f", neu heute {eur(rs.get('neupreis_heute_eur'))}" if rs.get("neupreis_heute_eur") else "")
+                + f" → vorher {eur(rs.get('wert_vorher'))}, jetzt {eur(c.get('value'))}"
+                + (" (gedeckelt: max. 80 % vom Neupreis heute)" if c.get("neupreis_gedeckelt") else ""))
+    return txt
 
 
 def market_short(c):

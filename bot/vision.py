@@ -96,6 +96,42 @@ def analyze(ad, model=MODEL):
     return out
 
 
+RESEARCH_PROMPT = """Du prüfst ein gebrauchtes E-Bike, BEVOR dem Käufer ein Schnäppchen gemeldet wird. Eine erste KI-Prüfung
+hat ergeben: {vorher}
+Angebotspreis: {preis} €. Vorläufiger Schätzwert des Roboters: {wert} €.
+
+Recherchiere gründlich mit der Websuche (max. 4 Suchen), vor allem auf Hersteller-, Händler- und Testseiten:
+1. Welches Modell und Modelljahr ist es wirklich (Fotos, Text, Ausstattung vergleichen)?
+2. Offizielle Preisempfehlung (UVP) in EUR zum Modelljahr. Nur einen belegten Wert nehmen, sonst null.
+3. Gibt es GENAU dieses Modell (oder dasselbe Modell eines Folgejahres mit gleichem Motor/Akku) heute noch neu zu kaufen?
+   Dann den günstigsten aktuellen Neupreis im Handel/Abverkauf in EUR.
+4. Ist die Laufleistung im Inserat plausibel? (z. B. 68.750 km ist bei einem E-Bike fast sicher ein Lesefehler)
+
+Antworte am Ende NUR mit einem JSON-Block:
+```json
+{{"modell": "...", "modelljahr": 2021 oder null, "uvp_eur": 3699 oder null, "uvp_beleg": "URL oder leer",
+ "neupreis_heute_eur": 2249 oder null, "neupreis_beleg": "URL oder leer", "laufleistung_km": 4642 oder null,
+ "sicherheit": "hoch|mittel|niedrig", "notiz": "1 Satz: was ist anders als bei der ersten Prüfung?"}}
+```"""
+RESEARCH_SEARCHES = 4
+
+
+def research(ad, vis, price, value):
+    """Gründliche Nachrecherche (Haiku + bis zu 4 Websuchen) vor jedem Deal-/Alarm-/💡-Push (Hannes 20.12.).
+    Ergebnis des Tests 18.–20.12.: die meisten Fehlmeldungen kamen von einer zu hohen UVP. Kosten ~5–7 Cent/Rad."""
+    if not enabled():
+        return None
+    vorher = json.dumps({k: v for k, v in (vis or {}).items() if not k.startswith("_")}, ensure_ascii=False) if vis else "keine"
+    prompt = RESEARCH_PROMPT.format(vorher=vorher, preis=price, wert=value)
+    text, u = _ask(MODEL, _ad_content(ad), prompt, effort="medium", searches=RESEARCH_SEARCHES, max_tokens=8000)
+    out = _json(text, "uvp_eur")
+    if out:
+        out["_tokens"] = f"{u.input_tokens}/{u.output_tokens}"
+        print(f"  recherche: {out.get('modell')} {out.get('modelljahr')} UVP {out.get('uvp_eur')} "
+              f"neu heute {out.get('neupreis_heute_eur')} ({out.get('sicherheit')}) – {out.get('notiz')}")
+    return out
+
+
 JUDGE_MODEL = "claude-opus-5-5"
 JUDGE_PROMPT = """Du bist Gutachter für gebrauchte E-Bikes. Zwei KI-Modelle (A und B) haben dasselbe willhaben-Inserat
 ausgewertet (Fotos + Text, je max. 1 Websuche). Prüfe selbst anhand der Fotos, des Textes und bei Bedarf mit
