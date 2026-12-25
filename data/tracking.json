@@ -3428,5 +3428,30 @@
   "bild": "00000081fbffffff",
   "wieder_eingestellt_von": "1406456550",
   "wieder_eingestellt_als": ""
+ },
+ "1190449344": {
+  "id": "1190449344",
+  "titel": "Electra E Bike Townie",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/electra-e-bike-townie-1190449344/",
+  "erfasst": "2026-12-25",
+  "online_seit": "2026-12-25",
+  "online_seit_original": "2026-12-25",
+  "preise": [
+   {
+    "datum": "2026-12-25",
+    "preis": 999.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-25",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-25",
+  "ablauf": "",
+  "bild": "73077767a7c7c0c0",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
