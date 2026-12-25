@@ -1185,14 +1185,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-18",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-25",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-24",
   "ablauf": "2027-01-18",
   "bild": "0000c0d8dcdfdfff",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1867495953"
  },
  "1467003863": {
   "id": "1467003863",
@@ -3249,6 +3249,35 @@
   "ablauf": "",
   "bild": "0000081b7f7f7f7f",
   "wieder_eingestellt_von": "2103877569",
+  "wieder_eingestellt_als": ""
+ },
+ "1867495953": {
+  "id": "1867495953",
+  "titel": "E-Lieferfahrrad Volta VB7,26 NEU und OVP!",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-lieferfahrrad-volta-vb7-26-neu-und-ovp-1867495953/",
+  "erfasst": "2026-12-25",
+  "online_seit": "2026-12-25",
+  "online_seit_original": "2026-12-04",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 1200.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-25",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-25",
+  "ablauf": "",
+  "bild": "000040d8d9ffffff",
+  "wieder_eingestellt_von": "807760773",
   "wieder_eingestellt_als": ""
  }
 }
