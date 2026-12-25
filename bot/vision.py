@@ -30,6 +30,17 @@ Antworte am Ende NUR mit einem JSON-Block:
 ```"""
 
 
+key_error = None  # gesetzt, wenn die API den Schlüssel ablehnt oder das Guthaben leer ist -> main.py warnt per Push
+
+
+def _note_error(e):
+    global key_error
+    if getattr(e, "status_code", None) in (401, 403):
+        key_error = f"API-Key abgelehnt ({e.status_code})"
+    elif "credit balance" in str(e).lower():
+        key_error = "API-Guthaben aufgebraucht"
+
+
 def enabled():
     return bool(os.environ.get("ANTHROPIC_API_KEY"))
 
@@ -58,9 +69,11 @@ def _ask(model, content, prompt, effort="low", searches=1, max_tokens=4000):
         try:
             resp = client.messages.create(messages=[{"role": "user", "content": [body[-1]]}], **kw)
         except anthropic.APIError as e2:
+            _note_error(e2)
             print(f"{model} failed:", e2)
             return None, None
     except anthropic.APIError as e:
+        _note_error(e)
         print(f"{model} API error:", e)
         return None, None
     if resp.stop_reason == "refusal":
@@ -184,6 +197,7 @@ def read_odometer(ad, max_images=10):
         resp = client.messages.create(model=MODEL, max_tokens=300, output_config={"effort": "low"},
                                       messages=[{"role": "user", "content": content}])
     except anthropic.APIError as e:
+        _note_error(e)
         print("odo error", ad.get("id"), e)
         return None
     txt = "".join(getattr(b, "text", "") for b in resp.content)
