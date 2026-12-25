@@ -130,7 +130,7 @@ RESEARCH_SEARCHES = 4
 
 
 def research(ad, vis, price, value):
-    """Gründliche Nachrecherche (Haiku + bis zu 4 Websuchen) vor jedem Deal-/Alarm-/💡-Push (Hannes 20.12.).
+    """Gründliche Nachrecherche (Haiku + bis zu 4 Websuchen) vor jedem Deal-/Alarm-Push (Hannes 20.12.).
     Ergebnis des Tests 18.–20.12.: die meisten Fehlmeldungen kamen von einer zu hohen UVP. Kosten ~5–7 Cent/Rad."""
     if not enabled():
         return None
