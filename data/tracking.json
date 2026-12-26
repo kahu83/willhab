@@ -3271,14 +3271,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-25",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-26",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-25",
   "ablauf": "",
   "bild": "000040d8d9ffffff",
   "wieder_eingestellt_von": "807760773",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1545908391"
  },
  "1834005120": {
   "id": "1834005120",
@@ -3686,6 +3686,64 @@
   "letzte_pruefung": "2026-12-26",
   "ablauf": "",
   "bild": "ff8785020939cdfe",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1545908391": {
+  "id": "1545908391",
+  "titel": "OMNIUM MiniMax Original Size M",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/omnium-minimax-original-size-m-1545908391/",
+  "erfasst": "2026-12-26",
+  "online_seit": "2026-12-26",
+  "online_seit_original": "2026-12-04",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 1500.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-26",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-26",
+  "ablauf": "",
+  "bild": "00000088593fffff",
+  "wieder_eingestellt_von": "1867495953",
+  "wieder_eingestellt_als": ""
+ },
+ "1896320966": {
+  "id": "1896320966",
+  "titel": "Kalkhoff e-bike (Bosch Akku)",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kalkhoff-e-bike-bosch-akku-1896320966/",
+  "erfasst": "2026-12-26",
+  "online_seit": "2026-12-26",
+  "online_seit_original": "2026-12-26",
+  "preise": [
+   {
+    "datum": "2026-12-26",
+    "preis": 900.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-26",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-26",
+  "ablauf": "",
+  "bild": "8103031f3f1f47df",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
  }
