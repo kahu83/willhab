@@ -3746,5 +3746,55 @@
   "bild": "8103031f3f1f47df",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "1913486245": {
+  "id": "1913486245",
+  "titel": "E-Bike Rieju RS5",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-rieju-rs5-1913486245/",
+  "erfasst": "2026-12-26",
+  "online_seit": "2026-12-26",
+  "online_seit_original": "2026-12-26",
+  "preise": [
+   {
+    "datum": "2026-12-26",
+    "preis": 1350.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-26",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-26",
+  "ablauf": "",
+  "bild": "1c08000119dffbff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1899630323": {
+  "id": "1899630323",
+  "titel": "Macina Fahrrad KTM E-Bike Größe XL",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/macina-fahrrad-ktm-e-bike-groesse-xl-1899630323/",
+  "erfasst": "2026-12-26",
+  "online_seit": "2026-12-26",
+  "online_seit_original": "2026-12-26",
+  "preise": [
+   {
+    "datum": "2026-12-26",
+    "preis": 1450.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-26",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-26",
+  "ablauf": "",
+  "bild": "07070f03070f0f1f",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
