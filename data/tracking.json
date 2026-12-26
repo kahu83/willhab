@@ -2081,14 +2081,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-21",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-26",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-25",
   "ablauf": "2027-02-04",
   "bild": "000002c8e3fbffff",
   "wieder_eingestellt_von": "1703764516",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1939534252"
  },
  "2039018523": {
   "id": "2039018523",
@@ -3576,6 +3576,43 @@
   "ablauf": "",
   "bild": "fffff7ce80000002",
   "wieder_eingestellt_von": "911406337",
+  "wieder_eingestellt_als": ""
+ },
+ "1939534252": {
+  "id": "1939534252",
+  "titel": "Haibike 27,5 Zoll MTB",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-27-5-zoll-mtb-1939534252/",
+  "erfasst": "2026-12-26",
+  "online_seit": "2026-12-26",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 890.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-26",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-26",
+  "ablauf": "",
+  "bild": "000000c2f3ffffff",
+  "wieder_eingestellt_von": "1829305170",
   "wieder_eingestellt_als": ""
  }
 }
