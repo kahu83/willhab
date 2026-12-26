@@ -3082,14 +3082,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-24",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-26",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-25",
   "ablauf": "2027-02-07",
   "bild": "6020000018ffffff",
   "wieder_eingestellt_von": "883822187",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1901841309"
  },
  "2103877569": {
   "id": "2103877569",
@@ -3502,6 +3502,51 @@
   "ablauf": "",
   "bild": "ff7d3c1f07000000",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1901841309": {
+  "id": "1901841309",
+  "titel": "E-Bike Victoria 6.4",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-victoria-6-4-1901841309/",
+  "erfasst": "2026-12-26",
+  "online_seit": "2026-12-26",
+  "online_seit_original": "2026-11-24",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 940.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 700.0
+   },
+   {
+    "datum": "2026-12-22",
+    "preis": 550.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 400.0
+   },
+   {
+    "datum": "2026-12-24",
+    "preis": 740.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 1250.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-26",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-26",
+  "ablauf": "",
+  "bild": "00000080d8ffffff",
+  "wieder_eingestellt_von": "1404028805",
   "wieder_eingestellt_als": ""
  }
 }
