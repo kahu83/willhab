@@ -3936,5 +3936,30 @@
   "bild": "00000080d9fbcfcf",
   "wieder_eingestellt_von": "1901841309",
   "wieder_eingestellt_als": ""
+ },
+ "1451904477": {
+  "id": "1451904477",
+  "titel": "E-Bike Damen KTM",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-damen-ktm-1451904477/",
+  "erfasst": "2026-12-27",
+  "online_seit": "2026-12-27",
+  "online_seit_original": "2026-12-27",
+  "preise": [
+   {
+    "datum": "2026-12-27",
+    "preis": 270.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-27",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-27",
+  "ablauf": "",
+  "bild": "ffffcfff32020202",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
