@@ -2966,14 +2966,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-24",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-28",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-27",
   "ablauf": "2027-02-06",
   "bild": "ff380000089fdfff",
   "wieder_eingestellt_von": "1593372100",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1094836559"
  },
  "880836204": {
   "id": "880836204",
@@ -4158,6 +4158,39 @@
   "ablauf": "",
   "bild": "ffffefcd00000002",
   "wieder_eingestellt_von": "1836317995",
+  "wieder_eingestellt_als": ""
+ },
+ "1094836559": {
+  "id": "1094836559",
+  "titel": "E-Trekkingbike Kneissl Design Urban Luxury, Gr. S/ M",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-trekkingbike-kneissl-design-urban-luxury-gr-s-m-1094836559/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-24",
+    "preis": 990.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1399.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "ff18400008d9dfff",
+  "wieder_eingestellt_von": "2037889034",
   "wieder_eingestellt_als": ""
  }
 }
