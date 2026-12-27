@@ -1135,14 +1135,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-18",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-27",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-27",
   "ablauf": "2027-01-18",
   "bild": "ffffefcf90000000",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "933372645"
  },
  "924406578": {
   "id": "924406578",
@@ -3655,14 +3655,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-26",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-27",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-27",
   "ablauf": "2027-02-09",
   "bild": "000000131ffff77f",
   "wieder_eingestellt_von": "1834005120",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1357629958"
  },
  "1451265481": {
   "id": "1451265481",
@@ -4076,6 +4076,88 @@
   "ablauf": "",
   "bild": "3cd2818108dfdbff",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1357629958": {
+  "id": "1357629958",
+  "titel": "CUBE E-BIKE Performance line CX",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-performance-line-cx-1357629958/",
+  "erfasst": "2026-12-27",
+  "online_seit": "2026-12-27",
+  "online_seit_original": "2026-12-11",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 495.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1250.0
+   },
+   {
+    "datum": "2026-12-22",
+    "preis": 600.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 600.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 560.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 550.0
+   },
+   {
+    "datum": "2026-12-27",
+    "preis": 850.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-27",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-27",
+  "ablauf": "",
+  "bild": "000000023fffffff",
+  "wieder_eingestellt_von": "1592611384",
+  "wieder_eingestellt_als": ""
+ },
+ "933372645": {
+  "id": "933372645",
+  "titel": "E-bike, Citybike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-citybike-933372645/",
+  "erfasst": "2026-12-27",
+  "online_seit": "2026-12-27",
+  "online_seit_original": "2026-12-04",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 900.0
+   },
+   {
+    "datum": "2026-12-27",
+    "preis": 500.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-27",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-27",
+  "ablauf": "",
+  "bild": "ffffefcd00000002",
+  "wieder_eingestellt_von": "1836317995",
   "wieder_eingestellt_als": ""
  }
 }
