@@ -4370,14 +4370,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-28",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-28",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-28",
   "ablauf": "",
   "bild": "000000c8fcfffffe",
   "wieder_eingestellt_von": "1485848341",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "2079315691"
  },
  "1518863146": {
   "id": "1518863146",
@@ -4514,6 +4514,39 @@
   "ablauf": "",
   "bild": "1f3f111839383c77",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "2079315691": {
+  "id": "2079315691",
+  "titel": "Neu verpacktes Lastenelektrofahrrad",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/neu-verpacktes-lastenelektrofahrrad-2079315691/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-18",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 500.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 620.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "000000c0f8fbdffd",
+  "wieder_eingestellt_von": "1517100198",
   "wieder_eingestellt_als": ""
  }
 }
