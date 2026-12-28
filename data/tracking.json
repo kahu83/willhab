@@ -4548,5 +4548,30 @@
   "bild": "000000c0f8fbdffd",
   "wieder_eingestellt_von": "1517100198",
   "wieder_eingestellt_als": ""
+ },
+ "1375096280": {
+  "id": "1375096280",
+  "titel": "E-Bike Benger E-Sport 2, Größe M, Bosch PerformanceLine CX, 625 Wh Akku",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-benger-e-sport-2-groesse-m-bosch-performanceline-cx-625-wh-akku-1375096280/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-28",
+  "preise": [
+   {
+    "datum": "2026-12-28",
+    "preis": 1450.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "7c790303170026e6",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
