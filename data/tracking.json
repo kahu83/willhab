@@ -4287,5 +4287,30 @@
   "bild": "0000888981ffffff",
   "wieder_eingestellt_von": "1581355116",
   "wieder_eingestellt_als": ""
+ },
+ "1501994321": {
+  "id": "1501994321",
+  "titel": "Ktm Macina (mit ABS)",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-mit-abs-1501994321/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-28",
+  "preise": [
+   {
+    "datum": "2026-12-28",
+    "preis": 1300.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "ff86000088f9fdff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
