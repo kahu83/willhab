@@ -4378,5 +4378,30 @@
   "bild": "000000c8fcfffffe",
   "wieder_eingestellt_von": "1485848341",
   "wieder_eingestellt_als": ""
+ },
+ "1518863146": {
+  "id": "1518863146",
+  "titel": "TOPZUSTAND! E-Mountainbike von CONWAY",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/topzustand-e-mountainbike-von-conway-1518863146/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-28",
+  "preise": [
+   {
+    "datum": "2026-12-28",
+    "preis": 1200.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "ff9f806091ff0703",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
