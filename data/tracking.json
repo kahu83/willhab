@@ -4019,14 +4019,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-27",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-28",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-27",
   "ablauf": "",
   "bild": "00008081f3ffffff",
   "wieder_eingestellt_von": "1939534252",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1275192847"
  },
  "1974058150": {
   "id": "1974058150",
@@ -4241,6 +4241,51 @@
   "ablauf": "",
   "bild": "c0e0e0e6e6ffddcf",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1275192847": {
+  "id": "1275192847",
+  "titel": "Kross Soil Boost 2.0",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kross-soil-boost-2-0-1275192847/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 890.0
+   },
+   {
+    "datum": "2026-12-27",
+    "preis": 500.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1450.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "0000888981ffffff",
+  "wieder_eingestellt_von": "1581355116",
   "wieder_eingestellt_als": ""
  }
 }
