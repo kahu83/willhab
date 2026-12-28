@@ -4490,5 +4490,30 @@
   "bild": "0787010303d7fff0",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "1584569381": {
+  "id": "1584569381",
+  "titel": "Town Sport Hybrid ONE 400 (2021) - eCitybike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/town-sport-hybrid-one-400-2021-ecitybike-1584569381/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-28",
+  "preise": [
+   {
+    "datum": "2026-12-28",
+    "preis": 1250.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "1f3f111839383c77",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }

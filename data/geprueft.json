@@ -36792,5 +36792,88 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1584569381": {
+  "id": "1584569381",
+  "erfasst": "2026-12-28 14:00",
+  "geprueft": "2026-12-28 14:00",
+  "title": "Town Sport Hybrid ONE 400 (2021) - eCitybike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/town-sport-hybrid-one-400-2021-ecitybike-1584569381/",
+  "price": 1250.0,
+  "entfernung_km": 158.8,
+  "ort": "Krensdorf",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-28",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "bewertet",
+  "grund": "75 % über Schätzwert",
+  "defekt": false,
+  "jahr": 2021,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "CUBE",
+   "modell": "Town Sport Hybrid ONE 400 Easy Entry",
+   "modelljahr": 2021,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Active Line Plus",
+   "akku_wh": 400,
+   "uvp_eur": 1949,
+   "laufleistung_km": null,
+   "schaeden": "Leichte Gebrauchsspuren, Schmutz und angegriffenes Aufkleber-Label am Akkufach; keine schweren Schäden erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell und Baujahr 2021 sind durch Rahmenlabel und Typenschild belegt, Motor- und Akkuangaben stammen aus Spezifikation und Verkäufertext, da Motor und Display auf den Fotos nicht sichtbar sind; Kilometerstand fehlt, und der Verkauf ist privat ohne Gewährleistung."
+  },
+  "calc": {
+   "mileage": null,
+   "drive": "Performance Line",
+   "brand": "cube",
+   "battery_wh": 400,
+   "age": 5,
+   "year": 2021,
+   "uvp": 1949,
+   "uvp_quelle": "Spezifikation",
+   "kaufrabatt_pct": 5,
+   "strassenpreis": 1852,
+   "altersabschlag_pct": 50,
+   "haendlerwert": 930,
+   "privatabschlag_pct": 15,
+   "km_abschlag_pct": 0.0,
+   "system_abschlag_pct": -5,
+   "service_pct": 5,
+   "servicekosten": 38,
+   "intact_value": 791,
+   "condition_factor": 1.0,
+   "value": 713,
+   "formelwert": 713,
+   "comparables": 3,
+   "comparable_median": null,
+   "gedeckelt": false,
+   "vergleiche": [
+    {
+     "preis": 1200.0,
+     "titel": "E-Bike , Cube Town Sport Hybrid One",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-cube-town-sport-hybrid-one-2011805501/"
+    },
+    {
+     "preis": 1300.0,
+     "titel": "cube E-Bike touring hybrid pro 625 herren",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-e-bike-touring-hybrid-pro-625-herren-1191267176/"
+    },
+    {
+     "preis": 1800.0,
+     "titel": "E-Bike Cube Compact Hybrid Sport - nur 209 km - 500 Wh",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-cube-compact-hybrid-sport-nur-209-km-500-wh-1554435779/"
+    }
+   ]
+  },
+  "zustand_notizen": [],
+  "rabatt_pct": -75,
+  "thumb": true
  }
 }
