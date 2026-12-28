@@ -3713,14 +3713,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-26",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-28",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-27",
   "ablauf": "2027-02-09",
   "bild": "00000088593fffff",
   "wieder_eingestellt_von": "1867495953",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "2024403834"
  },
  "1896320966": {
   "id": "1896320966",
@@ -4426,6 +4426,68 @@
   "letzte_pruefung": "2026-12-28",
   "ablauf": "",
   "bild": "ffe0c1899bcbf9f0",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "2024403834": {
+  "id": "2024403834",
+  "titel": "Amano S900 E-Bike Citybike mit Riemenantrieb, nur 4,9 km",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/amano-s900-e-bike-citybike-mit-riemenantrieb-nur-4-9-km-2024403834/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-04",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 1500.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1199.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "00008088dfffffff",
+  "wieder_eingestellt_von": "1545908391",
+  "wieder_eingestellt_als": ""
+ },
+ "1403865325": {
+  "id": "1403865325",
+  "titel": "E-Bike Cube",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-cube-1403865325/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-28",
+  "preise": [
+   {
+    "datum": "2026-12-28",
+    "preis": 700.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "0787010303d7fff0",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
  }
