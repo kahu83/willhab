@@ -4192,5 +4192,30 @@
   "bild": "ff18400008d9dfff",
   "wieder_eingestellt_von": "2037889034",
   "wieder_eingestellt_als": ""
+ },
+ "2022473562": {
+  "id": "2022473562",
+  "titel": "Cube Town Hybrid One 500",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-town-hybrid-one-500-2022473562/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-28",
+  "preise": [
+   {
+    "datum": "2026-12-28",
+    "preis": 1300.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "3cf3c0d3189edbdf",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
