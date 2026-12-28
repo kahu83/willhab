@@ -4122,14 +4122,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-27",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-28",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-27",
   "ablauf": "",
   "bild": "000000023fffffff",
   "wieder_eingestellt_von": "1592611384",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "2088558152"
  },
  "933372645": {
   "id": "933372645",
@@ -4572,6 +4572,88 @@
   "ablauf": "",
   "bild": "7c790303170026e6",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1717563047": {
+  "id": "1717563047",
+  "titel": "Scott Sub Tour eRIDE 10 2023 625Wh 28 Zoll E Bike Wenig KM",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/scott-sub-tour-eride-10-2023-625wh-28-zoll-e-bike-wenig-km-1717563047/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-28",
+  "preise": [
+   {
+    "datum": "2026-12-28",
+    "preis": 999.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "01000000199fbffb",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "2088558152": {
+  "id": "2088558152",
+  "titel": "Riverside 500E E-Bike 500 Wh - Gr. L - nur 232 km - TOP Zustand",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/riverside-500e-e-bike-500-wh-gr-l-nur-232-km-top-zustand-2088558152/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-11",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 495.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1250.0
+   },
+   {
+    "datum": "2026-12-22",
+    "preis": 600.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 600.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 560.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 550.0
+   },
+   {
+    "datum": "2026-12-27",
+    "preis": 850.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 850.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "00000183dfffffff",
+  "wieder_eingestellt_von": "1357629958",
   "wieder_eingestellt_als": ""
  }
 }
