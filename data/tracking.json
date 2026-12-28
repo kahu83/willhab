@@ -3821,14 +3821,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-26",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-28",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-27",
   "ablauf": "2027-02-09",
   "bild": "00000000b3ffffff",
   "wieder_eingestellt_von": "1116196646",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1870693549"
  },
  "985631117": {
   "id": "985631117",
@@ -4311,6 +4311,43 @@
   "ablauf": "",
   "bild": "ff86000088f9fdff",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1870693549": {
+  "id": "1870693549",
+  "titel": "Herren E-bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/herren-e-bike-1870693549/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-08",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1149.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 1299.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1000.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "0000000019fbfbff",
+  "wieder_eingestellt_von": "1871412040",
   "wieder_eingestellt_als": ""
  }
 }
