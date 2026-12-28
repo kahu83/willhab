@@ -4403,5 +4403,30 @@
   "bild": "ff9f806091ff0703",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "921896372": {
+  "id": "921896372",
+  "titel": "Elektrofahrrad Triumph",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektrofahrrad-triumph-921896372/",
+  "erfasst": "2026-12-28",
+  "online_seit": "2026-12-28",
+  "online_seit_original": "2026-12-28",
+  "preise": [
+   {
+    "datum": "2026-12-28",
+    "preis": 700.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-28",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-28",
+  "ablauf": "",
+  "bild": "ffe0c1899bcbf9f0",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
