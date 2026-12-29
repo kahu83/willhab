@@ -4341,14 +4341,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-28",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-29",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-28",
   "ablauf": "",
   "bild": "0000000019fbfbff",
   "wieder_eingestellt_von": "1871412040",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1049885542"
  },
  "1517100198": {
   "id": "1517100198",
@@ -4762,6 +4762,47 @@
   "ablauf": "",
   "bild": "ffffffc000000000",
   "wieder_eingestellt_von": "1054111090",
+  "wieder_eingestellt_als": ""
+ },
+ "1049885542": {
+  "id": "1049885542",
+  "titel": "KTM e-Cross 26\" E-Bike 250W BionX Heckmotor - Akkuzellen erneuert - 24 Gang Deore",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-cross-26-e-bike-250w-bionx-heckmotor-akkuzellen-erneuert-24-gang-deore-1049885542/",
+  "erfasst": "2026-12-29",
+  "online_seit": "2026-12-29",
+  "online_seit_original": "2026-12-08",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1149.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 1299.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 490.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-29",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-29",
+  "ablauf": "",
+  "bild": "0000000000ffffff",
+  "wieder_eingestellt_von": "1870693549",
   "wieder_eingestellt_als": ""
  }
 }
