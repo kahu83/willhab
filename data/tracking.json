@@ -4705,5 +4705,30 @@
   "bild": "fefedc88c0d0d0f1",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "1302713709": {
+  "id": "1302713709",
+  "titel": "KTM Macina Action 291 - Hardtail E-MTB",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-action-291-hardtail-e-mtb-1302713709/",
+  "erfasst": "2026-12-29",
+  "online_seit": "2026-12-29",
+  "online_seit_original": "2026-12-29",
+  "preise": [
+   {
+    "datum": "2026-12-29",
+    "preis": 1200.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-29",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-29",
+  "ablauf": "",
+  "bild": "fb7df9c1c1e19018",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
