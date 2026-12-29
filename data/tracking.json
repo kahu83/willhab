@@ -3569,14 +3569,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-26",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-29",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-28",
   "ablauf": "2027-02-09",
   "bild": "fffff7ce80000002",
   "wieder_eingestellt_von": "911406337",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1299672069"
  },
  "1939534252": {
   "id": "1939534252",
@@ -4729,6 +4729,39 @@
   "ablauf": "",
   "bild": "fb7df9c1c1e19018",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1299672069": {
+  "id": "1299672069",
+  "titel": "E- Bike neuer Preis auch Tausch auf Damen-e-bike möglich",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-neuer-preis-auch-tausch-auf-damen-e-bike-moeglich-1299672069/",
+  "erfasst": "2026-12-29",
+  "online_seit": "2026-12-29",
+  "online_seit_original": "2026-12-18",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 790.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 800.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 555.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-29",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-29",
+  "ablauf": "",
+  "bild": "ffffffc000000000",
+  "wieder_eingestellt_von": "1054111090",
   "wieder_eingestellt_als": ""
  }
 }
