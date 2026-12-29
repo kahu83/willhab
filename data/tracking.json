@@ -4457,14 +4457,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-28",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-29",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-28",
   "ablauf": "",
   "bild": "00008088dfffffff",
   "wieder_eingestellt_von": "1545908391",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "2051406301"
  },
  "1403865325": {
   "id": "1403865325",
@@ -4921,6 +4921,72 @@
   "letzte_pruefung": "2026-12-29",
   "ablauf": "",
   "bild": "3c3c24a59d81c3e7",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "2051406301": {
+  "id": "2051406301",
+  "titel": "Cannondale Trail SL 4 - 29 Zoll - Diamant",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cannondale-trail-sl-4-29-zoll-diamant-2051406301/",
+  "erfasst": "2026-12-29",
+  "online_seit": "2026-12-29",
+  "online_seit_original": "2026-12-04",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 1500.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1199.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 530.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-29",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-29",
+  "ablauf": "",
+  "bild": "00000088dfefffff",
+  "wieder_eingestellt_von": "2024403834",
+  "wieder_eingestellt_als": ""
+ },
+ "1617015796": {
+  "id": "1617015796",
+  "titel": "E-Bike Kilimanjaro 27,5",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-kilimanjaro-27-5-1617015796/",
+  "erfasst": "2026-12-29",
+  "online_seit": "2026-12-29",
+  "online_seit_original": "2026-12-29",
+  "preise": [
+   {
+    "datum": "2026-12-29",
+    "preis": 1400.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-29",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-29",
+  "ablauf": "",
+  "bild": "1f9d0901d3dbfcf0",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
  }
