@@ -3910,31 +3910,6 @@
   "rabatt_pct": 24,
   "thumb": true
  },
- "1377837369": {
-  "id": "1377837369",
-  "erfasst": "2026-12-17 23:28",
-  "geprueft": "2026-12-17 23:28",
-  "title": "E-mtb Serious Bear Peak 7000 E-MTB - Shimano STEPS - 504 Wh - 27,5+",
-  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-mtb-serious-bear-peak-7000-e-mtb-shimano-steps-504-wh-27-5-1377837369/",
-  "price": 990.0,
-  "entfernung_km": 134.1,
-  "ort": "Willendorf",
-  "zustand": "Gebraucht",
-  "online_seit": "2026-12-17",
-  "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "aussortiert",
-  "grund": "kein Bosch-/Brose-Motor erkennbar (anderer Motor im Text)",
-  "defekt": false,
-  "jahr": null,
-  "jahr_quelle": "",
-  "laufleistung_km": null,
-  "motor_text": "",
-  "vision": null,
-  "calc": null,
-  "zustand_notizen": [],
-  "rabatt_pct": null,
-  "thumb": true
- },
  "2018743054": {
   "id": "2018743054",
   "erfasst": "2026-12-17 23:28",
@@ -37151,6 +37126,173 @@
   "calc": null,
   "zustand_notizen": [],
   "rabatt_pct": null,
+  "thumb": true
+ },
+ "1902686368": {
+  "id": "1902686368",
+  "erfasst": "2026-12-29 15:30",
+  "geprueft": "2026-12-29 15:30",
+  "title": "ELEKTROMOBIL ATTO moving live",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektromobil-atto-moving-live-1902686368/",
+  "price": 1290.0,
+  "entfernung_km": 73.4,
+  "ort": "Innerschwand",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "Motor laut Foto/Spezifikation: andere",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "Movinglife (ATTO)",
+   "modell": "ATTO moving live (Standard-ATTO, Variante Sport/Max nicht erkennbar)",
+   "modelljahr": null,
+   "motor_hersteller": "andere",
+   "bosch_linie": null,
+   "akku_wh": 250,
+   "uvp_eur": 3690,
+   "laufleistung_km": null,
+   "schaeden": "Keine klaren Schäden sichtbar; Akku und Ladegerät nicht prüfbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Kein E-Bike, sondern faltbares Elektromobil mit 250-W-Motor, 48-V-Akku und 6 km/h; Laufleistung und Modelljahr fehlen, der Titel nennt eine Modellbezeichnung, die in der Spezifikation nicht vorkommt."
+  },
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
+ },
+ "896879820": {
+  "id": "896879820",
+  "erfasst": "2026-12-29 15:31",
+  "geprueft": "2026-12-29 15:31",
+  "title": "Cube Stereo 160 HPC SLX 750 Carbon Reflex - Teile Akku Felge Gabel Federbein Dämpfer Display Ladegerät",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-stereo-160-hpc-slx-750-carbon-reflex-teile-akku-felge-gabel-federbein-daempfer-display-ladegeraet-896879820/",
+  "price": 120.0,
+  "entfernung_km": 36.8,
+  "ort": "Feldkirchen an der Donau",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-29",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "Alarm ≥35%",
+  "grund": "91 % unter Schätzwert",
+  "defekt": true,
+  "jahr": 2023,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": 1097,
+  "motor_text": "",
+  "vision": {
+   "marke": "Cube",
+   "modell": "Stereo Hybrid 160 HPC SLX 750 27.5 carbon n reflex",
+   "modelljahr": 2023,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": 750,
+   "uvp_eur": 5299,
+   "laufleistung_km": 1097,
+   "schaeden": "Motor laut Verkäufer defekt (auf Fotos nicht sichtbar); Gebrauchsspuren am Vorderreifen; Rahmen ohne sichtbare Schäden",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modell laut Verkäufertext und Rahmenschriftzug identifiziert; Bosch-Antrieb laut Spezifikation, Motor selbst nicht fotografiert."
+  },
+  "calc": {
+   "mileage": 1097,
+   "drive": "Performance Line CX",
+   "brand": "cube",
+   "battery_wh": 750,
+   "age": 3,
+   "year": 2023,
+   "uvp": 5299,
+   "uvp_quelle": "Spezifikation",
+   "kaufrabatt_pct": 25,
+   "strassenpreis": 3974,
+   "altersabschlag_pct": 42,
+   "haendlerwert": 2308,
+   "privatabschlag_pct": 15,
+   "km_abschlag_pct": 5.0,
+   "system_abschlag_pct": 0,
+   "service_pct": 5,
+   "servicekosten": 72,
+   "intact_value": 1962,
+   "condition_factor": 0.7,
+   "value": 1370,
+   "formelwert": 1370,
+   "comparables": 8,
+   "comparable_median": 2475,
+   "gedeckelt": false,
+   "vergleiche": [
+    {
+     "preis": 1800.0,
+     "titel": "CUBE Reaction Hybrid one 625 - 1.370km - sehr gepflegt ebike e-bike e ",
+     "jahr": 2023,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-one-625-1-370km-sehr-gepflegt-ebike-e-bike-e-bike-fahrrad-mtb-emtb-1162289454/"
+    },
+    {
+     "preis": 1800.0,
+     "titel": "CUBE Reaction Hybrid Pro 750 | Bosch CX | XXL | 770 km | 29 Zoll",
+     "jahr": 2024,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-pro-750-bosch-cx-xxl-770-km-29-zoll-1671003103/"
+    },
+    {
+     "preis": 2650.0,
+     "titel": "Cube Stereo Hybrid 160 HPC Race 750",
+     "jahr": 2024,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-stereo-hybrid-160-hpc-race-750-967300479/"
+    },
+    {
+     "preis": 2650.0,
+     "titel": "Cube Reaction Hybrid Pro 500 Damenfahrrad mit Kindersitz Rahmengröße M",
+     "jahr": 2023,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-pro-500-damenfahrrad-mit-kindersitz-rahmengroesse-m-passend-fuer-168-175-cm-koerpergroesse-1892168143/"
+    },
+    {
+     "preis": 2850.0,
+     "titel": "CUBE Stereo Hybrid 160 HPC SL 750 (2022)",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-stereo-hybrid-160-hpc-sl-750-2022-1855051680/"
+    },
+    {
+     "preis": 2890.0,
+     "titel": "Cube Reaction Tiefeinsteiger",
+     "jahr": 2023,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-tiefeinsteiger-1043940351/"
+    },
+    {
+     "preis": 3250.0,
+     "titel": "Cube Stereo Hybrid 160 HPC TM 750 - Rahmengröße L",
+     "jahr": 2024,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-stereo-hybrid-160-hpc-tm-750-rahmengroesse-l-1828283596/"
+    },
+    {
+     "preis": 3499.0,
+     "titel": "CUBE Stereo Hybrid 160 HPC TM 750 - nur 934 km - Top Zustand! Größe S",
+     "jahr": 2024,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-stereo-hybrid-160-hpc-tm-750-nur-934-km-top-zustand-groesse-s-1640925729/"
+    }
+   ],
+   "neupreis_cap": 2960,
+   "recherche": {
+    "modell": "Cube Stereo Hybrid 160 HPC SLX 750 27.5 carbon'n'reflex",
+    "modelljahr": 2023,
+    "uvp_eur": 5299,
+    "uvp_beleg": "https://marktplatz.bike/CUBE-Stereo%20Hybrid%20160%20HPC%20SLX%20750%2027.5%20%7C%20Modelljahr%202023",
+    "neupreis_heute_eur": 3699.99,
+    "neupreis_beleg": "https://www.pedali.de/produkt/cube-stereo-hybrid-160-hpc-slx-750-750-wh-275-zoll-diamant-lvhgn?d-farbe=carbonnreflex&d-rahmengroesse=s",
+    "laufleistung_km": 1097,
+    "sicherheit": "hoch",
+    "notiz": "Modell, Modelljahr und UVP sind jetzt durch mehrere Quellen belegt und ein aktueller Neupreis ist gefunden, während der angebliche Motordefekt weiterhin nur eine Verkäuferangabe ist.",
+    "_tokens": "59347/6306",
+    "wert_vorher": 1370
+   }
+  },
+  "zustand_notizen": [
+   "Motor defekt (-30%)"
+  ],
+  "rabatt_pct": 91,
   "thumb": true
  }
 }

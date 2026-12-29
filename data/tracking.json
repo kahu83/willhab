@@ -4898,5 +4898,30 @@
   "bild": "010000010b9f9fff",
   "wieder_eingestellt_von": "1740500361",
   "wieder_eingestellt_als": ""
+ },
+ "896879820": {
+  "id": "896879820",
+  "titel": "Cube Stereo 160 HPC SLX 750 Carbon Reflex - Teile Akku Felge Gabel Federbein Dämpfer Display Ladegerät",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-stereo-160-hpc-slx-750-carbon-reflex-teile-akku-felge-gabel-federbein-daempfer-display-ladegeraet-896879820/",
+  "erfasst": "2026-12-29",
+  "online_seit": "2026-12-29",
+  "online_seit_original": "2026-12-29",
+  "preise": [
+   {
+    "datum": "2026-12-29",
+    "preis": 120.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-29",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-29",
+  "ablauf": "",
+  "bild": "3c3c24a59d81c3e7",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
