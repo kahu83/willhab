@@ -4647,14 +4647,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-28",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-29",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-29",
   "ablauf": "2027-02-11",
   "bild": "00000183dfffffff",
   "wieder_eingestellt_von": "1357629958",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1172593106"
  },
  "2087451344": {
   "id": "2087451344",
@@ -5055,13 +5055,184 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-29",
   "reserviert_seit": "",
+  "offline_seit": "2026-12-29",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
+  "letzte_pruefung": "2026-12-29",
+  "ablauf": "",
+  "bild": "0000000087dfffff",
+  "wieder_eingestellt_von": "2046699934",
+  "wieder_eingestellt_als": "1462364530"
+ },
+ "1462364530": {
+  "id": "1462364530",
+  "titel": "Elektrofahrrad - Preis verhandelbar",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elektrofahrrad-preis-verhandelbar-1462364530/",
+  "erfasst": "2026-12-29",
+  "online_seit": "2026-12-29",
+  "online_seit_original": "2026-12-08",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1149.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 1299.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 490.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 750.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 1450.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 450.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-29",
+  "reserviert_seit": "",
+  "offline_seit": "2026-12-29",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
+  "letzte_pruefung": "2026-12-29",
+  "ablauf": "",
+  "bild": "0000000001fdffff",
+  "wieder_eingestellt_von": "1061699637",
+  "wieder_eingestellt_als": "1278268008"
+ },
+ "1172593106": {
+  "id": "1172593106",
+  "titel": "KTM Macina Ride 591 LTD",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-ride-591-ltd-1172593106/",
+  "erfasst": "2026-12-29",
+  "online_seit": "2026-12-29",
+  "online_seit_original": "2026-12-11",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 495.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1250.0
+   },
+   {
+    "datum": "2026-12-22",
+    "preis": 600.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 600.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 560.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 550.0
+   },
+   {
+    "datum": "2026-12-27",
+    "preis": 850.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 850.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 950.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-29",
+  "reserviert_seit": "",
   "offline_seit": "",
   "einstufung": "",
   "aktiv": true,
   "letzte_pruefung": "2026-12-29",
   "ablauf": "",
-  "bild": "0000000087dfffff",
-  "wieder_eingestellt_von": "2046699934",
+  "bild": "000080cf5fffffff",
+  "wieder_eingestellt_von": "2088558152",
+  "wieder_eingestellt_als": ""
+ },
+ "1278268008": {
+  "id": "1278268008",
+  "titel": "Haibike SDURO Trekking 4.0",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-sduro-trekking-4-0-1278268008/",
+  "erfasst": "2026-12-29",
+  "online_seit": "2026-12-29",
+  "online_seit_original": "2026-12-08",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1149.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 1299.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 490.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 750.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 1450.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 450.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 1050.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-29",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-29",
+  "ablauf": "",
+  "bild": "000000011dffffff",
+  "wieder_eingestellt_von": "1462364530",
   "wieder_eingestellt_als": ""
  }
 }
