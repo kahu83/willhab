@@ -4655,5 +4655,30 @@
   "bild": "00000183dfffffff",
   "wieder_eingestellt_von": "1357629958",
   "wieder_eingestellt_als": ""
+ },
+ "2087451344": {
+  "id": "2087451344",
+  "titel": "Kinder E-Bike Cube 24\"",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-e-bike-cube-24-2087451344/",
+  "erfasst": "2026-12-29",
+  "online_seit": "2026-12-29",
+  "online_seit_original": "2026-12-29",
+  "preise": [
+   {
+    "datum": "2026-12-29",
+    "preis": 1100.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-29",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-29",
+  "ablauf": "",
+  "bild": "1f030000cefefdc3",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
