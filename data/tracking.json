@@ -4989,5 +4989,30 @@
   "bild": "1f9d0901d3dbfcf0",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "1280016839": {
+  "id": "1280016839",
+  "titel": "Scott Aspect 930 E-Bike NEUWERTIG",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/scott-aspect-930-e-bike-neuwertig-1280016839/",
+  "erfasst": "2026-12-29",
+  "online_seit": "2026-12-29",
+  "online_seit_original": "2026-12-29",
+  "preise": [
+   {
+    "datum": "2026-12-29",
+    "preis": 1449.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-29",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-29",
+  "ablauf": "",
+  "bild": "fffefcc0c00000e0",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
