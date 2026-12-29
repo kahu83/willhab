@@ -2862,14 +2862,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-23",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-29",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-28",
   "ablauf": "2027-02-06",
   "bild": "030100011bdfffff",
   "wieder_eingestellt_von": "1689596289",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1555255365"
  },
  "1909766520": {
   "id": "1909766520",
@@ -4848,6 +4848,55 @@
   "ablauf": "",
   "bild": "0000000103f3ffff",
   "wieder_eingestellt_von": "1049885542",
+  "wieder_eingestellt_als": ""
+ },
+ "1555255365": {
+  "id": "1555255365",
+  "titel": "Damen e-bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/damen-e-bike-1555255365/",
+  "erfasst": "2026-12-29",
+  "online_seit": "2026-12-29",
+  "online_seit_original": "2026-12-07",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1050.0
+   },
+   {
+    "datum": "2026-12-19",
+    "preis": 495.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-23",
+    "preis": 699.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 500.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-29",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-29",
+  "ablauf": "",
+  "bild": "010000010b9f9fff",
+  "wieder_eingestellt_von": "1740500361",
   "wieder_eingestellt_als": ""
  }
 }
