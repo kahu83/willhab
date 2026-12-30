@@ -5275,14 +5275,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-30",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-30",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-30",
   "ablauf": "",
   "bild": "000000c999ffffff",
   "wieder_eingestellt_von": "1275192847",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1761413816"
  },
  "1454313505": {
   "id": "1454313505",
@@ -5534,6 +5534,59 @@
   "ablauf": "",
   "bild": "c0c0c0c0e1e0e3e3",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1761413816": {
+  "id": "1761413816",
+  "titel": "E-Hardtail MV Augusta AMO RR Größe S",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-hardtail-mv-augusta-amo-rr-groesse-s-1761413816/",
+  "erfasst": "2026-12-30",
+  "online_seit": "2026-12-30",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 890.0
+   },
+   {
+    "datum": "2026-12-27",
+    "preis": 500.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1450.0
+   },
+   {
+    "datum": "2026-12-30",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-30",
+    "preis": 1250.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-30",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-30",
+  "ablauf": "",
+  "bild": "0000004291ffffff",
+  "wieder_eingestellt_von": "2102732591",
   "wieder_eingestellt_als": ""
  }
 }
