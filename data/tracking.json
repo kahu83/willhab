@@ -5588,5 +5588,30 @@
   "bild": "0000004291ffffff",
   "wieder_eingestellt_von": "2102732591",
   "wieder_eingestellt_als": ""
+ },
+ "1956701395": {
+  "id": "1956701395",
+  "titel": "Corratec x-vert ebike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/corratec-x-vert-ebike-1956701395/",
+  "erfasst": "2026-12-30",
+  "online_seit": "2026-12-30",
+  "online_seit_original": "2026-12-30",
+  "preise": [
+   {
+    "datum": "2026-12-30",
+    "preis": 1260.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-30",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-30",
+  "ablauf": "",
+  "bild": "fff9e2c0c81e7cfc",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }

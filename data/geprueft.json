@@ -37751,5 +37751,111 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1956701395": {
+  "id": "1956701395",
+  "erfasst": "2026-12-30 22:30",
+  "geprueft": "2026-12-30 22:30",
+  "title": "Corratec x-vert ebike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/corratec-x-vert-ebike-1956701395/",
+  "price": 1260.0,
+  "entfernung_km": 106.6,
+  "ort": "Salzburg",
+  "zustand": "Gebraucht",
+  "online_seit": "2026-12-30",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "bewertet",
+  "grund": "2 % unter Schätzwert",
+  "defekt": false,
+  "jahr": 2022,
+  "jahr_quelle": "Text (Hinweis)",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": null,
+  "calc": {
+   "mileage": null,
+   "drive": "Bosch (Linie unbekannt)",
+   "brand": "corratec",
+   "battery_wh": 625,
+   "age": 4,
+   "year": 2022,
+   "uvp": 3700,
+   "uvp_quelle": "geschätzt",
+   "kaufrabatt_pct": 20,
+   "strassenpreis": 2960,
+   "altersabschlag_pct": 46,
+   "haendlerwert": 1599,
+   "privatabschlag_pct": 15,
+   "km_abschlag_pct": 0.0,
+   "system_abschlag_pct": 0,
+   "service_pct": 5,
+   "servicekosten": 68,
+   "intact_value": 1359,
+   "condition_factor": 1.0,
+   "value": 1291,
+   "formelwert": 1291,
+   "comparables": 9,
+   "comparable_median": 1521,
+   "gedeckelt": false,
+   "vergleiche": [
+    {
+     "preis": 480.0,
+     "titel": "Corratec x-vert 29",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/corratec-x-vert-29-1827975234/"
+    },
+    {
+     "preis": 1400.0,
+     "titel": "Corratec E-Power X Vert Pro E-Bike",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/corratec-e-power-x-vert-pro-e-bike-1942049130/"
+    },
+    {
+     "preis": 1499.0,
+     "titel": "E-Bike Corratec X Vert Race Trinity Sport, E-Bike, Bosch CX Smart Syst",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-corratec-x-vert-race-trinity-sport-e-bike-bosch-cx-smart-system-kiox-300-1916456470/"
+    },
+    {
+     "preis": 1549.0,
+     "titel": "CORRATEC E POWER X-VERT 650B GENT- 1795 km E-BIKE",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/corratec-e-power-x-vert-650b-gent-1795-km-e-bike-1216323025/"
+    },
+    {
+     "preis": 1690.0,
+     "titel": "Corratec X-Vert Elite Pro eBike 29\" nur 1540km, Smart System, Bosch CX",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/corratec-x-vert-elite-pro-ebike-29-nur-1540km-smart-system-bosch-cx-85nm-625wh-akku-823133737/"
+    },
+    {
+     "preis": 1699.0,
+     "titel": "Corratec E-Power eBike MTC Elite 12S SE 3.0 E-Bike Damen 2023 Rahmen 5",
+     "jahr": 2023,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/corratec-e-power-ebike-mtc-elite-12s-se-3-0-e-bike-damen-2023-rahmen-54-cm-900548256/"
+    },
+    {
+     "preis": 1999.0,
+     "titel": "E-Bike Corratec E-Powwr X Vert Elite Sport",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-corratec-e-powwr-x-vert-elite-sport-1132617178/"
+    },
+    {
+     "preis": 2500.0,
+     "titel": "Corratec Ebike",
+     "jahr": 2023,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/corratec-ebike-1544642353/"
+    },
+    {
+     "preis": 2599.0,
+     "titel": "Corratec E-Power RS 160 Pro Team 2022",
+     "jahr": 2022,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/corratec-e-power-rs-160-pro-team-2022-1247820774/"
+    }
+   ]
+  },
+  "zustand_notizen": [],
+  "rabatt_pct": 2,
+  "thumb": true
  }
 }
