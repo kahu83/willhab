@@ -3854,14 +3854,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-26",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-30",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-29",
   "ablauf": "2027-02-09",
   "bild": "c080808080dbffff",
   "wieder_eingestellt_von": "2128128684",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1950298558"
  },
  "1061316232": {
   "id": "1061316232",
@@ -5447,6 +5447,68 @@
   "ablauf": "",
   "bild": "0000000139fbffff",
   "wieder_eingestellt_von": "1278268008",
+  "wieder_eingestellt_als": ""
+ },
+ "1950298558": {
+  "id": "1950298558",
+  "titel": "Ebike corratec",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ebike-corratec-1950298558/",
+  "erfasst": "2026-12-30",
+  "online_seit": "2026-12-30",
+  "online_seit_original": "2026-12-18",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 850.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1400.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 260.0
+   },
+   {
+    "datum": "2026-12-30",
+    "preis": 1450.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-30",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-30",
+  "ablauf": "",
+  "bild": "0000000000dbffff",
+  "wieder_eingestellt_von": "985631117",
+  "wieder_eingestellt_als": ""
+ },
+ "1387913837": {
+  "id": "1387913837",
+  "titel": "KTM E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-1387913837/",
+  "erfasst": "2026-12-30",
+  "online_seit": "2026-12-30",
+  "online_seit_original": "2026-12-30",
+  "preise": [
+   {
+    "datum": "2026-12-30",
+    "preis": 1450.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-30",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-30",
+  "ablauf": "",
+  "bild": "ffe0000193b7f0d0",
+  "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
  }
 }
