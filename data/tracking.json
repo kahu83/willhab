@@ -5226,14 +5226,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-29",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-30",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-29",
   "ablauf": "",
   "bild": "000000011dffffff",
   "wieder_eingestellt_von": "1462364530",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1230640493"
  },
  "2102732591": {
   "id": "2102732591",
@@ -5386,6 +5386,67 @@
   "ablauf": "",
   "bild": "880000c0dbfbffff",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1230640493": {
+  "id": "1230640493",
+  "titel": "Husqvarna GT2 Damen Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/husqvarna-gt2-damen-bike-1230640493/",
+  "erfasst": "2026-12-30",
+  "online_seit": "2026-12-30",
+  "online_seit_original": "2026-12-08",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1149.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 1299.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 490.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 750.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 1450.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 450.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 1050.0
+   },
+   {
+    "datum": "2026-12-30",
+    "preis": 900.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-30",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-30",
+  "ablauf": "",
+  "bild": "0000000139fbffff",
+  "wieder_eingestellt_von": "1278268008",
   "wieder_eingestellt_als": ""
  }
 }
