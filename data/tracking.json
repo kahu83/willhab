@@ -5308,5 +5308,30 @@
   "bild": "004080089cdfffdf",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "1071390763": {
+  "id": "1071390763",
+  "titel": "Bulls LT CX 500 E-Bike MTB Hardtail + 3 AKKUS !",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bulls-lt-cx-500-e-bike-mtb-hardtail-3-akkus-1071390763/",
+  "erfasst": "2026-12-30",
+  "online_seit": "2026-12-30",
+  "online_seit_original": "2026-12-30",
+  "preise": [
+   {
+    "datum": "2026-12-30",
+    "preis": 1150.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-30",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-30",
+  "ablauf": "",
+  "bild": "9faf898181c9ebef",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
