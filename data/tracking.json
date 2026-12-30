@@ -5510,5 +5510,30 @@
   "bild": "ffe0000193b7f0d0",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "1253454101": {
+  "id": "1253454101",
+  "titel": "Bosch LED Remote für EMTB",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bosch-led-remote-fuer-emtb-1253454101/",
+  "erfasst": "2026-12-30",
+  "online_seit": "2026-12-30",
+  "online_seit_original": "2026-12-30",
+  "preise": [
+   {
+    "datum": "2026-12-30",
+    "preis": 40.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-30",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-30",
+  "ablauf": "",
+  "bild": "c0c0c0c0e1e0e3e3",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
