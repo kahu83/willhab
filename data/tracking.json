@@ -5658,5 +5658,30 @@
   "bild": "00000080e7cfbfff",
   "wieder_eingestellt_von": "2051406301",
   "wieder_eingestellt_als": ""
+ },
+ "1416606474": {
+  "id": "1416606474",
+  "titel": "E BIKE KTM MACINA FUN",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-macina-fun-1416606474/",
+  "erfasst": "2026-12-31",
+  "online_seit": "2026-12-31",
+  "online_seit_original": "2026-12-31",
+  "preise": [
+   {
+    "datum": "2026-12-31",
+    "preis": 1100.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-31",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-31",
+  "ablauf": "",
+  "bild": "00fcfbe38303173f",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
