@@ -5895,5 +5895,30 @@
   "bild": "0000000001efff7f",
   "wieder_eingestellt_von": "1950298558",
   "wieder_eingestellt_als": ""
+ },
+ "1816007774": {
+  "id": "1816007774",
+  "titel": "Trek Powerfly 7 E-MTB (29 Zoll, RH 19.5\") | Bosch CX | Top gepflegt",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/trek-powerfly-7-e-mtb-29-zoll-rh-19-5-bosch-cx-top-gepflegt-1816007774/",
+  "erfasst": "2026-12-31",
+  "online_seit": "2026-12-31",
+  "online_seit_original": "2026-12-31",
+  "preise": [
+   {
+    "datum": "2026-12-31",
+    "preis": 1350.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-31",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-31",
+  "ablauf": "",
+  "bild": "c30c8d99999bf7ff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
