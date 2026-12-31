@@ -4755,14 +4755,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-29",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-31",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-30",
   "ablauf": "2027-02-12",
   "bild": "ffffffc000000000",
   "wieder_eingestellt_von": "1054111090",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "865350199"
  },
  "1049885542": {
   "id": "1049885542",
@@ -5740,13 +5740,119 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-31",
   "reserviert_seit": "",
+  "offline_seit": "2026-12-31",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
+  "letzte_pruefung": "2026-12-31",
+  "ablauf": "",
+  "bild": "0000000119fbffff",
+  "wieder_eingestellt_von": "1230640493",
+  "wieder_eingestellt_als": "936374353"
+ },
+ "936374353": {
+  "id": "936374353",
+  "titel": "KTM MACINA Team",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-team-936374353/",
+  "erfasst": "2026-12-31",
+  "online_seit": "2026-12-31",
+  "online_seit_original": "2026-12-08",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1149.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 1299.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 490.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 750.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 1450.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 450.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 1050.0
+   },
+   {
+    "datum": "2026-12-30",
+    "preis": 900.0
+   },
+   {
+    "datum": "2026-12-31",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-31",
+    "preis": 890.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-31",
+  "reserviert_seit": "",
   "offline_seit": "",
   "einstufung": "",
   "aktiv": true,
   "letzte_pruefung": "2026-12-31",
   "ablauf": "",
-  "bild": "0000000119fbffff",
-  "wieder_eingestellt_von": "1230640493",
+  "bild": "0000828193fbffff",
+  "wieder_eingestellt_von": "1772189718",
+  "wieder_eingestellt_als": ""
+ },
+ "865350199": {
+  "id": "865350199",
+  "titel": "EMTB Cube Stereo Hybrid 120 ONE 500 29 iridium red 2018, Top Zustand",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/emtb-cube-stereo-hybrid-120-one-500-29-iridium-red-2018-top-zustand-865350199/",
+  "erfasst": "2026-12-31",
+  "online_seit": "2026-12-31",
+  "online_seit_original": "2026-12-18",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 790.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 800.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 555.0
+   },
+   {
+    "datum": "2026-12-31",
+    "preis": 950.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-31",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-31",
+  "ablauf": "",
+  "bild": "ffffc70100000000",
+  "wieder_eingestellt_von": "1299672069",
   "wieder_eingestellt_als": ""
  }
 }
