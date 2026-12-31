@@ -4069,14 +4069,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-27",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-31",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-30",
   "ablauf": "2027-02-10",
   "bild": "3cd2818108dfdbff",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1339101777"
  },
  "1357629958": {
   "id": "1357629958",
@@ -5918,6 +5918,60 @@
   "letzte_pruefung": "2026-12-31",
   "ablauf": "",
   "bild": "c30c8d99999bf7ff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1339101777": {
+  "id": "1339101777",
+  "titel": "Conway EMR 329 HARDTAIL, E-Bike, Mountainbike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/conway-emr-329-hardtail-e-bike-mountainbike-1339101777/",
+  "erfasst": "2026-12-31",
+  "online_seit": "2026-12-31",
+  "online_seit_original": "2026-12-27",
+  "preise": [
+   {
+    "datum": "2026-12-27",
+    "preis": 1500.0
+   },
+   {
+    "datum": "2026-12-31",
+    "preis": 1249.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-31",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-31",
+  "ablauf": "",
+  "bild": "3c5a818308cfdbff",
+  "wieder_eingestellt_von": "1204546683",
+  "wieder_eingestellt_als": ""
+ },
+ "1379321498": {
+  "id": "1379321498",
+  "titel": "E-Bike Top Zustand zum Verkaufen",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-top-zustand-zum-verkaufen-1379321498/",
+  "erfasst": "2026-12-31",
+  "online_seit": "2026-12-31",
+  "online_seit_original": "2026-12-31",
+  "preise": [
+   {
+    "datum": "2026-12-31",
+    "preis": 1500.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-31",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-31",
+  "ablauf": "",
+  "bild": "fffb0b0190199d9c",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
  }
