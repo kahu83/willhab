@@ -5477,14 +5477,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-30",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2026-12-31",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-30",
   "ablauf": "",
   "bild": "0000000000dbffff",
   "wieder_eingestellt_von": "985631117",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1470537704"
  },
  "1387913837": {
   "id": "1387913837",
@@ -5853,6 +5853,47 @@
   "ablauf": "",
   "bild": "ffffc70100000000",
   "wieder_eingestellt_von": "1299672069",
+  "wieder_eingestellt_als": ""
+ },
+ "1470537704": {
+  "id": "1470537704",
+  "titel": "CUBE Hardtail E-MTB",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-hardtail-e-mtb-1470537704/",
+  "erfasst": "2026-12-31",
+  "online_seit": "2026-12-31",
+  "online_seit_original": "2026-12-18",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 850.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1400.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 260.0
+   },
+   {
+    "datum": "2026-12-30",
+    "preis": 1450.0
+   },
+   {
+    "datum": "2026-12-31",
+    "preis": 1000.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2026-12-31",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2026-12-31",
+  "ablauf": "",
+  "bild": "0000000001efff7f",
+  "wieder_eingestellt_von": "1950298558",
   "wieder_eingestellt_als": ""
  }
 }
