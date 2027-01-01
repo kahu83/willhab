@@ -6494,5 +6494,30 @@
   "bild": "000000000d9fffff",
   "wieder_eingestellt_von": "1717563047",
   "wieder_eingestellt_als": ""
+ },
+ "1730893980": {
+  "id": "1730893980",
+  "titel": "Centurion Backfire E R760i E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/centurion-backfire-e-r760i-e-bike-1730893980/",
+  "erfasst": "2027-01-01",
+  "online_seit": "2027-01-01",
+  "online_seit_original": "2027-01-01",
+  "preise": [
+   {
+    "datum": "2027-01-01",
+    "preis": 1200.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-01",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-01",
+  "ablauf": "",
+  "bild": "f3f2f0c183000007",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }

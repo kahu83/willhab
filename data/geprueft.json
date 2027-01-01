@@ -39293,5 +39293,63 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1730893980": {
+  "id": "1730893980",
+  "erfasst": "2027-01-01 20:00",
+  "geprueft": "2027-01-01 20:00",
+  "title": "Centurion Backfire E R760i E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/centurion-backfire-e-r760i-e-bike-1730893980/",
+  "price": 1200.0,
+  "entfernung_km": 136.4,
+  "ort": "Vorau",
+  "zustand": "Gebraucht",
+  "online_seit": "2027-01-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "bewertet",
+  "grund": "6 % unter Schätzwert",
+  "defekt": false,
+  "jahr": 2020,
+  "jahr_quelle": "Text (Hinweis)",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": null,
+  "calc": {
+   "mileage": null,
+   "drive": "Performance Line CX",
+   "brand": "centurion",
+   "battery_wh": 625,
+   "age": 7,
+   "year": 2020,
+   "uvp": 4045,
+   "uvp_quelle": "geschätzt",
+   "kaufrabatt_pct": 5,
+   "strassenpreis": 3843,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1670,
+   "privatabschlag_pct": 15,
+   "km_abschlag_pct": 0.0,
+   "system_abschlag_pct": -5,
+   "service_pct": 5,
+   "servicekosten": 67,
+   "intact_value": 1419,
+   "condition_factor": 1.0,
+   "value": 1281,
+   "formelwert": 1281,
+   "comparables": 1,
+   "comparable_median": null,
+   "gedeckelt": false,
+   "vergleiche": [
+    {
+     "preis": 2550.0,
+     "titel": "Centurion E-Bike Fully Lhasa E R850I.29",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/centurion-e-bike-fully-lhasa-e-r850i-29-1139978932/"
+    }
+   ]
+  },
+  "zustand_notizen": [],
+  "rabatt_pct": 6,
+  "thumb": true
  }
 }
