@@ -5974,5 +5974,30 @@
   "bild": "fffb0b0190199d9c",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "2091628474": {
+  "id": "2091628474",
+  "titel": "E Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-2091628474/",
+  "erfasst": "2027-01-01",
+  "online_seit": "2027-01-01",
+  "online_seit_original": "2027-01-01",
+  "preise": [
+   {
+    "datum": "2027-01-01",
+    "preis": 910.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-01",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-01",
+  "ablauf": "",
+  "bild": "c7008c8710fd9dff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }

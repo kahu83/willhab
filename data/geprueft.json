@@ -38792,5 +38792,160 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "2091628474": {
+  "id": "2091628474",
+  "erfasst": "2027-01-01 01:00",
+  "geprueft": "2027-01-01 01:00",
+  "title": "E Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-2091628474/",
+  "price": 910.0,
+  "entfernung_km": 169.7,
+  "ort": "Feldbach",
+  "zustand": "Gebraucht",
+  "online_seit": "2027-01-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "bewertet",
+  "grund": "7 % unter Schätzwert",
+  "defekt": false,
+  "jahr": 2019,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": 8271,
+  "motor_text": "Bosch",
+  "vision": {
+   "marke": "Haibike",
+   "modell": "SDURO (Modellvariante unklar, 29\" vermutlich, Bosch Performance Line CX)",
+   "modelljahr": 2019,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": 8271,
+   "schaeden": "keine klar erkennbaren Schäden auf den Fotos",
+   "sicherheit": "mittel",
+   "quelle": "Foto",
+   "notiz": "Haibike mit Bosch Performance Line CX und 500-Wh-Akku laut Fotos und Verkäufer, genaue Modellvariante und 29\"-Bereifung sind unbestätigt und vor dem Kauf zu klären."
+  },
+  "calc": {
+   "mileage": 8271,
+   "drive": "Performance Line CX",
+   "brand": "haibike",
+   "battery_wh": 500,
+   "age": 8,
+   "year": 2019,
+   "uvp": 3795,
+   "uvp_quelle": "geschätzt",
+   "kaufrabatt_pct": 10,
+   "strassenpreis": 3415,
+   "altersabschlag_pct": 60,
+   "haendlerwert": 1380,
+   "privatabschlag_pct": 15,
+   "km_abschlag_pct": -7.5,
+   "system_abschlag_pct": -5,
+   "service_pct": 5,
+   "servicekosten": 52,
+   "intact_value": 1173,
+   "condition_factor": 1.0,
+   "value": 979,
+   "formelwert": 979,
+   "comparables": 15,
+   "comparable_median": 1440,
+   "gedeckelt": false,
+   "vergleiche": [
+    {
+     "preis": 800.0,
+     "titel": "Haibike Trekking Herren / E Bike",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-trekking-herren-e-bike-1596683589/"
+    },
+    {
+     "preis": 850.0,
+     "titel": "Haibike E-Bike Mountainbike",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-e-bike-mountainbike-911272142/"
+    },
+    {
+     "preis": 850.0,
+     "titel": "E-bike haibike Sduro hard sewen 2.0",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-haibike-sduro-hard-sewen-2-0-1025508872/"
+    },
+    {
+     "preis": 1100.0,
+     "titel": "Haibike 4.0 Full Seven Sduro",
+     "jahr": 2018,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-4-0-full-seven-sduro-1875655391/"
+    },
+    {
+     "preis": 1200.0,
+     "titel": "E-Bike, Haibike SDURO HardSeven Life 8.0",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-haibike-sduro-hardseven-life-8-0-2079665185/"
+    },
+    {
+     "preis": 1200.0,
+     "titel": "Haibike Sduro Cross 5.0 2020",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-sduro-cross-5-0-2020-1118068784/"
+    },
+    {
+     "preis": 1400.0,
+     "titel": "E-Bike E-Mountainbike Haibike SDuro HardNine 8.0",
+     "jahr": 2018,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-e-mountainbike-haibike-sduro-hardnine-8-0-971902537/"
+    },
+    {
+     "preis": 1600.0,
+     "titel": "Haibike SDURO FullSeven LT 4.0 - E-MTB Fully, Ebike",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-sduro-fullseven-lt-4-0-e-mtb-fully-ebike-1940816502/"
+    },
+    {
+     "preis": 1700.0,
+     "titel": "Haibike SDURO FullSeven",
+     "jahr": 2018,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-sduro-fullseven-825168028/"
+    },
+    {
+     "preis": 1700.0,
+     "titel": "E-Bike Haibike Sduro Hardlife 3,5",
+     "jahr": 2018,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-haibike-sduro-hardlife-3-5-1135974126/"
+    },
+    {
+     "preis": 1990.0,
+     "titel": "Haibike Sduro FullNine 5.0 MTB Größe L 47cm Rahmenhöhe 29 Zoll Räder",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-sduro-fullnine-5-0-mtb-groesse-l-47cm-rahmenhoehe-29-zoll-raeder-887679620/"
+    },
+    {
+     "preis": 2090.0,
+     "titel": "Haibike Sduro FullNine 5.0 MTB Größe M 44cm Rahmenhöhe",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-sduro-fullnine-5-0-mtb-groesse-m-44cm-rahmenhoehe-1675523790/"
+    },
+    {
+     "preis": 2300.0,
+     "titel": "Haibike SDURO 6.0",
+     "jahr": 2018,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-sduro-6-0-1604489060/"
+    },
+    {
+     "preis": 2700.0,
+     "titel": "Haibike SDuro FullSeven LT 7.0",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/haibike-sduro-fullseven-lt-7-0-1955026183/"
+    },
+    {
+     "preis": 2900.0,
+     "titel": "E-Bike Herren",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-herren-1391915706/"
+    }
+   ]
+  },
+  "zustand_notizen": [],
+  "rabatt_pct": 7,
+  "thumb": true
  }
 }
