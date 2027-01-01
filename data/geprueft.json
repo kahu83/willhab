@@ -38997,5 +38997,88 @@
   "zustand_notizen": [],
   "rabatt_pct": null,
   "thumb": true
+ },
+ "1019184265": {
+  "id": "1019184265",
+  "erfasst": "2027-01-01 13:30",
+  "geprueft": "2027-01-01 13:30",
+  "title": "KTM E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-1019184265/",
+  "price": 950.0,
+  "entfernung_km": 161.6,
+  "ort": "Ilz",
+  "zustand": "Gebraucht",
+  "online_seit": "2027-01-01",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "bewertet",
+  "grund": "3 % unter Schätzwert",
+  "defekt": false,
+  "jahr": 2018,
+  "jahr_quelle": "Foto/Spezifikation",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": {
+   "marke": "KTM",
+   "modell": "ZEG Power Sport 10 CX5",
+   "modelljahr": 2018,
+   "motor_hersteller": "Bosch",
+   "bosch_linie": "Performance Line CX",
+   "akku_wh": 500,
+   "uvp_eur": null,
+   "laufleistung_km": null,
+   "schaeden": "leichte Gebrauchsspuren an Rahmen und Antrieb, keine gravierenden Schäden erkennbar",
+   "sicherheit": "mittel",
+   "quelle": "Spezifikation",
+   "notiz": "Modelljahr 2017 oder 2018 laut Quellen, Bosch-Logo auf Fotos nicht eindeutig sichtbar, Kilometerstand fehlt, Akkuzustand ungeprüft."
+  },
+  "calc": {
+   "mileage": null,
+   "drive": "Performance Line CX",
+   "brand": "ktm",
+   "battery_wh": 500,
+   "age": 9,
+   "year": 2018,
+   "uvp": 3795,
+   "uvp_quelle": "geschätzt",
+   "kaufrabatt_pct": 10,
+   "strassenpreis": 3415,
+   "altersabschlag_pct": 62,
+   "haendlerwert": 1283,
+   "privatabschlag_pct": 15,
+   "km_abschlag_pct": 0.0,
+   "system_abschlag_pct": -5,
+   "service_pct": 5,
+   "servicekosten": 52,
+   "intact_value": 1091,
+   "condition_factor": 1.0,
+   "value": 984,
+   "formelwert": 984,
+   "comparables": 3,
+   "comparable_median": null,
+   "gedeckelt": false,
+   "vergleiche": [
+    {
+     "preis": 430.0,
+     "titel": "KTM E-Bike ZEG Sondermodell Severo 7 - 26 Zoll",
+     "jahr": null,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-zeg-sondermodell-severo-7-26-zoll-1506131416/"
+    },
+    {
+     "preis": 1100.0,
+     "titel": "E-Bike KTM Macina Sport XT 11 CX5+, Akku 500, Rahmen 60 mit Top-Aussta",
+     "jahr": 2018,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-macina-sport-xt-11-cx5-akku-500-rahmen-60-mit-top-ausstattung-2065228546/"
+    },
+    {
+     "preis": 1450.0,
+     "titel": "KTM Macina Cross XT 11 CX5 E-Bike (RH 56 cm) - Top Zustand, wenig km, ",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-rh-56-cm-top-zustand-wenig-km-grosses-service-inkl-neuteilen-880836204/"
+    }
+   ]
+  },
+  "zustand_notizen": [],
+  "rabatt_pct": 3,
+  "thumb": true
  }
 }
