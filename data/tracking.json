@@ -6519,5 +6519,30 @@
   "bild": "f3f2f0c183000007",
   "wieder_eingestellt_von": "",
   "wieder_eingestellt_als": ""
+ },
+ "1717141257": {
+  "id": "1717141257",
+  "titel": "Jugend E-Bike ORBEA Keram 30 blau",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jugend-e-bike-orbea-keram-30-blau-1717141257/",
+  "erfasst": "2027-01-01",
+  "online_seit": "2027-01-01",
+  "online_seit_original": "2027-01-01",
+  "preise": [
+   {
+    "datum": "2027-01-01",
+    "preis": 1490.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-01",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-01",
+  "ablauf": "",
+  "bild": "ff9b800000c3ffff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
