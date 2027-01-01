@@ -6102,14 +6102,14 @@
   "status": "verfuegbar",
   "status_seit": "2027-01-01",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2027-01-01",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2027-01-01",
   "ablauf": "",
   "bild": "0000000081fbffff",
   "wieder_eingestellt_von": "1761413816",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1740524226"
  },
  "1056986763": {
   "id": "1056986763",
@@ -6231,6 +6231,67 @@
   "ablauf": "",
   "bild": "00008081c3cfdfff",
   "wieder_eingestellt_von": "1193406433",
+  "wieder_eingestellt_als": ""
+ },
+ "1740524226": {
+  "id": "1740524226",
+  "titel": "KTM Macina Race 293 E-Bike - Größe L (53 cm)",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-race-293-e-bike-groesse-l-53-cm-1740524226/",
+  "erfasst": "2027-01-01",
+  "online_seit": "2027-01-01",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 890.0
+   },
+   {
+    "datum": "2026-12-27",
+    "preis": 500.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1450.0
+   },
+   {
+    "datum": "2026-12-30",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-30",
+    "preis": 1250.0
+   },
+   {
+    "datum": "2027-01-01",
+    "preis": 900.0
+   },
+   {
+    "datum": "2027-01-01",
+    "preis": 1500.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-01",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-01",
+  "ablauf": "",
+  "bild": "00000000c0d8feff",
+  "wieder_eingestellt_von": "1708404411",
   "wieder_eingestellt_als": ""
  }
 }
