@@ -5379,14 +5379,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-30",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2027-01-01",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2026-12-31",
   "ablauf": "2027-02-13",
   "bild": "880000c0dbfbffff",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1528950899"
  },
  "1230640493": {
   "id": "1230640493",
@@ -5998,6 +5998,35 @@
   "ablauf": "",
   "bild": "c7008c8710fd9dff",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1528950899": {
+  "id": "1528950899",
+  "titel": "E-Bike CHEYENNE CE 600 e Cross (KTM)",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-cheyenne-ce-600-e-cross-ktm-1528950899/",
+  "erfasst": "2027-01-01",
+  "online_seit": "2027-01-01",
+  "online_seit_original": "2026-12-30",
+  "preise": [
+   {
+    "datum": "2026-12-30",
+    "preis": 900.0
+   },
+   {
+    "datum": "2027-01-01",
+    "preis": 550.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-01",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-01",
+  "ablauf": "",
+  "bild": "808080c1c9fbffff",
+  "wieder_eingestellt_von": "1684947787",
   "wieder_eingestellt_als": ""
  }
 }
