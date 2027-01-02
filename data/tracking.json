@@ -6773,5 +6773,30 @@
   "bild": "0000000100cfdfff",
   "wieder_eingestellt_von": "1470537704",
   "wieder_eingestellt_als": ""
+ },
+ "2007313218": {
+  "id": "2007313218",
+  "titel": "Cube Reaction Hybrid 625",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-reaction-hybrid-625-2007313218/",
+  "erfasst": "2027-01-02",
+  "online_seit": "2027-01-02",
+  "online_seit_original": "2027-01-02",
+  "preise": [
+   {
+    "datum": "2027-01-02",
+    "preis": 1490.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-02",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-02",
+  "ablauf": "",
+  "bild": "3c9000001137f7ff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
