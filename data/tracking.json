@@ -6293,14 +6293,14 @@
   "status": "verfuegbar",
   "status_seit": "2027-01-01",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2027-01-02",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2027-01-01",
   "ablauf": "",
   "bild": "00000000c0d8feff",
   "wieder_eingestellt_von": "1708404411",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1431927269"
  },
  "1019184265": {
   "id": "1019184265",
@@ -7139,6 +7139,71 @@
   "ablauf": "",
   "bild": "00000001dfffffff",
   "wieder_eingestellt_von": "1539887889",
+  "wieder_eingestellt_als": ""
+ },
+ "1431927269": {
+  "id": "1431927269",
+  "titel": "KTM E- Bike Macina Race 274",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-macina-race-274-1431927269/",
+  "erfasst": "2027-01-02",
+  "online_seit": "2027-01-02",
+  "online_seit_original": "2026-12-20",
+  "preise": [
+   {
+    "datum": "2026-12-20",
+    "preis": 1200.0
+   },
+   {
+    "datum": "2026-12-20",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-21",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 890.0
+   },
+   {
+    "datum": "2026-12-27",
+    "preis": 500.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1450.0
+   },
+   {
+    "datum": "2026-12-30",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2026-12-30",
+    "preis": 1250.0
+   },
+   {
+    "datum": "2027-01-01",
+    "preis": 900.0
+   },
+   {
+    "datum": "2027-01-01",
+    "preis": 1500.0
+   },
+   {
+    "datum": "2027-01-02",
+    "preis": 1300.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-02",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-02",
+  "ablauf": "",
+  "bild": "0000000084fffeff",
+  "wieder_eingestellt_von": "1740524226",
   "wieder_eingestellt_als": ""
  }
 }
