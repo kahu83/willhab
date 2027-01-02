@@ -3185,14 +3185,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-24",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2027-01-02",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2027-01-01",
   "ablauf": "2027-02-07",
   "bild": "000080c283f3ffef",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1974364179"
  },
  "1314428363": {
   "id": "1314428363",
@@ -3788,14 +3788,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-26",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2027-01-02",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2027-01-01",
   "ablauf": "2027-02-09",
   "bild": "07070f03070f0f1f",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1121723035"
  },
  "1871412040": {
   "id": "1871412040",
@@ -6822,6 +6822,89 @@
   "ablauf": "",
   "bild": null,
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "786163161": {
+  "id": "786163161",
+  "titel": "Ktm Macina Fun 9 CX5",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-fun-9-cx5-786163161/",
+  "erfasst": "2027-01-02",
+  "online_seit": "2027-01-02",
+  "online_seit_original": "2027-01-02",
+  "preise": [
+   {
+    "datum": "2027-01-02",
+    "preis": 1250.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-02",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-02",
+  "ablauf": "",
+  "bild": "e3c0c08007f6ffff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1974364179": {
+  "id": "1974364179",
+  "titel": "Kross Hexagon 5.0 (2023) + Zubehör",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kross-hexagon-5-0-2023-zubehoer-1974364179/",
+  "erfasst": "2027-01-02",
+  "online_seit": "2027-01-02",
+  "online_seit_original": "2026-12-24",
+  "preise": [
+   {
+    "datum": "2026-12-24",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2027-01-02",
+    "preis": 320.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-02",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-02",
+  "ablauf": "",
+  "bild": "000000ce8bf7ffff",
+  "wieder_eingestellt_von": "1674217717",
+  "wieder_eingestellt_als": ""
+ },
+ "1121723035": {
+  "id": "1121723035",
+  "titel": "Srct S3 Pro (wie Ausom l2 defekt)",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/srct-s3-pro-wie-ausom-l2-defekt-1121723035/",
+  "erfasst": "2027-01-02",
+  "online_seit": "2027-01-02",
+  "online_seit_original": "2026-12-26",
+  "preise": [
+   {
+    "datum": "2026-12-26",
+    "preis": 1450.0
+   },
+   {
+    "datum": "2027-01-02",
+    "preis": 200.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-02",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-02",
+  "ablauf": "",
+  "bild": "070f0f0f0f0f0f2f",
+  "wieder_eingestellt_von": "1899630323",
   "wieder_eingestellt_als": ""
  }
 }
