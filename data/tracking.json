@@ -6318,14 +6318,14 @@
   "status": "verfuegbar",
   "status_seit": "2027-01-01",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2027-01-02",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2027-01-01",
   "ablauf": "",
   "bild": "000000001f1b7fff",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1917463617"
  },
  "1845014010": {
   "id": "1845014010",
@@ -6971,6 +6971,60 @@
   "ablauf": "",
   "bild": "08000000cf9fffff",
   "wieder_eingestellt_von": "1228413724",
+  "wieder_eingestellt_als": ""
+ },
+ "2134253106": {
+  "id": "2134253106",
+  "titel": "Cube Elly Cruise Hybrid 400",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cube-elly-cruise-hybrid-400-2134253106/",
+  "erfasst": "2027-01-02",
+  "online_seit": "2027-01-02",
+  "online_seit_original": "2027-01-02",
+  "preise": [
+   {
+    "datum": "2027-01-02",
+    "preis": 899.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-02",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-02",
+  "ablauf": "",
+  "bild": "8ccdd0c8e9e1e3f3",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "1917463617": {
+  "id": "1917463617",
+  "titel": "Lasten Fahrrad mit Elektrischen Zusatzantrieb",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/lasten-fahrrad-mit-elektrischen-zusatzantrieb-1917463617/",
+  "erfasst": "2027-01-02",
+  "online_seit": "2027-01-02",
+  "online_seit_original": "2027-01-01",
+  "preise": [
+   {
+    "datum": "2027-01-01",
+    "preis": 950.0
+   },
+   {
+    "datum": "2027-01-02",
+    "preis": 600.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-02",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-02",
+  "ablauf": "",
+  "bild": "000000000fdeffff",
+  "wieder_eingestellt_von": "1019184265",
   "wieder_eingestellt_als": ""
  }
 }
