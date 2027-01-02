@@ -6395,14 +6395,14 @@
   "status": "verfuegbar",
   "status_seit": "2027-01-01",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2027-01-02",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2027-01-01",
   "ablauf": "",
   "bild": "000001819b9bffff",
   "wieder_eingestellt_von": "1056986763",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1539887889"
  },
  "1292003410": {
   "id": "1292003410",
@@ -6584,6 +6584,87 @@
   "ablauf": "",
   "bild": "ffffcf0100000040",
   "wieder_eingestellt_von": "865350199",
+  "wieder_eingestellt_als": ""
+ },
+ "1539887889": {
+  "id": "1539887889",
+  "titel": "Bergamont E-Bike 26Zoll",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bergamont-e-bike-26zoll-1539887889/",
+  "erfasst": "2027-01-02",
+  "online_seit": "2027-01-02",
+  "online_seit_original": "2026-12-08",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1149.0
+   },
+   {
+    "datum": "2026-12-25",
+    "preis": 1299.0
+   },
+   {
+    "datum": "2026-12-26",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-28",
+    "preis": 1000.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 490.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 750.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 1450.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 450.0
+   },
+   {
+    "datum": "2026-12-29",
+    "preis": 1050.0
+   },
+   {
+    "datum": "2026-12-30",
+    "preis": 900.0
+   },
+   {
+    "datum": "2026-12-31",
+    "preis": 1300.0
+   },
+   {
+    "datum": "2026-12-31",
+    "preis": 890.0
+   },
+   {
+    "datum": "2027-01-01",
+    "preis": 900.0
+   },
+   {
+    "datum": "2027-01-01",
+    "preis": 1500.0
+   },
+   {
+    "datum": "2027-01-02",
+    "preis": 1100.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-02",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-02",
+  "ablauf": "",
+  "bild": "000000089bbfffff",
+  "wieder_eingestellt_von": "1845014010",
   "wieder_eingestellt_als": ""
  }
 }
