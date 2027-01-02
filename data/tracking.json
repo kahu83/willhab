@@ -6666,5 +6666,30 @@
   "bild": "000000089bbfffff",
   "wieder_eingestellt_von": "1845014010",
   "wieder_eingestellt_als": ""
+ },
+ "1977185286": {
+  "id": "1977185286",
+  "titel": "KTM E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-1977185286/",
+  "erfasst": "2027-01-02",
+  "online_seit": "2027-01-02",
+  "online_seit_original": "2027-01-02",
+  "preise": [
+   {
+    "datum": "2027-01-02",
+    "preis": 1480.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-02",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-02",
+  "ablauf": "",
+  "bild": "ff00004091fbf9ff",
+  "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
  }
 }
