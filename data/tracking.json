@@ -6028,14 +6028,14 @@
   "status": "verfuegbar",
   "status_seit": "2027-01-01",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2027-01-02",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2027-01-01",
   "ablauf": "",
   "bild": "808080c1c9fbffff",
   "wieder_eingestellt_von": "1684947787",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "1221638194"
  },
  "1511142990": {
   "id": "1511142990",
@@ -6905,6 +6905,39 @@
   "ablauf": "",
   "bild": "070f0f0f0f0f0f2f",
   "wieder_eingestellt_von": "1899630323",
+  "wieder_eingestellt_als": ""
+ },
+ "1221638194": {
+  "id": "1221638194",
+  "titel": "1 Dinotti E-Bike Glasgow",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/1-dinotti-e-bike-glasgow-1221638194/",
+  "erfasst": "2027-01-02",
+  "online_seit": "2027-01-02",
+  "online_seit_original": "2026-12-30",
+  "preise": [
+   {
+    "datum": "2026-12-30",
+    "preis": 900.0
+   },
+   {
+    "datum": "2027-01-01",
+    "preis": 550.0
+   },
+   {
+    "datum": "2027-01-02",
+    "preis": 200.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-02",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-02",
+  "ablauf": "",
+  "bild": "008080818bfbffff",
+  "wieder_eingestellt_von": "1528950899",
   "wieder_eingestellt_als": ""
  }
 }
