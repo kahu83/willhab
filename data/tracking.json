@@ -1289,14 +1289,14 @@
   "status": "verfuegbar",
   "status_seit": "2026-12-18",
   "reserviert_seit": "",
-  "offline_seit": "",
-  "einstufung": "",
-  "aktiv": true,
+  "offline_seit": "2027-01-02",
+  "einstufung": "wieder eingestellt (nicht verkauft)",
+  "aktiv": false,
   "letzte_pruefung": "2027-01-02",
   "ablauf": "2027-02-01",
   "bild": "e1e1e1e1e0c0e0e0",
   "wieder_eingestellt_von": "",
-  "wieder_eingestellt_als": ""
+  "wieder_eingestellt_als": "842892435"
  },
  "1235052957": {
   "id": "1235052957",
@@ -7229,6 +7229,35 @@
   "ablauf": "",
   "bild": "0301c1e0f8f8ffff",
   "wieder_eingestellt_von": "",
+  "wieder_eingestellt_als": ""
+ },
+ "842892435": {
+  "id": "842892435",
+  "titel": "KTM E-Mountainbike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-mountainbike-842892435/",
+  "erfasst": "2027-01-02",
+  "online_seit": "2027-01-02",
+  "online_seit_original": "2026-12-18",
+  "preise": [
+   {
+    "datum": "2026-12-18",
+    "preis": 1100.0
+   },
+   {
+    "datum": "2027-01-02",
+    "preis": 1249.0
+   }
+  ],
+  "status": "verfuegbar",
+  "status_seit": "2027-01-02",
+  "reserviert_seit": "",
+  "offline_seit": "",
+  "einstufung": "",
+  "aktiv": true,
+  "letzte_pruefung": "2027-01-02",
+  "ablauf": "",
+  "bild": "3f02e800001bfbf8",
+  "wieder_eingestellt_von": "2078902635",
   "wieder_eingestellt_als": ""
  }
 }
