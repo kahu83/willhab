@@ -6012,31 +6012,6 @@
   "rabatt_pct": 23,
   "thumb": true
  },
- "878336172": {
-  "id": "878336172",
-  "erfasst": "2026-12-21 19:00",
-  "geprueft": "2026-12-21 19:00",
-  "title": "E-Bike Stella Bosch Größe M - 53 cm NEU!",
-  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-stella-bosch-groesse-m-53-cm-neu-878336172/",
-  "price": 1199.0,
-  "entfernung_km": 140.5,
-  "ort": "Stockerau",
-  "zustand": "Neu",
-  "online_seit": "2026-12-21",
-  "kategorie": "Fahrräder › E-Bikes",
-  "verdict": "aussortiert",
-  "grund": "Modelljahr unbekannt",
-  "defekt": false,
-  "jahr": null,
-  "jahr_quelle": "",
-  "laufleistung_km": null,
-  "motor_text": "Bosch",
-  "vision": null,
-  "calc": null,
-  "zustand_notizen": [],
-  "rabatt_pct": null,
-  "thumb": true
- },
  "1895995818": {
   "id": "1895995818",
   "erfasst": "2026-12-21 19:30",
@@ -40118,6 +40093,175 @@
   "calc": null,
   "zustand_notizen": [],
   "rabatt_pct": null,
+  "thumb": true
+ },
+ "1260610804": {
+  "id": "1260610804",
+  "erfasst": "2027-01-02 21:00",
+  "geprueft": "2027-01-02 21:00",
+  "title": "Fahrrad E-Bike",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fahrrad-e-bike-1260610804/",
+  "price": 950.0,
+  "entfernung_km": 139.8,
+  "ort": "Graz",
+  "zustand": "Neuwertig",
+  "online_seit": "2027-01-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "aussortiert",
+  "grund": "kein Bosch-/Brose-/Specialized-Motor erkennbar (anderer Motor im Text)",
+  "defekt": false,
+  "jahr": null,
+  "jahr_quelle": "",
+  "laufleistung_km": null,
+  "motor_text": "",
+  "vision": null,
+  "calc": null,
+  "zustand_notizen": [],
+  "rabatt_pct": null,
+  "thumb": true
+ },
+ "990859248": {
+  "id": "990859248",
+  "erfasst": "2027-01-02 21:00",
+  "geprueft": "2027-01-02 21:00",
+  "title": "KTM Macina Sport 630 H51 E-Bike | Top-Zustand | Inkl. Rechnung",
+  "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-sport-630-h51-e-bike-top-zustand-inkl-rechnung-990859248/",
+  "price": 1300.0,
+  "entfernung_km": 106.6,
+  "ort": "Salzburg",
+  "zustand": "Neuwertig",
+  "online_seit": "2027-01-02",
+  "kategorie": "Fahrräder › E-Bikes",
+  "verdict": "bewertet",
+  "grund": "19 % über Schätzwert",
+  "defekt": false,
+  "jahr": 2020,
+  "jahr_quelle": "Text (Hinweis)",
+  "laufleistung_km": null,
+  "motor_text": "Bosch",
+  "vision": null,
+  "calc": {
+   "mileage": null,
+   "drive": "Performance Line CX",
+   "brand": "ktm",
+   "battery_wh": 625,
+   "age": 7,
+   "year": 2020,
+   "uvp": 4045,
+   "uvp_quelle": "geschätzt",
+   "kaufrabatt_pct": 5,
+   "strassenpreis": 3843,
+   "altersabschlag_pct": 57,
+   "haendlerwert": 1670,
+   "privatabschlag_pct": 15,
+   "km_abschlag_pct": 0.0,
+   "system_abschlag_pct": -5,
+   "service_pct": 5,
+   "servicekosten": 57,
+   "intact_value": 1419,
+   "condition_factor": 0.85,
+   "value": 1089,
+   "formelwert": 1089,
+   "comparables": 18,
+   "comparable_median": 1328,
+   "gedeckelt": false,
+   "vergleiche": [
+    {
+     "preis": 700.0,
+     "titel": "KTM Macina Joy 9 A+5",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-joy-9-a-5-1259243792/"
+    },
+    {
+     "preis": 890.0,
+     "titel": "KTM MACINA Team",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-team-936374353/"
+    },
+    {
+     "preis": 900.0,
+     "titel": "KTM MACINA CROSS XT 11 CX5 E-BIKE",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-970177709/"
+    },
+    {
+     "preis": 1100.0,
+     "titel": "E BIKE KTM MACINA FUN",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-macina-fun-1416606474/"
+    },
+    {
+     "preis": 1100.0,
+     "titel": "KTM Macina Central 5 RT",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-central-5-rt-2130830844/"
+    },
+    {
+     "preis": 1250.0,
+     "titel": "KTM Macina Pro Gross 10",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-pro-gross-10-1612871049/"
+    },
+    {
+     "preis": 1300.0,
+     "titel": "KTM E- Bike Macina Race 274",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-e-bike-macina-race-274-1431927269/"
+    },
+    {
+     "preis": 1300.0,
+     "titel": "Ktm Macina (mit ABS)",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-mit-abs-1501994321/"
+    },
+    {
+     "preis": 1450.0,
+     "titel": "KTM Macina Cross XT 11 CX5 E-Bike (RH 56 cm) - Top Zustand, wenig km, ",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-cross-xt-11-cx5-e-bike-rh-56-cm-top-zustand-wenig-km-grosses-service-inkl-neuteilen-880836204/"
+    },
+    {
+     "preis": 1500.0,
+     "titel": "E-Bike KTM Macina Sport XT11 CX5",
+     "jahr": 2019,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-bike-ktm-macina-sport-xt11-cx5-1204546683/"
+    },
+    {
+     "preis": 1600.0,
+     "titel": "KTM Marina Cross 620 Herren 56",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-marina-cross-620-herren-56-920498610/"
+    },
+    {
+     "preis": 1600.0,
+     "titel": "KTM Macina Aera P272LFC E-Bike! FIXPREIS!",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-aera-p272lfc-e-bike-fixpreis-1840580237/"
+    },
+    {
+     "preis": 1850.0,
+     "titel": "KTM Macina Touring 625 E-Bike",
+     "jahr": 2021,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-touring-625-e-bike-996648811/"
+    },
+    {
+     "preis": 1850.0,
+     "titel": "KTM Macina Scaud 272 LFC 46cm, S, 27,5\"",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-scaud-272-lfc-46cm-s-27-5-1520072440/"
+    },
+    {
+     "preis": 2100.0,
+     "titel": "KTM Macina Sport 610 HE 51 - Black Matt | 1. Hand | nur 850 km | Servi",
+     "jahr": 2020,
+     "link": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ktm-macina-sport-610-he-51-black-matt-1-hand-nur-850-km-service-neu-2029180328/"
+    }
+   ]
+  },
+  "zustand_notizen": [
+   "Defekt/Unfall allgemein (-20%)"
+  ],
+  "rabatt_pct": -19,
   "thumb": true
  }
 }
